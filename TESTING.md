@@ -24,6 +24,7 @@ From the [latest release](../../releases/latest) (or the newest run under *Actio
 | Canon EOS 5D Mark III (firmware 1.1.3) | 1.1.3 | `mfilm-5d3-113-<version>.zip` |
 | Canon EOS 5D Mark III (firmware 1.2.3) | 1.2.3 | `mfilm-5d3-123-<version>.zip` |
 | Canon EOS 6D | 1.1.6 | `mfilm-6d-116-<version>.zip` |
+| Canon EOS 6D Mark II | 1.1.1 | `mfilm-6d2-111-<version>_BETA.zip` |
 | Canon EOS 50D | 1.0.9 | `mfilm-50d-109-<version>.zip` |
 | Canon EOS 60D | 1.1.1 | `mfilm-60d-111-<version>.zip` |
 | Canon EOS 70D | 1.1.2 | `mfilm-70d-112-<version>.zip` |

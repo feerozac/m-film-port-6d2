@@ -101,7 +101,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        platform: [EOSM.202, 5D2.212, 5D3.113, 5D3.123, 6D.116, 50D.109, 60D.111, 70D.112, 100D.101, 500D.111, 550D.109, 600D.102, 650D.104, 700D.115, 1100D.105, 1200D.102, 1300D.110, EOSM2.103]  # from ml-dev/cameras.txt
+        platform: [EOSM.202, 5D2.212, 5D3.113, 5D3.123, 6D.116, 6D2.111, 50D.109, 60D.111, 70D.112, 100D.101, 500D.111, 550D.109, 600D.102, 650D.104, 700D.115, 1100D.105, 1200D.102, 1300D.110, EOSM2.103]  # from ml-dev/cameras.txt
     runs-on: ubuntu-24.04
     name: camera ${{ matrix.platform }}
     steps:

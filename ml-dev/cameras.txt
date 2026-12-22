@@ -39,7 +39,7 @@ EOSM2.103     testing   605952      Canon EOS M2 | New, on a port of Magic Lante
 7D2.112       no        -           Canon EOS 7D Mark II
 5D4.133       no        -           Canon EOS 5D Mark IV
 5DSR.112      no        -           Canon EOS 5DS R
-6D2.111       no        -           Canon EOS 6D Mark II
+6D2.111       testing   -           Canon EOS 6D Mark II | New: the first DIGIC 7 camera, on Magic Lantern's own 6D Mark II support (its Midsummer 2025 release), which is itself young. Needs Canon firmware 1.1.1 exactly. The screen draws through this camera's compositor, new ground for M-Film: try it and say what you see. Loading a roll doesn't set ISO, white balance or picture style here (as on the 1300D): Magic Lantern can't change Canon's settings on this body yet, so set white balance to Daylight yourself (Tungsten for a tungsten film) and the film's look comes when the roll is developed. | ใหม่: กล้อง DIGIC 7 ตัวแรก ใช้การรองรับ 6D Mark II ของ Magic Lantern เอง (รุ่น Midsummer 2025) ซึ่งยังใหม่อยู่ ต้องใช้ firmware 1.1.1 ของ Canon เท่านั้น จอวาดผ่าน compositor ของกล้องรุ่นนี้ ซึ่งเป็นเรื่องใหม่สำหรับ M-Film ลองแล้วแจ้งผลได้ ใส่ฟิล์มแล้วกล้องจะไม่ปรับ ISO, white balance และ picture style ให้ (เหมือนบน 1300D) เพราะ Magic Lantern ยังเปลี่ยนค่ากล้องบนรุ่นนี้ไม่ได้ ให้ตั้ง white balance เป็น Daylight เอง (Tungsten สำหรับฟิล์มทังสเตน) ลุคฟิล์มจะมาตอนล้างฟิล์ม
 850D.100      no        -           Canon EOS 850D / Rebel T8i
 # 800D: Magic Lantern has no platform folder for it at all, so no firmware is named (#161)
 800D.-        no        -           Canon EOS 800D / Rebel T7i / Kiss X9i (Magic Lantern has no port for it yet)
