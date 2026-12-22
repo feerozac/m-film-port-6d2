@@ -35,6 +35,7 @@ HERE = Path(__file__).resolve().parent
 # ml-dev/cameras.txt's own.
 BODIES = {
     '6D':    (15490, '6D'),
+    '6D2':   (14558, '6D2'),    # LibRaw's maximum for a 6D Mark II CR2, checked against a sample frame
     '70D':   (15303, '6D'),      # one sensor with the 6D
     '5D3':   (15488, '5D3'),
     '5D2':   (15600, '5D2'),
@@ -57,6 +58,7 @@ BODIES = {
 # for each group of bodies that shares one
 MATRICES = {
     '6D':    (7034, -804, -1014, -4420, 12564, 2058, -851, 1994, 5758),
+    '6D2':   (6875, -970, -932, -4691, 12459, 2501, -874, 1953, 5809),
     '5D3':   (6722, -635, -963, -4287, 12460, 2028, -908, 2162, 5668),
     '5D2':   (4716, 603, -830, -7798, 15474, 2480, -1496, 1937, 6651),
     '7D':    (6844, -996, -856, -3876, 11761, 2396, -593, 1772, 6198),
