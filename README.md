@@ -34,8 +34,10 @@ The camera side is free and open, for everyone.
 > 6D Mark II (Canon firmware 1.1.1), M-Film's first DIGIC 7 camera. The port draws through the
 > camera's compositor instead of the hardware palette the DIGIC 4/5 bodies have, keeps the
 > camera's own ISO, white balance and picture style when a roll loads (the look comes at
-> development, as on the 1300D), and adds the 6D Mark II's sensor to the darkroom. Build the
-> card files with a checkout of
+> development, as on the 1300D), and adds the 6D Mark II's sensor to the darkroom.
+>
+> A built zip is in [`dist/mfilm-6d2-111-0.3.0_BETA.zip`](dist/mfilm-6d2-111-0.3.0_BETA.zip)
+> (`dist/SHA256SUMS` has its checksum), or build it yourself with a checkout of
 > [magiclantern_simplified](https://github.com/reticulatedpines/magiclantern_simplified) at
 > commit `ed3e7c0` (the Midsummer 2025 release, which added 6D2 1.1.1 support):
 >
