@@ -29,6 +29,27 @@ The camera side is free and open, for everyone.
 
 </div>
 
+> **This fork: M-Film on the Canon EOS 6D Mark II.** This repository is
+> [M-Film](https://github.com/HNGSeries/mfilm-canon-film-simulation) 0.3.0 with a port to the
+> 6D Mark II (Canon firmware 1.1.1), M-Film's first DIGIC 7 camera. The port draws through the
+> camera's compositor instead of the hardware palette the DIGIC 4/5 bodies have, keeps the
+> camera's own ISO, white balance and picture style when a roll loads (the look comes at
+> development, as on the 1300D), and adds the 6D Mark II's sensor to the darkroom. Build the
+> card files with a checkout of
+> [magiclantern_simplified](https://github.com/reticulatedpines/magiclantern_simplified) at
+> commit `ed3e7c0` (the Midsummer 2025 release, which added 6D2 1.1.1 support):
+>
+> ```bash
+> ML_SRC=/path/to/magiclantern_simplified ml-dev/build_fork.sh 6D2.111
+> # card files in ml-dev/out/fork-6D2.111/ — zip them or copy them to the card
+> ```
+>
+> Everything testable off the camera has been: the module links for the 6D2 with every symbol
+> resolved, a real 6D Mark II CR2 develops on the PC build exactly as LibRaw reads it, and the
+> simulator test suite passes. What only the camera can tell — that it boots, draws and takes
+> keys — is untried: [TESTING.md](TESTING.md#canon-eos-6d-mark-ii) says how to install it and
+> what to report.
+
 ---
 
 ## A film camera, inside your camera

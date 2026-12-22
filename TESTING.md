@@ -55,6 +55,8 @@ its line in the *Modules* tab says why. Tell us what it says.
 
 On a [Canon EOS 1300D](#canon-eos-1300d) or [Canon EOS M2](#canon-eos-m2), read its section below
 first: the M2's card must not be formatted, and neither camera uses *Firmware ver.* → update.
+On a [Canon EOS 6D Mark II](#canon-eos-6d-mark-ii), read its section too: it installs as below,
+but it is the first DIGIC 7 camera here, and its section says what is different and what to watch.
 
 > **Taking the card out.** Each time, switch the camera off and open the card door, then wait for
 > the card light to blink and go out (or 5 seconds, even if it doesn't blink) before you take the
@@ -119,6 +121,36 @@ If your M2 has never run Magic Lantern, mlinstall may set it up as on the 1300D 
 but no one has tried it on an M2 yet. If you try, tell us what happened.
 
 Canon's newest firmware for the M2 is 1.0.4, and M-Film needs 1.0.3: stay on 1.0.3, don't update to 1.0.4.
+
+### Canon EOS 6D Mark II
+
+The first DIGIC 7 camera M-Film is built for, on Magic Lantern's own 6D Mark II support (its
+Midsummer 2025 release), which its developers call young: expect rough edges, and tell us what you
+see. It installs with the steps above (its zip has `ML-SETUP.FIR`). The camera must be on Canon
+firmware **1.1.1** exactly: MENU → *Firmware ver.* says which yours is, and Canon's site has the
+1.1.1 updater if it isn't.
+
+Good to know before you start:
+
+- **Loading a roll doesn't change the camera's settings here.** Magic Lantern can't set ISO, white
+  balance or picture style on this body yet (Canon's firmware takes those writes through a list it
+  checks, and lets none of these through), so the roll keeps what the camera is on. Set the white
+  balance to **Daylight** yourself (**Tungsten** for a tungsten film) and pick your ISO: the film's
+  look comes when the roll is developed, in the camera or in Darkrooms. The Settings page hides its
+  flash and ISO-lock items here for the same reason.
+- **The screen is new ground.** On every camera before this one, M-Film drew through a hardware
+  palette; the 6D Mark II draws through the camera's compositor instead, shared with Canon's own
+  screen. The film OS's pages, the darkroom's fades while a print develops, the viewfinder HUD in
+  LiveView and the top plate with LiveView off all go through new code: if something flickers,
+  stays on the screen when it shouldn't, or doesn't come up, that's exactly what a tester's report
+  is for.
+- **The readout shows no meter needle.** Canon's live meter reading hasn't been found on this body
+  yet, so the HUD lights the f-stop that is set and no other.
+- Magic Lantern's RAW video modules are not in the zip, and this port hasn't tried them: leave them
+  off the card.
+
+If it starts, shoot a short roll and develop it in the camera, and send `ML/FILMROLL.LOG` (System →
+*Debug log* turns it on) with what you saw either way.
 
 ## 3. What to try, and what to tell us
 
