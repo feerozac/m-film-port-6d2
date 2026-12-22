@@ -269,7 +269,9 @@ struct fos_hud
 {
     int lit;                    /* LEDs on (half-press, or always) */
     int blink;                  /* 0/1, toggles a few times a second */
-    int meter;                  /* the meter has a reading */
+    int meter;                  /* 1: the meter has a reading; 0: none right now; -1: the camera
+                                   has no live meter reading at all (the 6D2), and the scale is
+                                   left out rather than standing there without a needle */
     int fstop, widest, want;    /* indices into fos_fstops; want = what the meter asks for */
     char shutter[12];           /* "125", "2\"", "0.5\"" */
     int frame, exposures, finished, need_wind;

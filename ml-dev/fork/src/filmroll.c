@@ -2356,6 +2356,12 @@ static void hud_draw(int lit, int blink, int plate, int all, int only_stale)
         h.meter = 1;
         h.want = h.fstop + (ev8 * 3 + (ev8 >= 0 ? 4 : -4)) / 8;
     }
+    if (!FOS_METER)
+    {
+        /* no live meter reading on this camera (the 6D2): the HUD leaves the
+         * scale out instead of showing one the needle never lands on */
+        h.meter = -1;
+    }
     shutter_led(h.shutter, sizeof(h.shutter));
     h.frame = frames_shot + 1;
     h.exposures = roll_exposures;

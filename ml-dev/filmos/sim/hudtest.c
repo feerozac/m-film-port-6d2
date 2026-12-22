@@ -3,7 +3,8 @@
  * greys 38..79)
  *   hudtest [1|0|e|p] [liveview.ppm]   the picture: a 720 x 480 binary PPM;
  *   p: the top plate a DSLR shows instead when you shoot through the viewfinder
- *   HUD_STYLE=0..3 (classic, minimal, rangefinder, clean), HUD_BATT=percent, HUD_OUT=file.ppm */
+ *   HUD_STYLE=0..3 (classic, minimal, rangefinder, clean), HUD_BATT=percent, HUD_OUT=file.ppm,
+ *   HUD_METER=-1 a camera with no live meter reading (the 6D2): no scale drawn */
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -33,6 +34,7 @@ int main(int argc, char **argv)
     if (argc > 1 && argv[1][0] == 'e') { h.finished = 1; strcpy(h.shutter, "0.5\""); h.want = 30; }
     h.iso = 400;
     h.style = getenv("HUD_STYLE") ? atoi(getenv("HUD_STYLE")) : 0;
+    if (getenv("HUD_METER")) h.meter = atoi(getenv("HUD_METER"));   /* -1: a camera with no meter (the 6D2) */
     h.batt = getenv("HUD_BATT") ? atoi(getenv("HUD_BATT")) : 82;
     h.batt_exact = 1;
     h.flash = 1;

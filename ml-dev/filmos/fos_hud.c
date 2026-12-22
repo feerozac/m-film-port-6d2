@@ -198,6 +198,7 @@ static int counter(int x, int ty, int base, const struct fos_hud *h, int lit)
  * thirds, the needle where the light is against the aperture set */
 static void meter_line(int x0, int x1, int y, const struct fos_hud *h)
 {
+    if (h->meter < 0) return;                       /* a camera with no meter shows no scale */
     int mc = (x0 + x1) / 2, step = (x1 - x0) / 12;
     fill(mc - 6 * step, y, 12 * step + 1, 1, pal->gray[30]);
     for (int t = -6; t <= 6; t++)
@@ -511,32 +512,37 @@ void fos_hud_plate_rows(uint8_t *buf, int pitch, int y0, int rows, const struct 
     }
     seg_size(15, 26, 3, 6);
 
-    /* the meter: -2 .. +2 stops in thirds, the needle where the light is */
-    int my = 286, mx0 = 120, mx1 = W - 120, mc = (mx0 + mx1) / 2, step = (mx1 - mx0) / 12;
-    fill(mx0, my, mx1 - mx0, 1, p->gray[30]);
-    for (int t = -6; t <= 6; t++)
+    /* the meter: -2 .. +2 stops in thirds, the needle where the light is;
+     * on a camera with no live meter reading (meter < 0) the scale is left
+     * out, not left standing needle-less */
+    if (h->meter >= 0)
     {
-        int x = mc + t * step, big = t % 3 == 0;
-        fill(x, my - (big ? 10 : 5), t == 0 ? 3 : 1, big ? 20 : 10, p->gray[t == 0 ? 70 : big ? 45 : 25]);
-        if (big && t)
+        int my = 286, mx0 = 120, mx1 = W - 120, mc = (mx0 + mx1) / 2, step = (mx1 - mx0) / 12;
+        fill(mx0, my, mx1 - mx0, 1, p->gray[30]);
+        for (int t = -6; t <= 6; t++)
         {
-            snprintf(b, sizeof(b), "%+d", t / 3);
-            int tw = fos_text_w(&fos_font_xs, b, 0);
-            text_gray(&fos_font_xs, x - tw / 2, my + 30, b, 40, 0);
+            int x = mc + t * step, big = t % 3 == 0;
+            fill(x, my - (big ? 10 : 5), t == 0 ? 3 : 1, big ? 20 : 10, p->gray[t == 0 ? 70 : big ? 45 : 25]);
+            if (big && t)
+            {
+                snprintf(b, sizeof(b), "%+d", t / 3);
+                int tw = fos_text_w(&fos_font_xs, b, 0);
+                text_gray(&fos_font_xs, x - tw / 2, my + 30, b, 40, 0);
+            }
         }
-    }
-    text_gray(&fos_font_xs, mx0 - 70, my + 5, "UNDER", 30, 24);
-    text_gray(&fos_font_xs, mx1 + 16, my + 5, "OVER", 30, 24);
-    if (h->lit && h->meter)
-    {
-        int thirds = h->want - h->fstop;            /* + : brighter than the aperture set wants (over) */
-        int out = thirds > 6 || thirds < -6;
-        thirds = thirds > 6 ? 6 : thirds < -6 ? -6 : thirds;
-        if (!out || h->blink)
+        text_gray(&fos_font_xs, mx0 - 70, my + 5, "UNDER", 30, 24);
+        text_gray(&fos_font_xs, mx1 + 16, my + 5, "OVER", 30, 24);
+        if (h->lit && h->meter)
         {
-            int x = mc + thirds * step;
-            for (int r = 0; r < 14; r++)
-                fill(x - (14 - r) / 2, my - 26 + r, 14 - r + 1, 1, p->red);
+            int thirds = h->want - h->fstop;        /* + : brighter than the aperture set wants (over) */
+            int out = thirds > 6 || thirds < -6;
+            thirds = thirds > 6 ? 6 : thirds < -6 ? -6 : thirds;
+            if (!out || h->blink)
+            {
+                int x = mc + thirds * step;
+                for (int r = 0; r < 14; r++)
+                    fill(x - (14 - r) / 2, my - 26 + r, 14 - r + 1, 1, p->red);
+            }
         }
     }
 
