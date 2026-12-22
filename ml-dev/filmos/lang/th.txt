@@ -1359,3 +1359,18 @@ Cine night film, tungsten blue
 
 Kodak's new cine daylight stock
 ฟิล์มหนังเดย์ไลต์ตัวใหม่ของ Kodak
+
+Push process
+ล้างแบบพุช
+
+None
+ไม่ใช้
+
++1 stop
++1 สต็อป
+
++2 stops
++2 สต็อป
+
+Develop rolls pushed, for film shot above box speed: contrast and grain rise, as a lab's longer development gives.
+ล้างฟิล์มแบบพุช สำหรับฟิล์มที่ถ่ายไวกว่าความไวกล่อง คอนทราสต์และเกรนเพิ่มขึ้น เหมือนแล็บล้างนานขึ้น

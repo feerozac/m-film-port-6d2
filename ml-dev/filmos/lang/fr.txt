@@ -1359,3 +1359,18 @@ Film ciné de nuit, bleu tungstène
 
 Kodak's new cine daylight stock
 Le nouveau film ciné lumière du jour de Kodak
+
+Push process
+Développement poussé
+
+None
+Aucun
+
++1 stop
++1 IL
+
++2 stops
++2 IL
+
+Develop rolls pushed, for film shot above box speed: contrast and grain rise, as a lab's longer development gives.
+Développe les pellicules poussées, pour un film exposé au-dessus de sa sensibilité nominale : le contraste et le grain montent, comme le donne un développement plus long au labo.

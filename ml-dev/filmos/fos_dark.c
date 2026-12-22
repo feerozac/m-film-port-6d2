@@ -864,6 +864,7 @@ static void next_job()
                 fos_dev_big(dev, dv_size, zoom);
             }
             if (dev && fos_port_get(FS_STAMP)) fos_dev_stamp(dev, 1);
+            if (dev && fos_port_get(FS_PUSH)) fos_dev_push(dev, fos_port_get(FS_PUSH));
             frame_t0 = ui_now;
             ghost_t = 100000;
             ghost_final = 0;

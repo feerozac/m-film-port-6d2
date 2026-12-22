@@ -375,6 +375,8 @@ static const char *const iso_choices[] = { N_("Free"), N_("Locked") };
 static const char *const flip_choices[] = { N_("Auto"), N_("Normal"), N_("Upside down"), N_("Mirrored") };
 /* i18n: mdb */
 static const char *const size_choices[] = { N_("Small"), N_("Medium"), N_("Large") };
+/* i18n: mdb */
+static const char *const push_choices[] = { N_("None"), N_("+1 stop"), N_("+2 stops") };
 
 /* i18n: md sm */
 static const struct item settings_items[] =
@@ -383,6 +385,7 @@ static const struct item settings_items[] =
     { N_("Exposure simulation"), IT_TOGGLE, FS_EXPSIM, 0, 0, N_("On: LiveView shows the exposure you'll get. Off: bright, to focus a manual lens.") },
     { N_("Print size"), IT_CHOICE, FS_SIZE, size_choices, FOS_SIZES, N_("How big the darkroom develops. Bigger prints zoom in further and take longer.") },
     { N_("Date stamp"), IT_TOGGLE, FS_STAMP, 0, 0, N_("The day it was shot in the corner of each print, like a compact's data back.") },
+    { N_("Push process"), IT_CHOICE, FS_PUSH, push_choices, FOS_PUSHES, N_("Develop rolls pushed, for film shot above box speed: contrast and grain rise, as a lab's longer development gives.") },
     { N_("Film mode"), IT_CHOICE, FS_MODE, mode_choices, 2, N_("Basic: a finished roll goes straight to the darkroom. Realistic: rewind it first.") },
     { N_("Film ISO"), IT_CHOICE, FS_ISO_LOCK, iso_choices, 2, N_("Locked: the ISO stays at the film's while a roll is in. Free: turn it as you like.") },
     { N_("Flash"), IT_TOGGLE, FS_FLASH, 0, 0, N_("On: a flash that is raised, or on the hot shoe, fires. Off: it never does.") },

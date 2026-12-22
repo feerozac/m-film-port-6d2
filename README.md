@@ -36,6 +36,10 @@ The camera side is free and open, for everyone.
 > camera's own ISO, white balance and picture style when a roll loads (the look comes at
 > development, as on the 1300D), and adds the 6D Mark II's sensor to the darkroom.
 >
+> The fork also adds **push processing** (*Settings → Push process*, every camera): the darkroom
+> develops rolls pushed +1 or +2 stops, for film shot above box speed — contrast and grain rise,
+> as a lab's longer development gives, and a slide comes up a stop a push besides.
+>
 > A built zip is in [`dist/mfilm-6d2-111-0.3.0_BETA.zip`](dist/mfilm-6d2-111-0.3.0_BETA.zip)
 > (`dist/SHA256SUMS` has its checksum), or build it yourself with a checkout of
 > [magiclantern_simplified](https://github.com/reticulatedpines/magiclantern_simplified) at

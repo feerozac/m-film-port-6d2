@@ -150,6 +150,10 @@ void fos_dev_big(struct fos_dev *d, int size, const char *zoom);
 int  fos_dev_made(const struct fos_dev *d, int *w, int *h);     /* FOS_SIZE_*, and the JPEG's size */
 /* the date in the corner of the print, from when (before the first step) */
 void fos_dev_stamp(struct fos_dev *d, int on);
+
+/* develop this frame's roll pushed (0..FOS_PUSHES-1 stops), before the first step: contrast and
+ * grain up as a lab's longer development gives, a slide up a stop a push besides */
+void fos_dev_push(struct fos_dev *d, int stops);
 /* forget the film table (leaving the darkroom) */
 void fos_dev_release();
 

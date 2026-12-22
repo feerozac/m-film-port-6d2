@@ -1359,3 +1359,18 @@ Noční kinofilm, žárovková modř
 
 Kodak's new cine daylight stock
 Nový denní kinofilm Kodak
+
+Push process
+Push proces
+
+None
+Žádný
+
++1 stop
++1 stupeň
+
++2 stops
++2 stupně
+
+Develop rolls pushed, for film shot above box speed: contrast and grain rise, as a lab's longer development gives.
+Vyvolávat filmy push procesem, pro film exponovaný nad krabicovou citlivost: kontrast a zrno rostou, jako při delším vyvolávání v laboratoři.

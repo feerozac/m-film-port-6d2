@@ -1359,3 +1359,18 @@ Kinowy film nocny, żarowy błękit
 
 Kodak's new cine daylight stock
 Nowy kinowy film dzienny Kodaka
+
+Push process
+Wywoływanie push
+
+None
+Brak
+
++1 stop
++1 stopień
+
++2 stops
++2 stopnie
+
+Develop rolls pushed, for film shot above box speed: contrast and grain rise, as a lab's longer development gives.
+Wywołuj rolki pushem, dla filmu naświetlonego powyżej czułości nominalnej: kontrast i ziarno rosną, jak daje dłuższe wywoływanie w laboratorium.

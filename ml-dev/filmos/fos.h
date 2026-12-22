@@ -126,6 +126,10 @@ enum
     FS_SIZE,            /* the darkroom's prints: FOS_SIZE_S (the screen's 720 x 480), _M (a third of the sensor
                            each way), _L (half of it) */
     FS_STAMP,           /* the date in the corner of each print, as a compact camera's data back puts it */
+    FS_PUSH,            /* push processing: the darkroom develops every roll pushed this many stops
+                           (0..FOS_PUSHES-1), as a lab over-develops a film rated above box speed.
+                           Contrast and grain rise; a slide is also brightened a stop a push, since
+                           no scanner rescues it. */
     FS_RECENT,          /* the films loaded last, newest in the low byte: film + 1 in each byte, 0 = none */
     FS_FADE,            /* the short fade between screens (shelf, darkroom, prints); 0: every screen changes at once */
     FS_CANON_OFF,       /* Canon's own LiveView graphics kept off the viewfinder (its exposure scale drew over
@@ -156,6 +160,9 @@ enum { FOS_HUD_CLASSIC,     /* an SLR's: red LEDs and the meter's needle on a ba
 
 /* print sizes (FS_SIZE) */
 enum { FOS_SIZE_S, FOS_SIZE_M, FOS_SIZE_L, FOS_SIZES };
+
+/* push processing (FS_PUSH): none, one stop, two stops */
+#define FOS_PUSHES 3
 
 enum
 {

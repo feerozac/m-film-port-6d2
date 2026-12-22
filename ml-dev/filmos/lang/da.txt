@@ -1359,3 +1359,18 @@ Kino-natfilm, tungsten-blå
 
 Kodak's new cine daylight stock
 Kodaks nye kino-dagslysfilm
+
+Push process
+Push-fremkaldelse
+
+None
+Ingen
+
++1 stop
++1 stop
+
++2 stops
++2 stop
+
+Develop rolls pushed, for film shot above box speed: contrast and grain rise, as a lab's longer development gives.
+Fremkald rullerne pushet, til film eksponeret over æskens følsomhed: kontrast og korn stiger, som laboratoriets længere fremkaldelse giver.

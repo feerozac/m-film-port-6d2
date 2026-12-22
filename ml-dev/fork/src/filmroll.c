@@ -101,6 +101,7 @@ static CONFIG_INT("filmroll.hud_style", hud_style,        0);   /* FOS_HUD_*: cl
 static CONFIG_INT("filmroll.hud_batt",  hud_batt,         1);   /* the battery on the HUD */
 static CONFIG_INT("filmroll.size",      print_size,       1);   /* FOS_SIZE_*: the darkroom's prints (S, M, L) */
 static CONFIG_INT("filmroll.stamp",     date_stamp,       0);   /* the date in the corner of each print */
+static CONFIG_INT("filmroll.push",      push_process,     0);   /* develop rolls pushed this many stops (0..FOS_PUSHES-1) */
 static CONFIG_INT("filmroll.recent",    recent_films,     0);   /* the films loaded last (FS_RECENT) */
 static CONFIG_INT("filmroll.iso_lock",  iso_lock,         0);   /* the film's ISO held while a roll is in (FS_ISO_LOCK) */
 static CONFIG_INT("filmroll.fav",       fav_films,        0);   /* the starred films: the first four (FS_FAV) */
@@ -1893,6 +1894,7 @@ static int *setting_var(int s)
         case FS_HUD_BATT:   return &hud_batt;
         case FS_SIZE:       return &print_size;
         case FS_STAMP:      return &date_stamp;
+        case FS_PUSH:       return &push_process;
         case FS_RECENT:     return &recent_films;
         case FS_ISO_LOCK:   return &iso_lock;
         case FS_FAV:        return &fav_films;
@@ -1944,6 +1946,7 @@ int fos_port_get(int s)
     if (s == FS_WIND) return wind_mode ? 1 : 0;
     if (s == FS_HUD_STYLE) return COERCE(hud_style, 0, FOS_HUD_STYLES - 1);
     if (s == FS_SIZE) return COERCE(print_size, 0, FOS_SIZES - 1);
+    if (s == FS_PUSH) return COERCE(push_process, 0, FOS_PUSHES - 1);
     if (s == FS_CANON_OFF && !FOS_LV_ONLY) return -1;   /* a DSLR always holds Canon's screen under ours */
     return v ? *v : 0;
 }

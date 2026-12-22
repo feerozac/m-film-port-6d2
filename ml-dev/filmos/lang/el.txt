@@ -1359,3 +1359,18 @@ Cine night film, tungsten blue
 
 Kodak's new cine daylight stock
 Το νέο φιλμ σινεμά ημέρας της Kodak
+
+Push process
+Εμφάνιση push
+
+None
+Καθόλου
+
++1 stop
++1 στοπ
+
++2 stops
++2 στοπ
+
+Develop rolls pushed, for film shot above box speed: contrast and grain rise, as a lab's longer development gives.
+Εμφάνιση των φιλμ με push, για φιλμ τραβηγμένο πάνω από την ονομαστική ευαισθησία: η αντίθεση και ο κόκκος αυξάνονται, όπως δίνει η μεγαλύτερη εμφάνιση στο εργαστήριο.

@@ -1359,3 +1359,18 @@ Película de cine nocturna, azul tungsteno
 
 Kodak's new cine daylight stock
 La nueva película de cine luz día de Kodak
+
+Push process
+Revelado forzado
+
+None
+Ninguno
+
++1 stop
++1 paso
+
++2 stops
++2 pasos
+
+Develop rolls pushed, for film shot above box speed: contrast and grain rise, as a lab's longer development gives.
+Revela los rollos forzados, para película expuesta por encima de su sensibilidad nominal: suben el contraste y el grano, como da el revelado más largo del laboratorio.

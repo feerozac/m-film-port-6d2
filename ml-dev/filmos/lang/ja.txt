@@ -1359,3 +1359,18 @@ Cine night film, tungsten blue
 
 Kodak's new cine daylight stock
 Kodakの新しいシネ用デイライト
+
+Push process
+増感現像
+
+None
+なし
+
++1 stop
++1段
+
++2 stops
++2段
+
+Develop rolls pushed, for film shot above box speed: contrast and grain rise, as a lab's longer development gives.
+箱の感度より高く撮ったフィルムのために、ロールを増感現像する。ラボの長い現像と同じく、コントラストと粒子が増える。

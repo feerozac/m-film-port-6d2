@@ -1359,3 +1359,18 @@ Cine night film, tungsten blue
 
 Kodak's new cine daylight stock
 Kodak의 새 시네 데이라이트 필름
+
+Push process
+증감 현상
+
+None
+없음
+
++1 stop
++1스톱
+
++2 stops
++2스톱
+
+Develop rolls pushed, for film shot above box speed: contrast and grain rise, as a lab's longer development gives.
+박스 감도보다 높게 찍은 필름을 위해 롤을 증감 현상합니다. 현상소의 긴 현상처럼 대비와 입자가 늘어납니다.

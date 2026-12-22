@@ -1359,3 +1359,18 @@ Elokuvan yöfilmi, keinovalon sini
 
 Kodak's new cine daylight stock
 Kodakin uusi päivänvalo-elokuvafilmi
+
+Push process
+Push-kehitys
+
+None
+Ei mitään
+
++1 stop
++1 aukko
+
++2 stops
++2 aukkoa
+
+Develop rolls pushed, for film shot above box speed: contrast and grain rise, as a lab's longer development gives.
+Kehitä rullat pushattuna, kun filmi on valotettu nimellisherkkyyttä suuremmalla herkkyydellä: kontrasti ja rakeisuus kasvavat, kuten laboratorion pidempi kehitys antaa.

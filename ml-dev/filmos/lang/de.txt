@@ -1359,3 +1359,18 @@ Kino-Nachtfilm, Kunstlichtblau
 
 Kodak's new cine daylight stock
 Kodaks neuer Kino-Tageslichtfilm
+
+Push process
+Push-Entwicklung
+
+None
+Keine
+
++1 stop
++1 Stufe
+
++2 stops
++2 Stufen
+
+Develop rolls pushed, for film shot above box speed: contrast and grain rise, as a lab's longer development gives.
+Filme gepusht entwickeln, für über Nennempfindlichkeit belichteten Film: Kontrast und Korn nehmen zu, wie längere Entwicklung im Labor sie gibt.

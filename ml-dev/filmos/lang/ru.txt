@@ -1359,3 +1359,18 @@ Cine night film, tungsten blue
 
 Kodak's new cine daylight stock
 Новая дневная киноплёнка Kodak
+
+Push process
+Пуш-процесс
+
+None
+Нет
+
++1 stop
++1 ступень
+
++2 stops
++2 ступени
+
+Develop rolls pushed, for film shot above box speed: contrast and grain rise, as a lab's longer development gives.
+Проявлять плёнки с пушем, для плёнки, снятой выше номинальной чувствительности: контраст и зерно растут, как даёт более долгая проявка в лаборатории.

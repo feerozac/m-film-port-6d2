@@ -1359,3 +1359,18 @@ Cine night film, tungsten blue
 
 Kodak's new cine daylight stock
 فيلم Kodak السينمائي النهاري الجديد
+
+Push process
+تحميض بالدفع (Push)
+
+None
+بدون
+
++1 stop
+‎+1 ستوب
+
++2 stops
+‎+2 ستوب
+
+Develop rolls pushed, for film shot above box speed: contrast and grain rise, as a lab's longer development gives.
+تحميض الأفلام بدفع زائد، لفيلم صُوِّر فوق حساسيته الاسمية: يزداد التباين والحبيبات، كما يعطي التحميض الأطول في المعمل.

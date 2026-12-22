@@ -1359,3 +1359,18 @@ Mozis éjszakai film, műfényes kék
 
 Kodak's new cine daylight stock
 A Kodak új nappali mozifilmje
+
+Push process
+Push-hívás
+
+None
+Nincs
+
++1 stop
++1 fényérték
+
++2 stops
++2 fényérték
+
+Develop rolls pushed, for film shot above box speed: contrast and grain rise, as a lab's longer development gives.
+A tekercsek push-hívása, a névleges érzékenység fölött exponált filmhez: a kontraszt és a szemcse nő, ahogy a labor hosszabb hívása adja.

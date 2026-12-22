@@ -1359,3 +1359,18 @@ Filme de cinema noturno, azul tungstênio
 
 Kodak's new cine daylight stock
 O novo filme de cinema luz do dia da Kodak
+
+Push process
+Revelação forçada
+
+None
+Nenhuma
+
++1 stop
++1 stop
+
++2 stops
++2 stops
+
+Develop rolls pushed, for film shot above box speed: contrast and grain rise, as a lab's longer development gives.
+Revela os rolos forçados, para filme exposto acima da sensibilidade nominal: o contraste e o grão sobem, como dá a revelação mais longa do laboratório.

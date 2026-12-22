@@ -170,6 +170,7 @@ int main(int argc, char **argv)
     /* FOS_SIZE=1|2: the bigger print (M, L) as the JPEG, FOS_ZOOM: its zoom file; FOS_STAMP=1: the date on it */
     if (getenv("FOS_SIZE")) fos_dev_big(d, atoi(getenv("FOS_SIZE")), getenv("FOS_ZOOM"));
     if (getenv("FOS_STAMP")) fos_dev_stamp(d, 1);
+    if (getenv("FOS_PUSH")) fos_dev_push(d, atoi(getenv("FOS_PUSH")));
     while ((p = fos_dev_step(d, 40)) >= 0 && p < 1000) steps++;
     if (p < 0) { fprintf(stderr, "%s: %s\n", argv[a], fos_dev_error(d)); fos_dev_free(d); return 1; }
     printf("%s: %d ms, %d steps\n", argv[a], fos_port_ms() - t0, steps);

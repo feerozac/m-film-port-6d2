@@ -178,16 +178,35 @@ static int cineon_encode(float lin)
     return v < 0 ? 0 : v > 1 ? 65535 : (int) (v * 65535 + 0.5f);
 }
 
+/* The linear -> grid mapping, with the roll's push. Push processing develops
+ * the negative further: its density curve comes out steeper, so each stop of
+ * the scene writes more density. Here the density is the Cineon code the
+ * film's table is read by, so a push scales the code away from mid grey
+ * (+14% a stop, a second stop a little less, as a lab's times go) and the
+ * table itself - the print, the film's shoulder and toe - stays the one the
+ * card carries (#124: the camera mixes no tables). */
+static int cin_push = 0;
+
+static void cin_build(int push)
+{
+    int mid = cineon_encode(0.18f);
+    int g256 = 256 + (push > 0 ? 38 * push - 2 * push * (push - 1) : 0);
+    for (int i = 0; i < 4096 + 3841; i++)
+    {
+        int code = cineon_encode((i < 4096 ? i : 4096 + (i - 4096) * 16) / 4096.0f);
+        code = mid + (((code - mid) * g256) >> 8);
+        code = code < 0 ? 0 : code > 65535 ? 65535 : code;
+        tab->cin[i] = (uint16_t) ((code * ((GRID - 1) * 256)) >> 16);
+    }
+    cin_push = push;
+}
+
 static int tables_ready()
 {
     if (tab) return 1;
     tab = fos_port_alloc(sizeof(*tab));
     if (!tab) return 0;
-    for (int i = 0; i < 4096 + 3841; i++)
-    {
-        int code = cineon_encode((i < 4096 ? i : 4096 + (i - 4096) * 16) / 4096.0f);
-        tab->cin[i] = (uint16_t) ((code * ((GRID - 1) * 256)) >> 16);
-    }
+    cin_build(cin_push);
     lut_film = -1;
     return 1;
 }
@@ -438,6 +457,9 @@ struct fos_dev
     struct fos_jpeg *bjpeg;
     void *bzoom;
     int bfail;                          /* 1: the JPEG couldn't all be written */
+
+    /* push processing (fos_dev_push): the roll developed this many stops pushed */
+    int push;
 
     /* the date in the corner (fos_dev_stamp): its mask at the screen's size and at the big print's */
     int stamp;
@@ -2096,6 +2118,17 @@ void fos_dev_stamp(struct fos_dev *d, int on)
     if (d) d->stamp = on;
 }
 
+void fos_dev_push(struct fos_dev *d, int stops)
+{
+    if (d) d->push = stops < 0 ? 0 : stops > FOS_PUSHES - 1 ? FOS_PUSHES - 1 : stops;
+}
+
+/* pushed film is grainier: about half as much again a stop */
+FOS_INLINE float push_grain(const struct fos_dev *d, float grain)
+{
+    return d->push ? grain * (float) (256 + 115 * d->push) / 256.0f : grain;
+}
+
 int fos_dev_made(const struct fos_dev *d, int *w, int *h)
 {
     int pw = d && d->rows_axis_x ? d->ow : FOS_PRINT_W;
@@ -2275,7 +2308,11 @@ static void stage_key(struct fos_dev *d)
     /* The film stock's balance is not applied here any more: the frame comes
      * balanced as the camera was, and loading a roll put the camera on the
      * film stock's Kelvin. Shifting again would count it twice (#115). */
-    float k = exp2f(ev + d->look->ev);
+    /* A pushed slide comes up a stop a push: shot above box speed, the first
+     * developer's longer run is what brings it back, and no scanner rescues a
+     * slide here. A pushed negative needs nothing: the scanner's key already
+     * sets the exposure. */
+    float k = exp2f(ev + d->look->ev + (d->look->slide ? d->push : 0));
 #ifdef FOS_DEV_TEST
     /* FOS_EV: the scanner's exposure held from outside, in stops: the whole
      * of what the picture is multiplied by before the film stock, the film
@@ -2291,7 +2328,8 @@ static void stage_key(struct fos_dev *d)
 #endif
     for (int c = 0; c < 3; c++) d->mul[c] = (int) (k * 4096 + 0.5f);
 #ifdef FOS_DEV_TEST
-    fprintf(stderr, "film: %s, mul %d %d %d\n", fos_films[d->film].key, d->mul[0], d->mul[1], d->mul[2]);
+    fprintf(stderr, "film: %s, mul %d %d %d, push %d\n", fos_films[d->film].key,
+            d->mul[0], d->mul[1], d->mul[2], d->push);
 #endif
 }
 
@@ -3268,7 +3306,7 @@ static __attribute__((noinline)) void stage_finish(struct fos_dev *d, int y)
     grain_taps(c, &q3, &q2, &q1, &q0);
     /* the clump is the print's own width's, as the enlargement's is: the screen print is only
      * FOS_PRINT_W wide on a landscape frame, and a portrait or cropped one is narrower still */
-    int grain = grain_strength(L->grain, pw, grain_half_w(d->crop_w, d->crop_h, d->rows_axis_x), q3, q2, q1, q0);
+    int grain = grain_strength(push_grain(d, L->grain), pw, grain_half_w(d->crop_w, d->crop_h, d->rows_axis_x), q3, q2, q1, q0);
     if (grain) finish_grain(o + 3 * px0, pw, pw, d->seed, grain, L->mono, px0, y, q3, q2, q1, q0);
 }
 
@@ -3487,7 +3525,7 @@ static __attribute__((noinline)) void big_finish(struct fos_dev *d, int y, uint8
     finish_lut(d->bcam, rgb, bw);
     int c = grain_clump(L, bw, grain_ref(d)), q3, q2, q1, q0;
     grain_taps(c, &q3, &q2, &q1, &q0);
-    int grain = grain_strength(L->grain, bw, grain_half_w(d->crop_w, d->crop_h, d->rows_axis_x), q3, q2, q1, q0);
+    int grain = grain_strength(push_grain(d, L->grain), bw, grain_half_w(d->crop_w, d->crop_h, d->rows_axis_x), q3, q2, q1, q0);
     if (grain) finish_grain(rgb, bw, bw, d->seed, grain, L->mono, 0, y, q3, q2, q1, q0);
     stamp_row(d->smask[1], d->sm_w[1], d->sm_h[1], rgb, bw, d->bh, y, L->mono);
 }
@@ -3574,6 +3612,7 @@ static int dev_step(struct fos_dev *d, int budget_ms)
         {
             case ST_OPEN:
                 if (!tables_ready()) return fail_mem(d, (int) sizeof(*tab));
+                if (d->push != cin_push) cin_build(d->push);
                 d->f = fos_port_open(d->cr2, 0);
                 if (!d->f) return fail(d, /* i18n: xs */ N_("can't open the RAW file"));
                 d->file_at = -1;
