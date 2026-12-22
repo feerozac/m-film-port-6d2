@@ -932,6 +932,19 @@ static void film_ui_open()
     if (fos_shadow) memset(fos_shadow, 0, FOS_W * FOS_H);
     fos_rgba_clear();
     fos_rgba_flush();
+    /* once: the layer as Canon reports it, against what this port assumes
+     * (960 x 540, the screen at +120,+30). A first tester's log says at a
+     * glance whether a wrong screen is geometry or something else. */
+    static int marv_logged = 0;
+    if (!marv_logged && rgb_vram_info)
+    {
+        marv_logged = 1;
+        dbg("film os: RGBA layer %dx%d at %x (opacity %x, flags %x); assumed %dx%d, screen offset %d",
+            (int) rgb_vram_info->width, (int) rgb_vram_info->height,
+            (uint32_t) (uintptr_t) rgb_vram_info->bitmap_data,
+            (uint32_t) (uintptr_t) rgb_vram_info->opacity_data, (uint32_t) rgb_vram_info->flags,
+            BMPPITCH, BMP_VRAM_SIZE / BMPPITCH, BMP_HDMI_OFFSET);
+    }
 #endif
     ui_last_mode_poke = get_ms_clock();
     dbg("film os: open; Canon GUI mode %d (asked %d) after %d ms, hold %s; display %s before, %s at the hold (waited %d ms)",
@@ -2515,12 +2528,6 @@ static void hud_step()
         return;
     }
     drawn = 1;
-#ifdef FEATURE_VRAM_RGBA
-    /* ours over whatever Canon drew in the shared layer, every step: bmp.c's
-     * task converts the canvas at 20 fps at most, and skips its 0-pixels, so
-     * this costs little when nothing changed */
-    ml_refresh_display_needed = 1;
-#endif
 #if !FOS_LV_ONLY
     plate_overdrawn();
 #endif
@@ -2568,6 +2575,14 @@ static void hud_step()
         if (all && !plate) fos_rgba_clear();
 #endif
         hud_draw(lit, blink, plate, all, !changed);
+#ifdef FEATURE_VRAM_RGBA
+        /* ours over whatever Canon drew in the shared layer, now that rows
+         * changed: bmp.c's task converts the canvas and recomposes. The blink
+         * bit in sig lands here every 400 ms anyway, so the HUD reasserts
+         * itself at that beat without converting the screen 20 times a
+         * second while nothing moves. */
+        ml_refresh_display_needed = 1;
+#endif
         plate_drawn = plate;
 #if !FOS_LV_ONLY
         plate_on_screen = plate;
