@@ -1,0 +1,4 @@
+# the shelf opens and settles: the status bar as it must always be
+noroll
+open shelf
+2400 end

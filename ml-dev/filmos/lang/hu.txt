@@ -1,0 +1,1361 @@
+# M-Film Canon in Hungarian: each text of the film OS as its sources have it (the English), and under it
+# the translation. tools/i18n/pack.py builds the camera's file from this; tools/i18n/README.md says how.
+
+under a minute
+egy percen belül
+
+about %d min
+kb. %d perc
+
+about %d h %02d min
+kb. %d óra %02d perc
+
+Jan
+jan.
+
+Feb
+febr.
+
+Mar
+márc.
+
+Apr
+ápr.
+
+May
+máj.
+
+Jun
+jún.
+
+Jul
+júl.
+
+Aug
+aug.
+
+Sep
+szept.
+
+Oct
+okt.
+
+Nov
+nov.
+
+Dec
+dec.
+
+D MMM YYYY
+YYYY. MMM D.
+
+DARKROOM
+SÖTÉTKAMRA
+
+Darkroom
+Sötétkamra
+
+No rolls yet — finish one, rewind it, and it waits here.
+Még nincs tekercs — fényképezz végig egyet, csévéld vissza, és itt vár.
+
+No rolls yet — finish one, and it waits here.
+Még nincs tekercs — fényképezz végig egyet, és itt vár.
+
+%d roll to develop · %d frames · %s
+%d előhívandó tekercs · %d kocka · %s
+
+%d rolls to develop · %d frames · %s
+%d előhívandó tekercs · %d kocka · %s
+
+Everything is developed · %d roll of prints
+Minden előhívva · %d tekercs kép
+
+Everything is developed · %d rolls of prints
+Minden előhívva · %d tekercs kép
+
+Faster: Darkrooms on a computer
+Gyorsabb: Darkrooms számítógépen
+
+Faster: Darkrooms on a computer · mfilm.app
+Gyorsabb: Darkrooms számítógépen · mfilm.app
+
+Develop %d
+%d előhívása
+
+Develop all
+Összes előhívása
+
+Unmark
+Jelölés törlése
+
+Mark
+Jelölés
+
+Rewind roll
+Tekercs visszacsévélése
+
+Finish roll
+Tekercs befejezése
+
+Prints
+Képek
+
+Delete
+Törlés
+
+Develop again
+Előhívás újra
+
+Back
+Vissza
+
+Roll %03d rewound
+%03d. tekercs visszacsévélve
+
+Roll %03d finished
+%03d. tekercs befejezve
+
+Clearing its prints…
+Képek törlése…
+
+Deleting…
+Törlés…
+
+No frames shot on it yet
+Még nincs rajta felvétel
+
+Still in the camera — rewind it first (SET)
+Még a gépben van — előbb csévéld vissza (SET)
+
+Still in the camera — finish it first (SET)
+Még a gépben van — előbb fejezd be (SET)
+
+Nothing to develop
+Nincs mit előhívni
+
+No rolls yet
+Még nincs tekercs
+
+Its prints could not all be cleared
+Nem minden képet sikerült törölni
+
+Not all of it could be deleted
+Nem mindent sikerült törölni
+
+Deleted
+Törölve
+
+Roll %03d · %d frame · %s
+%03d. tekercs · %d kocka · %s
+
+Roll %03d · %d frames · %s
+%03d. tekercs · %d kocka · %s
+
+IN CAMERA
+A GÉPBEN
+
+DEVELOPED
+ELŐHÍVVA
+
+%d OF %d DEVELOPED
+%d / %d ELŐHÍVVA
+
+TO DEVELOP
+ELŐHÍVANDÓ
+
+Small
+Kicsi
+
+Medium
+Közepes
+
+Large
+Nagy
+
+Develop roll %03d again?
+Újra előhívod a(z) %03d. tekercset?
+
+New prints of its %d frame, as set now, dated · %s · %s
+Új képek %d kockáról, a mostani beállítással, dátummal · %s · %s
+
+New prints of its %d frames, as set now, dated · %s · %s
+Új képek %d kockáról, a mostani beállítással, dátummal · %s · %s
+
+New prints of its %d frame, as set now · %s · %s
+Új képek %d kockáról, a mostani beállítással · %s · %s
+
+New prints of its %d frames, as set now · %s · %s
+Új képek %d kockáról, a mostani beállítással · %s · %s
+
+Size: %s
+Méret: %s
+
+Cancel
+Mégse
+
+Rewind roll %03d?
+Visszacsévéled a(z) %03d. tekercset?
+
+Finish roll %03d?
+Befejezed a(z) %03d. tekercset?
+
+%d frame stays unexposed. It then waits here to be developed.
+%d kocka exponálatlan marad. A tekercs aztán itt várja az előhívást.
+
+%d frames stay unexposed. It then waits here to be developed.
+%d kocka exponálatlan marad. A tekercs aztán itt várja az előhívást.
+
+It then waits here to be developed.
+A tekercs aztán itt várja az előhívást.
+
+Rewind
+Visszacsévélés
+
+Finish
+Befejezés
+
+the screen's 720 × 480
+a kijelző 720 × 480-a
+
+a third of the sensor each way, zoom
+az érzékelő harmada mindkét irányban, zoom
+
+half the sensor each way, more zoom
+az érzékelő fele mindkét irányban, nagyobb zoom
+
+The battery is low. Develop?
+Az akku gyenge. Előhívod?
+
+Continuous AF is on: the lens may hunt. Turn it off or set the lens to MF.
+A folyamatos AF be van kapcsolva: az objektív keresgélhet. Kapcsold ki, vagy állítsd MF-re.
+
+Develop %d roll?
+Előhívsz %d tekercset?
+
+Develop %d rolls?
+Előhívsz %d tekercset?
+
+%d frame · %s: %s · %s
+%d kocka · %s: %s · %s
+
+%d frames · %s: %s · %s
+%d kocka · %s: %s · %s
+
+Develop
+Előhívás
+
+Delete its prints?
+Törlöd a képeit?
+
+Delete roll %03d?
+Törlöd a(z) %03d. tekercset?
+
+Delete all of roll %03d?
+Törlöd a teljes %03d. tekercset?
+
+Its %d frame, prints and log. They can't come back.
+%d kockája, képei és naplója. Nem hozhatók vissza.
+
+Its %d frames, prints and log. They can't come back.
+%d kockája, képei és naplója. Nem hozhatók vissza.
+
+Prints only keeps the RAW files and the log.
+A Csak képek megtartja a RAW fájlokat és a naplót.
+
+Its JPEGs in DCIM go too.
+A DCIM-ben lévő JPEG-jei is törlődnek.
+
+Prints only
+Csak képek
+
+Whole roll
+Teljes tekercs
+
+Keep
+Megtartás
+
+Not enough memory for the darkroom.
+Nincs elég memória a sötétkamrához.
+
+Shot rolls appear here once they are rewound.
+A kész tekercsek visszacsévélés után itt jelennek meg.
+
+Shot rolls appear here once they are finished.
+A kész tekercsek befejezés után itt jelennek meg.
+
+%s has left the shelf — the RAWs are still on the card
+%s már nincs a polcon — a RAW-ok még a kártyán vannak
+
+%s was shot as JPEG — set Image quality to RAW
+%s JPEG-ben készült — állítsd a képminőséget RAW-ra
+
+%d frames were shot as JPEG — set Image quality to RAW
+%d kocka JPEG-ben készült — állítsd a képminőséget RAW-ra
+
+%s isn't on the card — was it deleted?
+%s nincs a kártyán — törölted?
+
+No RAW file — shoot with Image quality RAW
+Nincs RAW fájl — fényképezz RAW képminőséggel
+
+Not enough memory
+Nincs elég memória
+
+Frame %d: %s
+%d. kocka: %s
+
+Not enough memory to develop
+Nincs elég memória az előhíváshoz
+
+Not enough memory for medium prints: small
+Kevés a memória közepes képhez: kicsi
+
+Not enough memory for large prints: medium
+Kevés a memória nagy képhez: közepes
+
+Not enough memory for large prints: small
+Kevés a memória nagy képhez: kicsi
+
+Mixing the chemistry
+A vegyszerek keverése
+
+Exposing the paper
+A papír exponálása
+
+Developer
+Előhívó
+
+Fixer · wash
+Fixáló · mosás
+
+Enlarging
+Nagyítás
+
+%d to go · %s
+még %d · %s
+
+DONE
+KÉSZ
+
+%d roll
+%d tekercs
+
+%d rolls
+%d tekercs
+
+%d print
+%d kép
+
+%d prints
+%d kép
+
+%d frame could not be developed
+%d kockát nem sikerült előhívni
+
+%d frames could not be developed
+%d kockát nem sikerült előhívni
+
+ROLL %03d
+%03d. TEKERCS
+
+Frame %d of %d
+%d. kocka / %d
+
+SMALL
+KICSI
+
+MEDIUM
+KÖZEPES
+
+LARGE
+NAGY
+
+See the prints
+Képek megtekintése
+
+Stop
+Állj
+
+Any button: screen back
+Bármely gomb: kijelző vissza
+
+Dim the screen
+Kijelző halványítása
+
+Keep the camera on
+A gép maradjon bekapcsolva
+
+Stop developing?
+Leállítod az előhívást?
+
+The prints made so far are kept; the rest wait in the darkroom.
+Az elkészült képek megmaradnak; a többi a sötétkamrában vár.
+
+Keep going
+Folytatás
+
+PRINTS
+KÉPEK
+
+No prints yet
+Még nincsenek képek
+
+Develop a roll in the darkroom and its prints show here.
+Hívj elő egy tekercset a sötétkamrában, és a képei itt jelennek meg.
+
+DEVELOPED SMALL: NO ZOOM
+KICSIBEN ELŐHÍVVA: NINCS ZOOM
+
+Frame %d was not developed
+A(z) %d. kocka nincs előhívva
+
+No contact sheet
+Nincs kontaktmásolat
+
+Develop the roll again to make it
+Hívd elő újra a tekercset, hogy elkészüljön
+
+%s was shot as JPEG: set Image quality to RAW
+%s JPEG-ben készült: állítsd a képminőséget RAW-ra
+
+%s isn't on the card
+%s nincs a kártyán
+
+No RAW file was logged for it
+Nincs hozzá naplózott RAW fájl
+
+%s · frame %d of %d
+%s · %d. kocka / %d
+
+SET SHEET   %s HIDE
+SET LAP   %s ELREJT
+
+ARROWS MOVE   SET OUT
+NYILAK MOZGAT   SET KI
+
+SET OPEN   WHEEL ROLLS
+SET MEGNYIT   TÁRCSA TEKERCSEK
+
+WHEEL ZOOM   SET SHEET
+TÁRCSA ZOOM   SET LAP
+
+can't read the file
+a fájl nem olvasható
+
+not a CR2 file
+nem CR2 fájl
+
+no RAW in this file
+ebben a fájlban nincs RAW
+
+can't read the RAW
+a RAW nem olvasható
+
+sRAW / mRAW: shoot full RAW
+sRAW / mRAW: teljes RAW-ban fényképezz
+
+can't open the RAW file
+a RAW fájl nem nyitható meg
+
+no colour table for this film on the card
+a kártyán nincs színtábla ehhez a filmhez
+
+can't write the print
+a kép nem írható
+
+Soft warm skin, gentle highlights
+Lágy, meleg bőr, finom csúcsfények
+
+Tungsten cine film, night goes blue
+Műfényes mozifilm, kék éjszaka
+
+Punchy colour, ultra fine grain
+Erős színek, ultrafinom szemcse
+
+Golden hour, all day long
+Aranyóra egész nap
+
+Green shadows, everyday snaps
+Zöld árnyékok, hétköznapi képek
+
+Vivid slide film, hard contrast
+Élénk diafilm, kemény kontraszt
+
+Classic B&W, forgiving latitude
+Klasszikus ff, megbocsátó
+
+Gritty contrast, street classic
+Nyers kontraszt, utcai klasszikus
+
+COLOUR
+SZÍNES
+
+SLIDE
+DIA
+
+B&W
+FF
+
+CINE
+MOZI
+
+This camera's M·FILM has no darkroom of its own,
+Ezen a gépen az M·FILM-nek nincs saját sötétkamrája,
+
+to leave the camera the memory it needs.
+hogy a gépnek maradjon elég memóriája.
+
+Your rolls are on the card, every frame in RAW:
+A tekercseid a kártyán vannak, minden kocka RAW-ban:
+
+develop them with Darkrooms on a computer.
+hívd elő őket a Darkroomsszal számítógépen.
+
+No film
+Nincs film
+
+Load a roll to start shooting
+Fűzz be tekercset a fotózáshoz
+
+%d shot · %d left
+%d kész · még %d
+
+End of roll · rewind to load
+Tekercs vége · csévéld vissza
+
+End of roll · ready to develop
+Tekercs vége · előhívásra kész
+
+HOME
+KEZDŐLAP
+
+Select
+Kiválasztás
+
+Open
+Megnyitás
+
+Settings
+Beállítások
+
+Camera
+Fényképezőgép
+
+Classic
+Klasszikus
+
+Minimal
+Minimál
+
+Rangefinder
+Távmérős
+
+Clean
+Tiszta
+
+Off
+Ki
+
+Load film
+Film befűzése
+
+Choose a stock and start shooting
+Válassz filmet és fényképezz
+
+%s · %d of %d
+%s · %d / %d
+
+%d left · the last frames · rewind the roll
+még %d · utolsó kockák · visszacsévélés
+
+%d left · the last frames · finish the roll
+még %d · utolsó kockák · befejezés
+
+Rewind roll %03d
+Visszacsévélés: %03d
+
+Develop roll %03d
+%03d. tekercs előhívása
+
+%s · all %d frames shot
+%s · mind a %d kocka kész
+
+Load a new film
+Új film befűzése
+
+Change film
+Filmcsere
+
+This roll waits in the darkroom
+Ez a tekercs a sötétkamrában vár
+
+Rewinds this roll first
+Előbb visszacsévéli ezt a tekercset
+
+Finishes this roll first
+Előbb befejezi ezt a tekercset
+
+Develop your rolls · your prints
+Tekercsek előhívása · a képeid
+
+%s viewfinder · %s prints · %s
+%s kereső · %s kép · %s
+
+Realistic
+Valószerű
+
+Basic
+Alap
+
+Dial in Av
+Tárcsa Av-ben
+
+Up / Down
+Fel / Le
+
+Menu only
+Csak menü
+
+When no film
+Ha nincs film
+
+Always
+Mindig
+
+Free
+Szabad
+
+Locked
+Zárolt
+
+Auto
+Auto
+
+Normal
+Normál
+
+Upside down
+Fejjel lefelé
+
+Mirrored
+Tükrözött
+
+Viewfinder
+Kereső
+
+What shows over LiveView while you shoot.
+Mi látszik az élőkép felett fényképezés közben.
+
+Exposure simulation
+Expozíció-szimuláció
+
+On: LiveView shows the exposure you'll get. Off: bright, to focus a manual lens.
+Be: az élőkép a várható expozíciót mutatja. Ki: világos, kézi élességhez.
+
+Print size
+Képméret
+
+How big the darkroom develops. Bigger prints zoom in further and take longer.
+Mekkorát hív elő a sötétkamra. A nagyobb jobban nagyítható, és tovább tart.
+
+Date stamp
+Dátumbélyeg
+
+The day it was shot in the corner of each print, like a compact's data back.
+A felvétel napja minden kép sarkában, mint a kompaktgépek dátumhátfala.
+
+Film mode
+Filmmód
+
+Basic: a finished roll goes straight to the darkroom. Realistic: rewind it first.
+Alap: a kész tekercs egyből a sötétkamrába megy. Valószerű: előbb visszacsévélés.
+
+Film ISO
+Film ISO
+
+Locked: the ISO stays at the film's while a roll is in. Free: turn it as you like.
+Zárolt: az ISO a filmé marad, amíg tekercs van bent. Szabad: tetszés szerint.
+
+Flash
+Vaku
+
+On: a flash that is raised, or on the hot shoe, fires. Off: it never does.
+Be: a felnyitott vagy a vakupapucsban lévő vaku villan. Ki: soha.
+
+Manual lens
+Kézi objektív
+
+The aperture of an adapted lens, which the camera can't read.
+Az adapteres objektív rekesze, amit a gép nem tud kiolvasni.
+
+Advanced
+Speciális
+
+LEDs, wind lever, start up, screen colour, the debug log.
+LED-ek, felhúzókar, indítás, kijelzőszín, hibanapló.
+
+Canon menu
+Canon menü
+
+Leave and open the camera's own menu (format card, RAW...).
+Kilépés és a gép saját menüje (kártya formázása, RAW...).
+
+About
+Névjegy
+
+M·FILM by HNGSeries · Barlow typeface by Jeremy Tribby (SIL OFL)
+M·FILM: HNGSeries · Barlow betűtípus: Jeremy Tribby (SIL OFL)
+
+Support M·FILM
+Támogasd az M·FILM-et
+
+Scan the code with your phone to buy the developer a coffee.
+Olvasd be a kódot a telefonoddal, és hívd meg a fejlesztőt egy kávéra.
+
+Language
+Nyelv
+
+Auto: the language of the camera's own menu, where M·FILM has it.
+Auto: a gép saját menüjének nyelve, ha az M·FILM-ben megvan.
+
+Lens
+Objektív
+
+Adapted manual lenses report no aperture: set it here.
+Az adapteres kézi objektívek nem jelzik a rekeszt: itt állítsd be.
+
+Aperture
+Rekesz
+
+The f-stop on the lens ring. Shown in the HUD, logged for the lab.
+A rekeszgyűrű értéke. A HUD-ban látszik, a labornak naplózva.
+
+Widest aperture
+Legnagyobb rekesz
+
+Your manual lens' widest f-stop: the ring stops there.
+A kézi objektíved legnagyobb rekesze: a gyűrű ott megáll.
+
+Aperture control
+Rekeszvezérlés
+
+How to turn the aperture ring in LiveView.
+Hogyan forgasd a rekeszgyűrűt élőképben.
+
+LEDs on half-press
+LED-ek félig lenyomva
+
+Like a real SLR: the readout lights while metering, and when you turn a dial.
+Mint egy igazi tükörreflexes: a kijelzés világít méréskor és tárcsa forgatásakor.
+
+Focusing screen
+Mattüveg
+
+A split-image circle, or the rangefinder's patch (decoration only).
+Mikroprizmás kör vagy a távmérő foltja (csak dísz).
+
+Wind lever
+Felhúzókar
+
+After each frame the viewfinder asks for SET, to wind on.
+Minden kocka után a kereső SET-et kér a továbbításhoz.
+
+Battery in the viewfinder
+Akku a keresőben
+
+A small battery beside the readout.
+Kis akku a kijelzés mellett.
+
+Start screen
+Kezdőképernyő
+
+The film shelf when the camera turns on.
+A filmpolc a gép bekapcsolásakor.
+
+Boot animation
+Indítási animáció
+
+The aperture opening on the name at power on.
+A néven kinyíló rekesz bekapcsoláskor.
+
+Page fade
+Lapok áttűnése
+
+A short fade between the shelf, the darkroom and the prints. Off: they change at once.
+Rövid áttűnés a polc, a sötétkamra és a képek között. Ki: azonnali váltás.
+
+Hide Canon's graphics
+Canon grafika elrejtése
+
+Canon's exposure scale and icons stay off the viewfinder. Its focus frame goes too.
+A Canon expozíciós skálája és ikonjai eltűnnek a keresőből. Az élességkeret is.
+
+Screen colour
+Kijelzőszín
+
+Match these colours to what you see around you.
+Igazítsd ezeket a színeket ahhoz, amit magad körül látsz.
+
+Screen orientation
+Kijelző iránya
+
+Auto follows the hinge. Set one if the screen shows the wrong way round.
+Az Auto követi a csuklót. Állítsd be, ha a kép fordítva látszik.
+
+PLAY shows prints only
+A PLAY csak képeket mutat
+
+Canon's playback would show frames the darkroom hasn't developed.
+A Canon lejátszás a sötétkamrában még elő nem hívott kockákat is mutatná.
+
+Re-apply film settings
+Filmbeállítások újra
+
+After changing picture style, white balance or ISO by hand.
+A képstílus, fehéregyensúly vagy ISO kézi módosítása után.
+
+Debug log
+Hibanapló
+
+Writes ML/FILMROLL.LOG for troubleshooting.
+ML/FILMROLL.LOG fájlt ír hibakereséshez.
+
+Conversion
+Átalakítás
+
+How colours are sent to the screen. Canon's way suits the EOS M.
+Hogyan jutnak a színek a kijelzőre. A Canon módja illik az EOS M-hez.
+
+Colour
+Szín
+
+Less or more saturated.
+Kevésbé vagy jobban telített.
+
+Warmth
+Melegség
+
+Towards blue or towards amber, white included.
+Kék vagy borostyán felé, a fehérrel együtt.
+
+Brightness
+Fényerő
+
+Deeper or lighter mid tones; black and white stay.
+Mélyebb vagy világosabb középtónusok; a fekete és fehér marad.
+
+Reset
+Visszaállítás
+
+Back to the colours as designed.
+Vissza a tervezett színekhez.
+
+The viewfinder, the prints, the film mode
+A kereső, a képek, a filmmód
+
+Aperture for adapted lenses
+Rekesz adapteres objektívekhez
+
+The details, and what you set once
+A részletek, és amit egyszer állítasz be
+
+Live: the whole film OS changes as you go
+Élő: az egész film-OS azonnal változik
+
+SETTINGS
+BEÁLLÍTÁSOK
+
+Change
+Csere
+
+Toggle
+Be/ki
+
+Adjust
+Állítás
+
+Screen colour as designed
+Kijelzőszín a terv szerint
+
+Film settings go in when you return to the camera
+A filmbeállítások a géphez visszatérve lépnek életbe
+
+No film loaded
+Nincs befűzött film
+
+An SLR finder: LEDs and a needle
+SLR kereső: LED-ek és mutató
+
+A small readout in the corner
+Kis kijelzés a sarokban
+
+Bright frame lines and a needle
+Fényes keretek és mutató
+
+The count after a shot, no more
+Csak a számláló felvétel után
+
+Canon's own screen only
+Csak a Canon saját kijelzője
+
+LiveView bright, to focus by
+Világos élőkép, élességhez
+
+Nothing over the picture
+Semmi a kép felett
+
+LEDs light on half-press
+LED-ek félig lenyomva
+
+LEDs always lit
+LED-ek mindig égnek
+
+LIVEVIEW PREVIEW
+ÉLŐKÉP ELŐNÉZET
+
+720 × 480, the screen's
+a kijelző 720 × 480-a
+
+A third of the sensor each way
+Az érzékelő harmada irányonként
+
+Half the sensor each way
+Az érzékelő fele irányonként
+
+The quickest. No zoom.
+A leggyorsabb. Nincs zoom.
+
+About 2 MP from 18. Zooms in.
+Kb. 2 MP a 18-ból. Zoommal.
+
+About 4.5 MP from 18. Slowest.
+Kb. 4,5 MP a 18-ból. Leglassabb.
+
+PRINT SIZE
+KÉPMÉRET
+
+The day, on every print
+A nap minden képen
+
+No date on the prints
+Nincs dátum a képeken
+
+DATE STAMP
+DÁTUMBÉLYEG
+
+Rewind the roll, as on a film
+Csévéld vissza a tekercset, mint
+
+Shoot the roll, develop it.
+Fényképezd végig, hívd elő.
+
+camera, before it is developed.
+filmes gépen, aztán hívd elő.
+
+Nothing to rewind.
+Nincs visszacsévélés.
+
+FILM MODE
+FILMMÓD
+
+LOCKED
+ZÁROLT
+
+FREE
+SZABAD
+
+A film has one speed: turn
+A filmnek egy érzékenysége van:
+
+Loading a roll sets the film's ISO;
+A befűzés a film ISO-jára állít;
+
+the dial and it comes back.
+forgasd a tárcsát, és visszatér.
+
+the dial changes it after that.
+utána a tárcsa módosítja.
+
+FILM ISO
+FILM ISO
+
+WIDEST THE LENS OPENS
+LEGNAGYOBB REKESZ
+
+SET ON THE RING
+A GYŰRŰN BEÁLLÍTVA
+
+APERTURE
+REKESZ
+
+TEST CHART
+TESZTÁBRA
+
+Thank you
+Köszönjük
+
+for shooting film with M·FILM
+hogy M·FILM-mel fotózol filmre
+
+SUPPORT
+TÁMOGATÁS
+
+ABOUT
+NÉVJEGY
+
+Film OS for the %s
+Film-OS ehhez: %s
+
+VERSION %s · %s
+VERZIÓ %s · %s
+
+Manual
+Kézi
+
+Scan the code
+Olvasd be a kódot
+
+ROLL
+TEKERCS
+
+FRAMES
+KOCKÁK
+
+NO ROLL
+NINCS TEKERCS
+
+The camera is empty
+A gép üres
+
+Load a roll from the film shelf.
+Fűzz be egy tekercset a filmpolcról.
+
+%s · ISO %d · %d exposures
+%s · ISO %d · %d kocka
+
+Loaded %s
+Befűzve: %s
+
+LAST FRAMES
+UTOLSÓ KOCKÁK
+
+Nothing shot yet — the roll is fresh.
+Még semmi sincs exponálva — a tekercs friss.
+
+Rewinding…
+Visszacsévélés…
+
+%d frames stay unexposed. Develop it now, or load a new roll first.
+%d kocka exponálatlan marad. Hívd elő most, vagy előbb fűzz be új tekercset.
+
+Roll %03d is finished
+A(z) %03d. tekercs befejezve
+
+Rewind it, then develop it now or load a new roll first.
+Csévéld vissza, majd hívd elő most, vagy előbb fűzz be új tekercset.
+
+Develop it now, or load a new roll first.
+Hívd elő most, vagy előbb fűzz be új tekercset.
+
+Develop now
+Előhívás most
+
+New roll
+Új tekercs
+
+Not now
+Most nem
+
+No sample for this film
+Ehhez a filmhez nincs minta
+
+SAMPLE
+MINTA
+
+SET LOAD   PLAY BACK
+SET BEFŰZ   PLAY VISSZA
+
+Favorites are full (%d): unstar one first
+A kedvencek megteltek (%d): előbb vegyél le egy csillagot
+
+%s starred (%d of %d)
+%s csillagozva (%d / %d)
+
+%s unstarred
+%s csillag nélkül
+
+FILM
+FILM
+
+PROCESS
+ELJÁRÁS
+
+EXP
+KOCKA
+
+FAVORITES
+KEDVENCEK
+
+RECENT
+LEGUTÓBBI
+
+Film
+Film
+
+Shelf
+Polc
+
+Exposures
+Kockák
+
+Rewind & load
+Csévél & befűz
+
+Finish & load
+Befejez & befűz
+
+Load
+Befűzés
+
+Star
+Csillag
+
+Sample
+Minta
+
+%d of %d frames on %s are still unexposed. They will be lost.
+%d / %d kocka a(z) %s filmen még exponálatlan. Elvesznek.
+
+Rewind and load
+Visszacsévélés és befűzés
+
+Finish and load
+Befejezés és befűzés
+
+Keep shooting
+Fényképezés tovább
+
+Loaded
+Befűzve
+
+%s  ·  %d exposures
+%s  ·  %d kocka
+
+%s  END OF ROLL
+%s  TEKERCS VÉGE
+
+HOLD
+TARTSD
+
+M-Film's own cine look, cool shadows
+Az M-Film saját mozis látványa, hűvös árnyékok
+
+Fine grain, natural skin tones
+Finom szemcse, természetes bőrtónus
+
+Low light portraits, warm grain
+Portrék gyenge fényben, meleg szemcse
+
+Natural colour, soft contrast
+Természetes színek, lágy kontraszt
+
+Vivid colour for portraits
+Élénk színek portréhoz
+
+Neutral skin, quiet colour
+Semleges bőr, csendes színek
+
+More colour, same skin tones
+Több szín, ugyanaz a bőrtónus
+
+Ultra colour, punchy everyday
+Ultra színek, erős hétköznapi
+
+Bright consumer colour
+Ragyogó fogyasztói színek
+
+Everyday colour, more speed
+Hétköznapi színek, nagyobb érzékenység
+
+Crisp colour, cool and clean
+Friss színek, hűvösek és tiszták
+
+Airy pastels, fourth colour layer
+Légies pasztellek, negyedik színréteg
+
+Night portraits, soft palette
+Éjszakai portrék, lágy paletta
+
+Natural colour, fine grain
+Természetes színek, finom szemcse
+
+Clean daylight colour
+Tiszta nappali színek
+
+Fuji greens, everyday snaps
+Fuji zöldek, hétköznapi képek
+
+Indoor speed, Fuji colour
+Beltéri érzékenység, Fuji színek
+
+Night snaps, bold grain
+Éjszakai képek, merész szemcse
+
+Fast all-rounder, cool shadows
+Gyors mindenes, hűvös árnyékok
+
+Warm reds, holiday colour
+Meleg vörösek, nyaralós színek
+
+Saturated, punchy Agfa colour
+Telített, erős Agfa színek
+
+Shot through the back: red-orange
+Hátulról exponálva: vörösnarancs
+
+Rich colour, softer than the 50
+Gazdag színek, lágyabb, mint az 50-es
+
+Neutral slide, balanced colour
+Semleges dia, kiegyensúlyozott színek
+
+Fast slide, clean colour
+Gyors dia, tiszta színek
+
+Fast slide, finer grain
+Gyors dia, finomabb szemcse
+
+Soft slide film for skin
+Lágy diafilm bőrhöz
+
+Bright consumer slide
+Ragyogó fogyasztói dia
+
+Legendary fine grain, deep reds
+Legendásan finom szemcse, mély vörösek
+
+Magazine colour of the 70s
+A 70-es évek magazinszínei
+
+Faster Kodachrome, warm grain
+Gyorsabb Kodachrome, meleg szemcse
+
+Warm, gentle Ektachrome
+Meleg, szelíd Ektachrome
+
+Very saturated Ektachrome
+Nagyon telített Ektachrome
+
+Everyday Kodak slide
+Hétköznapi Kodak dia
+
+Fast Kodak slide, more grain
+Gyors Kodak dia, több szemcse
+
+Extra saturated Kodak slide
+Extra telített Kodak dia
+
+Cool, crisp Agfa slide
+Hűvös, friss Agfa dia
+
+Slide in C-41: wild contrast
+Dia C-41-ben: vad kontraszt
+
+Cross-processed, yellow highlights
+Keresztelőhívás, sárga csúcsfények
+
+Cross-process blues and yellows
+Keresztelőhívás: kékek és sárgák
+
+Ultra fine grain, smooth tones
+Ultrafinom szemcse, sima tónusok
+
+Sharp, modern B&W
+Éles, modern ff
+
+Push-ready, grainy nights
+Pusholásra kész, szemcsés éjszakák
+
+Chromogenic B&W, smooth grain
+Kromogén ff, sima szemcse
+
+Infrared impression, white leaves
+Infravörös hatás, fehér levelek
+
+Fine, sharp modern B&W
+Finom, éles modern ff
+
+Smooth grain at 400
+Sima szemcse 400-on
+
+Pushes into the dark
+Pusholható a sötétbe
+
+Classic medium speed B&W
+Klasszikus közepes érzékenységű ff
+
+Slow, super fine grain
+Lassú, szuperfinom szemcse
+
+Fast classic Ilford
+Gyors klasszikus Ilford
+
+C-41 B&W, smooth tones
+C-41 ff, sima tónusok
+
+Fine grain, deep blacks
+Finom szemcse, mély feketék
+
+Fast and contrasty B&W
+Gyors és kontrasztos ff
+
+Very fine, slow Agfa B&W
+Nagyon finom, lassú Agfa ff
+
+Classic Agfa B&W
+Klasszikus Agfa ff
+
+Extended red, dark skies
+Kiterjesztett vörös, sötét ég
+
+Soft tonal B&W
+Lágy tónusú ff
+
+Orthochromatic: reds go dark
+Ortokromatikus: a vörös sötétedik
+
+Infrared impression, bright leaves
+Infravörös hatás, világos levelek
+
+Portra 800 shot at 1600, pushed a stop
+Portra 800 1600-on, egy fényértékkel pusholva
+
+Portra 800 at 3200, pushed two stops
+Portra 800 3200-on, két fényértékkel pusholva
+
+Warm everyday Kodak, bright colour
+Meleg hétköznapi Kodak, ragyogó színek
+
+Fuji's cheap and cheerful daylight film
+A Fuji olcsó, vidám nappali filmje
+
+Fuji all-rounder, cool greens
+Fuji mindenes, hűvös zöldek
+
+Clean modern slide, neutral colour
+Tiszta modern dia, semleges színek
+
+Cine daylight, finest grain
+Mozis nappali fény, legfinomabb szemcse
+
+Cine tungsten, night goes blue
+Mozis műfény, kék éjszaka
+
+Cine daylight, soft movie colour
+Mozis nappali fény, lágy filmszínek
+
+Cine night film, tungsten blue
+Mozis éjszakai film, műfényes kék
+
+Kodak's new cine daylight stock
+A Kodak új nappali mozifilmje

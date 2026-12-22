@@ -1,0 +1,44 @@
+M-Film flash probe: a test build, not a release
+===============================================
+This zip is the usual M-Film for your camera plus one small logger. M-Film wants to show a flash
+symbol in the viewfinder only when a flash is really ready to fire, and Magic Lantern has no way
+to tell yet. Canon's firmware does know: this build writes what it says about the flash to
+
+    ML/FLASHLOG.TXT
+
+on the card, beside your half-presses and the pictures you take. With the file from one camera
+that has a pop-up flash, we can see which value follows the flash.
+
+What it does to the camera: nothing. It only listens. It changes no setting and asks the camera
+for nothing. It is still a test build nobody has run on a camera before: if the camera doesn't
+start with it, or anything looks wrong, take the battery out, put your usual M-Film zip back on
+the card, and tell us.
+
+Install it like any M-Film zip (M-FILM-README.txt). If M-Film is already on the card, copying
+this zip over it is enough.
+
+What to do (about three minutes)
+  Mode dial on P, Av, Tv or M. Flash down. Take a note if you do anything differently.
+  1. Switch the camera on. Wait 10 seconds.
+  2. Half-press the shutter button for 2 seconds. Let go.
+  3. Raise the flash with the flash button. Wait 5 seconds.
+  4. Half-press for 2 seconds. Let go.
+  5. Take one picture. The flash should fire. Wait 5 seconds.
+  6. Push the flash down. Wait 5 seconds.
+  7. Canon's MENU > Flash control > Flash firing > Disable. Raise the flash, half-press for
+     2 seconds, take one picture (no flash this time), push the flash down.
+  8. Set Flash firing back to Enable.
+  9. If you have a Speedlite: put it on, switch it on, wait until it is ready, half-press for
+     2 seconds, take one picture, switch it off.
+ 10. Switch the camera off.
+
+  One more, if you have a minute: in M-Film's Settings there is a new item, Flash. Turn it Off,
+  raise the flash and take a picture: did the flash stay dark? Turn it On and take another: did
+  it fire?
+
+Send us ML/FLASHLOG.TXT from the card (attach it to the GitHub issue you got this build from),
+with your camera model and anything you did differently. Then put your usual M-Film zip back.
+
+The file only grows by a few lines a minute, and stops by itself after 1500 lines.
+
+https://mfilm.app

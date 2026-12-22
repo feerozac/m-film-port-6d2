@@ -1,0 +1,1361 @@
+# M-Film Canon in Greek: each text of the film OS as its sources have it (the English), and under it
+# the translation. tools/i18n/pack.py builds the camera's file from this; tools/i18n/README.md says how.
+
+under a minute
+κάτω από ένα λεπτό
+
+about %d min
+περίπου %d λεπ.
+
+about %d h %02d min
+περίπου %d ώ. %02d λεπ.
+
+Jan
+Ιαν
+
+Feb
+Φεβ
+
+Mar
+Μαρ
+
+Apr
+Απρ
+
+May
+Μαΐ
+
+Jun
+Ιουν
+
+Jul
+Ιουλ
+
+Aug
+Αυγ
+
+Sep
+Σεπ
+
+Oct
+Οκτ
+
+Nov
+Νοε
+
+Dec
+Δεκ
+
+D MMM YYYY
+D MMM YYYY
+
+DARKROOM
+ΣΚΟΤΕΙΝΟΣ ΘΑΛΑΜΟΣ
+
+Darkroom
+Σκοτεινός θάλαμος
+
+No rolls yet — finish one, rewind it, and it waits here.
+Δεν υπάρχουν ρολά ακόμη — τελειώστε ένα, τυλίξτε το πίσω και θα περιμένει εδώ.
+
+No rolls yet — finish one, and it waits here.
+Δεν υπάρχουν ρολά ακόμη — τελειώστε ένα και θα περιμένει εδώ.
+
+%d roll to develop · %d frames · %s
+%d ρολό για εμφάνιση · %d καρέ · %s
+
+%d rolls to develop · %d frames · %s
+%d ρολά για εμφάνιση · %d καρέ · %s
+
+Everything is developed · %d roll of prints
+Όλα εμφανίστηκαν · %d ρολό με εκτυπώσεις
+
+Everything is developed · %d rolls of prints
+Όλα εμφανίστηκαν · %d ρολά με εκτυπώσεις
+
+Faster: Darkrooms on a computer
+Πιο γρήγορα: Darkrooms σε υπολογιστή
+
+Faster: Darkrooms on a computer · mfilm.app
+Πιο γρήγορα: Darkrooms σε υπολογιστή · mfilm.app
+
+Develop %d
+Εμφάνιση %d
+
+Develop all
+Εμφάνιση όλων
+
+Unmark
+Αποεπιλογή
+
+Mark
+Επιλογή
+
+Rewind roll
+Τύλιγμα ρολού
+
+Finish roll
+Τέλος ρολού
+
+Prints
+Εκτυπώσεις
+
+Delete
+Διαγραφή
+
+Develop again
+Νέα εμφάνιση
+
+Back
+Πίσω
+
+Roll %03d rewound
+Το ρολό %03d τυλίχτηκε
+
+Roll %03d finished
+Το ρολό %03d τελείωσε
+
+Clearing its prints…
+Διαγραφή εκτυπώσεων…
+
+Deleting…
+Διαγραφή…
+
+No frames shot on it yet
+Δεν έχει τραβηχτεί κανένα καρέ ακόμη
+
+Still in the camera — rewind it first (SET)
+Είναι ακόμη στη μηχανή — τυλίξτε το πρώτα (SET)
+
+Still in the camera — finish it first (SET)
+Είναι ακόμη στη μηχανή — τελειώστε το πρώτα (SET)
+
+Nothing to develop
+Τίποτα για εμφάνιση
+
+No rolls yet
+Δεν υπάρχουν ρολά ακόμη
+
+Its prints could not all be cleared
+Δεν διαγράφηκαν όλες οι εκτυπώσεις
+
+Not all of it could be deleted
+Δεν διαγράφηκαν όλα
+
+Deleted
+Διαγράφηκε
+
+Roll %03d · %d frame · %s
+Ρολό %03d · %d καρέ · %s
+
+Roll %03d · %d frames · %s
+Ρολό %03d · %d καρέ · %s
+
+IN CAMERA
+ΣΤΗ ΜΗΧΑΝΗ
+
+DEVELOPED
+ΕΜΦΑΝΙΣΜΕΝΟ
+
+%d OF %d DEVELOPED
+%d ΑΠΟ %d ΕΜΦΑΝΙΣΜΕΝΑ
+
+TO DEVELOP
+ΓΙΑ ΕΜΦΑΝΙΣΗ
+
+Small
+Μικρό
+
+Medium
+Μεσαίο
+
+Large
+Μεγάλο
+
+Develop roll %03d again?
+Νέα εμφάνιση του ρολού %03d;
+
+New prints of its %d frame, as set now, dated · %s · %s
+Νέες εκτυπώσεις %d καρέ, με τις τωρινές ρυθμίσεις, με ημερομηνία · %s · %s
+
+New prints of its %d frames, as set now, dated · %s · %s
+Νέες εκτυπώσεις %d καρέ, με τις τωρινές ρυθμίσεις, με ημερομηνία · %s · %s
+
+New prints of its %d frame, as set now · %s · %s
+Νέες εκτυπώσεις %d καρέ, με τις τωρινές ρυθμίσεις · %s · %s
+
+New prints of its %d frames, as set now · %s · %s
+Νέες εκτυπώσεις %d καρέ, με τις τωρινές ρυθμίσεις · %s · %s
+
+Size: %s
+Μέγεθος: %s
+
+Cancel
+Ακύρωση
+
+Rewind roll %03d?
+Τύλιγμα του ρολού %03d;
+
+Finish roll %03d?
+Τέλος του ρολού %03d;
+
+%d frame stays unexposed. It then waits here to be developed.
+%d καρέ μένει ανέκθετο. Το ρολό θα περιμένει εδώ την εμφάνιση.
+
+%d frames stay unexposed. It then waits here to be developed.
+%d καρέ μένουν ανέκθετα. Το ρολό θα περιμένει εδώ την εμφάνιση.
+
+It then waits here to be developed.
+Το ρολό θα περιμένει εδώ την εμφάνιση.
+
+Rewind
+Τύλιγμα
+
+Finish
+Τέλος
+
+the screen's 720 × 480
+720 × 480, όσο η οθόνη
+
+a third of the sensor each way, zoom
+το ένα τρίτο του αισθητήρα ανά πλευρά, ζουμ
+
+half the sensor each way, more zoom
+το μισό του αισθητήρα ανά πλευρά, περισσότερο ζουμ
+
+The battery is low. Develop?
+Η μπαταρία είναι χαμηλή. Εμφάνιση;
+
+Continuous AF is on: the lens may hunt. Turn it off or set the lens to MF.
+Συνεχές AF ενεργό: ο φακός μπορεί να ψάχνει εστίαση. Κλείστε το ή βάλτε MF.
+
+Develop %d roll?
+Εμφάνιση %d ρολού;
+
+Develop %d rolls?
+Εμφάνιση %d ρολών;
+
+%d frame · %s: %s · %s
+%d καρέ · %s: %s · %s
+
+%d frames · %s: %s · %s
+%d καρέ · %s: %s · %s
+
+Develop
+Εμφάνιση
+
+Delete its prints?
+Διαγραφή των εκτυπώσεών του;
+
+Delete roll %03d?
+Διαγραφή του ρολού %03d;
+
+Delete all of roll %03d?
+Διαγραφή όλου του ρολού %03d;
+
+Its %d frame, prints and log. They can't come back.
+Το %d καρέ του, εκτυπώσεις και αρχείο. Δεν επανέρχονται.
+
+Its %d frames, prints and log. They can't come back.
+Τα %d καρέ του, εκτυπώσεις και αρχείο. Δεν επανέρχονται.
+
+Prints only keeps the RAW files and the log.
+Μόνο εκτυπώσεις: μένουν τα RAW και το αρχείο.
+
+Its JPEGs in DCIM go too.
+Φεύγουν και τα JPEG του στο DCIM.
+
+Prints only
+Μόνο εκτυπώσεις
+
+Whole roll
+Όλο το ρολό
+
+Keep
+Κράτηση
+
+Not enough memory for the darkroom.
+Δεν υπάρχει αρκετή μνήμη για τον σκοτεινό θάλαμο.
+
+Shot rolls appear here once they are rewound.
+Τα τραβηγμένα ρολά εμφανίζονται εδώ μόλις τυλιχτούν.
+
+Shot rolls appear here once they are finished.
+Τα τραβηγμένα ρολά εμφανίζονται εδώ μόλις τελειώσουν.
+
+%s has left the shelf — the RAWs are still on the card
+Το %s δεν είναι πια στο ράφι — τα RAW είναι ακόμη στην κάρτα
+
+%s was shot as JPEG — set Image quality to RAW
+Το %s τραβήχτηκε σε JPEG — ορίστε Ποιότητα εικόνας RAW
+
+%d frames were shot as JPEG — set Image quality to RAW
+%d καρέ τραβήχτηκαν σε JPEG — ορίστε Ποιότητα εικόνας RAW
+
+%s isn't on the card — was it deleted?
+Το %s δεν είναι στην κάρτα — διαγράφηκε;
+
+No RAW file — shoot with Image quality RAW
+Κανένα αρχείο RAW — τραβήξτε με Ποιότητα εικόνας RAW
+
+Not enough memory
+Δεν υπάρχει αρκετή μνήμη
+
+Frame %d: %s
+Καρέ %d: %s
+
+Not enough memory to develop
+Δεν υπάρχει αρκετή μνήμη για εμφάνιση
+
+Not enough memory for medium prints: small
+Λίγη μνήμη για μεσαίες εκτυπώσεις: μικρές
+
+Not enough memory for large prints: medium
+Λίγη μνήμη για μεγάλες εκτυπώσεις: μεσαίες
+
+Not enough memory for large prints: small
+Λίγη μνήμη για μεγάλες εκτυπώσεις: μικρές
+
+Mixing the chemistry
+Ανάμειξη των χημικών
+
+Exposing the paper
+Έκθεση του χαρτιού
+
+Developer
+Εμφανιστής
+
+Fixer · wash
+Στερεωτής · ξέπλυμα
+
+Enlarging
+Μεγέθυνση
+
+%d to go · %s
+απομένουν %d · %s
+
+DONE
+ΕΤΟΙΜΟ
+
+%d roll
+%d ρολό
+
+%d rolls
+%d ρολά
+
+%d print
+%d εκτύπωση
+
+%d prints
+%d εκτυπώσεις
+
+%d frame could not be developed
+%d καρέ δεν εμφανίστηκε
+
+%d frames could not be developed
+%d καρέ δεν εμφανίστηκαν
+
+ROLL %03d
+ΡΟΛΟ %03d
+
+Frame %d of %d
+Καρέ %d από %d
+
+SMALL
+ΜΙΚΡΟ
+
+MEDIUM
+ΜΕΣΑΙΟ
+
+LARGE
+ΜΕΓΑΛΟ
+
+See the prints
+Δείτε τις εκτυπώσεις
+
+Stop
+Διακοπή
+
+Any button: screen back
+Οποιοδήποτε κουμπί: η οθόνη επιστρέφει
+
+Dim the screen
+Χαμήλωμα οθόνης
+
+Keep the camera on
+Η μηχανή μένει αναμμένη
+
+Stop developing?
+Διακοπή της εμφάνισης;
+
+The prints made so far are kept; the rest wait in the darkroom.
+Οι έτοιμες εκτυπώσεις μένουν· τα υπόλοιπα περιμένουν στον θάλαμο.
+
+Keep going
+Συνέχεια
+
+PRINTS
+ΕΚΤΥΠΩΣΕΙΣ
+
+No prints yet
+Καμία εκτύπωση ακόμη
+
+Develop a roll in the darkroom and its prints show here.
+Εμφανίστε ένα ρολό στον σκοτεινό θάλαμο και οι εκτυπώσεις θα φανούν εδώ.
+
+DEVELOPED SMALL: NO ZOOM
+ΕΜΦΑΝΙΣΗ ΣΕ ΜΙΚΡΟ: ΧΩΡΙΣ ΖΟΥΜ
+
+Frame %d was not developed
+Το καρέ %d δεν εμφανίστηκε
+
+No contact sheet
+Κανένα φύλλο επαφής
+
+Develop the roll again to make it
+Εμφανίστε ξανά το ρολό για να γίνει
+
+%s was shot as JPEG: set Image quality to RAW
+Το %s τραβήχτηκε σε JPEG: ορίστε Ποιότητα εικόνας RAW
+
+%s isn't on the card
+Το %s δεν είναι στην κάρτα
+
+No RAW file was logged for it
+Δεν καταγράφηκε αρχείο RAW γι' αυτό
+
+%s · frame %d of %d
+%s · καρέ %d από %d
+
+SET SHEET   %s HIDE
+SET ΦΥΛΛΟ   %s ΑΠΟΚΡΥΨΗ
+
+ARROWS MOVE   SET OUT
+ΒΕΛΗ ΚΙΝΗΣΗ   SET ΕΞΟΔΟΣ
+
+SET OPEN   WHEEL ROLLS
+SET ΑΝΟΙΓΜΑ   ΤΡΟΧΟΣ ΡΟΛΑ
+
+WHEEL ZOOM   SET SHEET
+ΤΡΟΧΟΣ ΖΟΥΜ   SET ΦΥΛΛΟ
+
+can't read the file
+το αρχείο δεν διαβάζεται
+
+not a CR2 file
+δεν είναι αρχείο CR2
+
+no RAW in this file
+δεν υπάρχει RAW σε αυτό το αρχείο
+
+can't read the RAW
+το RAW δεν διαβάζεται
+
+sRAW / mRAW: shoot full RAW
+sRAW / mRAW: τραβήξτε σε πλήρες RAW
+
+can't open the RAW file
+το αρχείο RAW δεν ανοίγει
+
+no colour table for this film on the card
+δεν υπάρχει πίνακας χρωμάτων για αυτό το φιλμ στην κάρτα
+
+can't write the print
+η εκτύπωση δεν γράφεται
+
+Soft warm skin, gentle highlights
+Απαλό ζεστό δέρμα, ήπια φώτα
+
+Tungsten cine film, night goes blue
+Κινηματογραφικό φιλμ τουνγκστεν, η νύχτα μπλε
+
+Punchy colour, ultra fine grain
+Έντονα χρώματα, πολύ λεπτός κόκκος
+
+Golden hour, all day long
+Χρυσή ώρα όλη μέρα
+
+Green shadows, everyday snaps
+Πράσινες σκιές, καθημερινές λήψεις
+
+Vivid slide film, hard contrast
+Ζωηρό φιλμ σλάιντ, σκληρή αντίθεση
+
+Classic B&W, forgiving latitude
+Κλασικό α/μ, ανεκτικό
+
+Gritty contrast, street classic
+Τραχιά αντίθεση, κλασικό του δρόμου
+
+COLOUR
+ΕΓΧΡΩΜΑ
+
+SLIDE
+ΣΛΑΪΝΤ
+
+B&W
+Α/Μ
+
+CINE
+ΣΙΝΕ
+
+This camera's M·FILM has no darkroom of its own,
+Το M·FILM αυτής της μηχανής δεν έχει δικό του θάλαμο,
+
+to leave the camera the memory it needs.
+για να μένει στη μηχανή η μνήμη που χρειάζεται.
+
+Your rolls are on the card, every frame in RAW:
+Τα ρολά σας είναι στην κάρτα, κάθε καρέ σε RAW:
+
+develop them with Darkrooms on a computer.
+εμφανίστε τα με το Darkrooms σε υπολογιστή.
+
+No film
+Χωρίς φιλμ
+
+Load a roll to start shooting
+Φορτώστε ρολό για να ξεκινήσετε
+
+%d shot · %d left
+%d τραβηγμένα · %d απομένουν
+
+End of roll · rewind to load
+Τέλος ρολού · τυλίξτε το
+
+End of roll · ready to develop
+Τέλος ρολού · έτοιμο για εμφάνιση
+
+HOME
+ΑΡΧΙΚΗ
+
+Select
+Επιλογή
+
+Open
+Άνοιγμα
+
+Settings
+Ρυθμίσεις
+
+Camera
+Μηχανή
+
+Classic
+Κλασικό
+
+Minimal
+Λιτό
+
+Rangefinder
+Τηλέμετρο
+
+Clean
+Καθαρό
+
+Off
+Απενεργ.
+
+Load film
+Φόρτωση φιλμ
+
+Choose a stock and start shooting
+Διαλέξτε φιλμ και φωτογραφίστε
+
+%s · %d of %d
+%s · %d από %d
+
+%d left · the last frames · rewind the roll
+%d ακόμη · τελευταία καρέ · τύλιγμα
+
+%d left · the last frames · finish the roll
+%d ακόμη · τελευταία καρέ · τέλος
+
+Rewind roll %03d
+Τύλιγμα ρολού %03d
+
+Develop roll %03d
+Εμφάνιση ρολού %03d
+
+%s · all %d frames shot
+%s · τραβήχτηκαν και τα %d
+
+Load a new film
+Φόρτωση νέου φιλμ
+
+Change film
+Αλλαγή φιλμ
+
+This roll waits in the darkroom
+Το ρολό περιμένει στον θάλαμο
+
+Rewinds this roll first
+Πρώτα τυλίγει αυτό το ρολό
+
+Finishes this roll first
+Πρώτα τελειώνει αυτό το ρολό
+
+Develop your rolls · your prints
+Εμφάνιση ρολών · οι εκτυπώσεις σας
+
+%s viewfinder · %s prints · %s
+%s · εκτυπώσεις %s · %s
+
+Realistic
+Ρεαλιστικό
+
+Basic
+Βασικό
+
+Dial in Av
+Τροχός σε Av
+
+Up / Down
+Πάνω / Κάτω
+
+Menu only
+Μόνο μενού
+
+When no film
+Χωρίς φιλμ
+
+Always
+Πάντα
+
+Free
+Ελεύθερο
+
+Locked
+Κλειδωμένο
+
+Auto
+Αυτόματο
+
+Normal
+Κανονικό
+
+Upside down
+Ανάποδα
+
+Mirrored
+Κατοπτρικά
+
+Viewfinder
+Σκόπευτρο
+
+What shows over LiveView while you shoot.
+Τι φαίνεται πάνω από το LiveView όσο φωτογραφίζετε.
+
+Exposure simulation
+Προσομοίωση έκθεσης
+
+On: LiveView shows the exposure you'll get. Off: bright, to focus a manual lens.
+Ενεργ.: το LiveView δείχνει την τελική έκθεση. Απενεργ.: φωτεινό, για εστίαση με το χέρι.
+
+Print size
+Μέγεθος εκτύπωσης
+
+How big the darkroom develops. Bigger prints zoom in further and take longer.
+Πόσο μεγάλα εμφανίζει ο θάλαμος. Μεγαλύτερα: περισσότερο ζουμ, περισσότερος χρόνος.
+
+Date stamp
+Ημερομηνία
+
+The day it was shot in the corner of each print, like a compact's data back.
+Η μέρα λήψης στη γωνία κάθε εκτύπωσης, όπως η πλάτη ημερομηνίας μιας compact.
+
+Film mode
+Λειτουργία φιλμ
+
+Basic: a finished roll goes straight to the darkroom. Realistic: rewind it first.
+Βασικό: ένα τελειωμένο ρολό πάει κατευθείαν στον θάλαμο. Ρεαλιστικό: πρώτα τύλιγμα.
+
+Film ISO
+ISO φιλμ
+
+Locked: the ISO stays at the film's while a roll is in. Free: turn it as you like.
+Κλειδωμένο: το ISO μένει του φιλμ όσο έχει ρολό. Ελεύθερο: όπως θέλετε.
+
+Flash
+Φλας
+
+On: a flash that is raised, or on the hot shoe, fires. Off: it never does.
+Ενεργ.: φλας σηκωμένο ή στο πέδιλο ανάβει. Απενεργ.: ποτέ.
+
+Manual lens
+Χειροκίνητος φακός
+
+The aperture of an adapted lens, which the camera can't read.
+Το διάφραγμα ενός φακού με αντάπτορα, που η μηχανή δεν διαβάζει.
+
+Advanced
+Προχωρημένα
+
+LEDs, wind lever, start up, screen colour, the debug log.
+LED, μοχλός κουρδίσματος, εκκίνηση, χρώμα οθόνης, αρχείο σφαλμάτων.
+
+Canon menu
+Μενού Canon
+
+Leave and open the camera's own menu (format card, RAW...).
+Έξοδος και άνοιγμα του μενού της μηχανής (φορμάρισμα κάρτας, RAW...).
+
+About
+Σχετικά
+
+M·FILM by HNGSeries · Barlow typeface by Jeremy Tribby (SIL OFL)
+M·FILM από HNGSeries · γραμματοσειρά Barlow από Jeremy Tribby (SIL OFL)
+
+Support M·FILM
+Στηρίξτε το M·FILM
+
+Scan the code with your phone to buy the developer a coffee.
+Σαρώστε τον κωδικό με το κινητό για να κεράσετε καφέ τον δημιουργό.
+
+Language
+Γλώσσα
+
+Auto: the language of the camera's own menu, where M·FILM has it.
+Αυτόματο: η γλώσσα του μενού της μηχανής, αν την έχει το M·FILM.
+
+Lens
+Φακός
+
+Adapted manual lenses report no aperture: set it here.
+Οι χειροκίνητοι φακοί με αντάπτορα δεν δηλώνουν διάφραγμα: ορίστε το εδώ.
+
+Aperture
+Διάφραγμα
+
+The f-stop on the lens ring. Shown in the HUD, logged for the lab.
+Ο αριθμός f στον δακτύλιο του φακού. Φαίνεται στο HUD, καταγράφεται για το εργαστήριο.
+
+Widest aperture
+Μέγιστο διάφραγμα
+
+Your manual lens' widest f-stop: the ring stops there.
+Το μέγιστο διάφραγμα του χειροκίνητου φακού σας: ο δακτύλιος σταματά εκεί.
+
+Aperture control
+Έλεγχος διαφράγματος
+
+How to turn the aperture ring in LiveView.
+Πώς γυρίζει ο δακτύλιος διαφράγματος στο LiveView.
+
+LEDs on half-press
+LED στο μισοπάτημα
+
+Like a real SLR: the readout lights while metering, and when you turn a dial.
+Όπως μια αληθινή SLR: η ένδειξη ανάβει στη φωτομέτρηση και όταν γυρίζετε τροχό.
+
+Focusing screen
+Οθόνη εστίασης
+
+A split-image circle, or the rangefinder's patch (decoration only).
+Κύκλος διαιρεμένης εικόνας ή το σημείο του τηλέμετρου (μόνο διακόσμηση).
+
+Wind lever
+Μοχλός κουρδίσματος
+
+After each frame the viewfinder asks for SET, to wind on.
+Μετά από κάθε καρέ το σκόπευτρο ζητά SET για κούρδισμα.
+
+Battery in the viewfinder
+Μπαταρία στο σκόπευτρο
+
+A small battery beside the readout.
+Μια μικρή μπαταρία δίπλα στην ένδειξη.
+
+Start screen
+Οθόνη εκκίνησης
+
+The film shelf when the camera turns on.
+Το ράφι φιλμ όταν ανάβει η μηχανή.
+
+Boot animation
+Κίνηση εκκίνησης
+
+The aperture opening on the name at power on.
+Το διάφραγμα που ανοίγει πάνω στο όνομα κατά την εκκίνηση.
+
+Page fade
+Σβήσιμο σελίδας
+
+A short fade between the shelf, the darkroom and the prints. Off: they change at once.
+Σύντομο σβήσιμο μεταξύ ραφιού, θαλάμου και εκτυπώσεων. Απενεργ.: αλλάζουν αμέσως.
+
+Hide Canon's graphics
+Απόκρυψη γραφικών Canon
+
+Canon's exposure scale and icons stay off the viewfinder. Its focus frame goes too.
+Η κλίμακα έκθεσης και τα εικονίδια της Canon φεύγουν από το σκόπευτρο. Και το πλαίσιο εστίασης.
+
+Screen colour
+Χρώμα οθόνης
+
+Match these colours to what you see around you.
+Ταιριάξτε αυτά τα χρώματα με ό,τι βλέπετε γύρω σας.
+
+Screen orientation
+Προσανατολισμός οθόνης
+
+Auto follows the hinge. Set one if the screen shows the wrong way round.
+Το Αυτόματο ακολουθεί τον μεντεσέ. Ορίστε ένα αν η οθόνη φαίνεται ανάποδα.
+
+PLAY shows prints only
+Το PLAY δείχνει μόνο εκτυπώσεις
+
+Canon's playback would show frames the darkroom hasn't developed.
+Η προβολή της Canon θα έδειχνε καρέ που ο θάλαμος δεν έχει εμφανίσει.
+
+Re-apply film settings
+Ξανά οι ρυθμίσεις φιλμ
+
+After changing picture style, white balance or ISO by hand.
+Αφού αλλάξετε με το χέρι στυλ εικόνας, ισορροπία λευκού ή ISO.
+
+Debug log
+Αρχείο σφαλμάτων
+
+Writes ML/FILMROLL.LOG for troubleshooting.
+Γράφει το ML/FILMROLL.LOG για αντιμετώπιση προβλημάτων.
+
+Conversion
+Μετατροπή
+
+How colours are sent to the screen. Canon's way suits the EOS M.
+Πώς στέλνονται τα χρώματα στην οθόνη. Ο τρόπος της Canon ταιριάζει στην EOS M.
+
+Colour
+Χρώμα
+
+Less or more saturated.
+Λιγότερο ή περισσότερο κορεσμένο.
+
+Warmth
+Θερμότητα
+
+Towards blue or towards amber, white included.
+Προς το μπλε ή προς το κεχριμπάρι, μαζί με το λευκό.
+
+Brightness
+Φωτεινότητα
+
+Deeper or lighter mid tones; black and white stay.
+Βαθύτεροι ή πιο ανοιχτοί μεσαίοι τόνοι· μαύρο και λευκό μένουν.
+
+Reset
+Επαναφορά
+
+Back to the colours as designed.
+Πίσω στα χρώματα όπως σχεδιάστηκαν.
+
+The viewfinder, the prints, the film mode
+Το σκόπευτρο, οι εκτυπώσεις, το φιλμ
+
+Aperture for adapted lenses
+Διάφραγμα για φακούς με αντάπτορα
+
+The details, and what you set once
+Οι λεπτομέρειες, και ό,τι ορίζετε μία φορά
+
+Live: the whole film OS changes as you go
+Ζωντανά: όλο το σύστημα αλλάζει αμέσως
+
+SETTINGS
+ΡΥΘΜΙΣΕΙΣ
+
+Change
+Αλλαγή
+
+Toggle
+Εναλλαγή
+
+Adjust
+Ρύθμιση
+
+Screen colour as designed
+Χρώμα οθόνης όπως σχεδιάστηκε
+
+Film settings go in when you return to the camera
+Οι ρυθμίσεις φιλμ ισχύουν όταν γυρίσετε στη μηχανή
+
+No film loaded
+Δεν έχει φορτωθεί φιλμ
+
+An SLR finder: LEDs and a needle
+Σκόπευτρο SLR: LED και βελόνα
+
+A small readout in the corner
+Μικρή ένδειξη στη γωνία
+
+Bright frame lines and a needle
+Φωτεινά πλαίσια και βελόνα
+
+The count after a shot, no more
+Μόνο ο μετρητής μετά τη λήψη
+
+Canon's own screen only
+Μόνο η οθόνη της Canon
+
+LiveView bright, to focus by
+Φωτεινό LiveView, για εστίαση
+
+Nothing over the picture
+Τίποτα πάνω στην εικόνα
+
+LEDs light on half-press
+LED στο μισοπάτημα
+
+LEDs always lit
+LED πάντα αναμμένα
+
+LIVEVIEW PREVIEW
+ΠΡΟΕΠΙΣΚΟΠΗΣΗ LIVEVIEW
+
+720 × 480, the screen's
+720 × 480, όσο η οθόνη
+
+A third of the sensor each way
+Το 1/3 του αισθητήρα ανά πλευρά
+
+Half the sensor each way
+Το 1/2 του αισθητήρα ανά πλευρά
+
+The quickest. No zoom.
+Το πιο γρήγορο. Χωρίς ζουμ.
+
+About 2 MP from 18. Zooms in.
+Περίπου 2 MP από 18. Με ζουμ.
+
+About 4.5 MP from 18. Slowest.
+Περίπου 4,5 MP από 18. Αργό.
+
+PRINT SIZE
+ΜΕΓΕΘΟΣ ΕΚΤΥΠΩΣΗΣ
+
+The day, on every print
+Η μέρα, σε κάθε εκτύπωση
+
+No date on the prints
+Χωρίς ημερομηνία
+
+DATE STAMP
+ΗΜΕΡΟΜΗΝΙΑ
+
+Rewind the roll, as on a film
+Τυλίξτε το ρολό, όπως σε μηχανή
+
+Shoot the roll, develop it.
+Τραβήξτε το ρολό, εμφανίστε.
+
+camera, before it is developed.
+με φιλμ, και μετά εμφανίστε.
+
+Nothing to rewind.
+Χωρίς τύλιγμα.
+
+FILM MODE
+ΛΕΙΤΟΥΡΓΙΑ ΦΙΛΜ
+
+LOCKED
+ΚΛΕΙΔΩΜΕΝΟ
+
+FREE
+ΕΛΕΥΘΕΡΟ
+
+A film has one speed: turn
+Ένα φιλμ έχει μία ευαισθησία:
+
+Loading a roll sets the film's ISO;
+Η φόρτωση ορίζει το ISO του·
+
+the dial and it comes back.
+γυρίστε τον τροχό, επιστρέφει.
+
+the dial changes it after that.
+μετά ο τροχός το αλλάζει.
+
+FILM ISO
+ISO ΦΙΛΜ
+
+WIDEST THE LENS OPENS
+ΜΕΓΙΣΤΟ ΔΙΑΦΡΑΓΜΑ ΦΑΚΟΥ
+
+SET ON THE RING
+ΟΡΙΣΜΕΝΟ ΣΤΟΝ ΔΑΚΤΥΛΙΟ
+
+APERTURE
+ΔΙΑΦΡΑΓΜΑ
+
+TEST CHART
+ΚΑΡΤΑ ΔΟΚΙΜΗΣ
+
+Thank you
+Ευχαριστούμε
+
+for shooting film with M·FILM
+που τραβάτε φιλμ με το M·FILM
+
+SUPPORT
+ΣΤΗΡΙΞΗ
+
+ABOUT
+ΣΧΕΤΙΚΑ
+
+Film OS for the %s
+Σύστημα φιλμ για %s
+
+VERSION %s · %s
+ΕΚΔΟΣΗ %s · %s
+
+Manual
+Χειροκίνητο
+
+Scan the code
+Σαρώστε τον κωδικό
+
+ROLL
+ΡΟΛΟ
+
+FRAMES
+ΚΑΡΕ
+
+NO ROLL
+ΧΩΡΙΣ ΡΟΛΟ
+
+The camera is empty
+Η μηχανή είναι άδεια
+
+Load a roll from the film shelf.
+Φορτώστε ένα ρολό από το ράφι φιλμ.
+
+%s · ISO %d · %d exposures
+%s · ISO %d · %d στάσεις
+
+Loaded %s
+Φορτώθηκε %s
+
+LAST FRAMES
+ΤΕΛΕΥΤΑΙΑ ΚΑΡΕ
+
+Nothing shot yet — the roll is fresh.
+Τίποτα ακόμη — το ρολό είναι καινούργιο.
+
+Rewinding…
+Τύλιγμα…
+
+%d frames stay unexposed. Develop it now, or load a new roll first.
+%d καρέ μένουν ανέκθετα. Εμφανίστε το τώρα ή φορτώστε πρώτα νέο ρολό.
+
+Roll %03d is finished
+Το ρολό %03d τελείωσε
+
+Rewind it, then develop it now or load a new roll first.
+Τυλίξτε το και εμφανίστε το τώρα ή φορτώστε πρώτα νέο ρολό.
+
+Develop it now, or load a new roll first.
+Εμφανίστε το τώρα ή φορτώστε πρώτα νέο ρολό.
+
+Develop now
+Εμφάνιση τώρα
+
+New roll
+Νέο ρολό
+
+Not now
+Όχι τώρα
+
+No sample for this film
+Κανένα δείγμα για αυτό το φιλμ
+
+SAMPLE
+ΔΕΙΓΜΑ
+
+SET LOAD   PLAY BACK
+SET ΦΟΡΤΩΣΗ   PLAY ΠΙΣΩ
+
+Favorites are full (%d): unstar one first
+Τα αγαπημένα γέμισαν (%d): αφαιρέστε πρώτα ένα αστέρι
+
+%s starred (%d of %d)
+%s με αστέρι (%d από %d)
+
+%s unstarred
+%s χωρίς αστέρι
+
+FILM
+ΦΙΛΜ
+
+PROCESS
+ΕΜΦΑΝΙΣΗ
+
+EXP
+ΣΤΑΣ
+
+FAVORITES
+ΑΓΑΠΗΜΕΝΑ
+
+RECENT
+ΠΡΟΣΦΑΤΑ
+
+Film
+Φιλμ
+
+Shelf
+Ράφι
+
+Exposures
+Στάσεις
+
+Rewind & load
+Τύλ. & φόρτωση
+
+Finish & load
+Τέλος & φόρτωση
+
+Load
+Φόρτωση
+
+Star
+Αστέρι
+
+Sample
+Δείγμα
+
+%d of %d frames on %s are still unexposed. They will be lost.
+%d από %d καρέ στο %s είναι ακόμη ανέκθετα. Θα χαθούν.
+
+Rewind and load
+Τύλιγμα και φόρτωση
+
+Finish and load
+Τέλος και φόρτωση
+
+Keep shooting
+Συνέχεια λήψης
+
+Loaded
+Φορτώθηκε
+
+%s  ·  %d exposures
+%s  ·  %d στάσεις
+
+%s  END OF ROLL
+%s  ΤΕΛΟΣ ΡΟΛΟΥ
+
+HOLD
+ΚΡΑΤΗΣΤΕ
+
+M-Film's own cine look, cool shadows
+Η δική του κινηματογραφική όψη του M-Film, ψυχρές σκιές
+
+Fine grain, natural skin tones
+Λεπτός κόκκος, φυσικοί τόνοι δέρματος
+
+Low light portraits, warm grain
+Πορτρέτα σε λίγο φως, ζεστός κόκκος
+
+Natural colour, soft contrast
+Φυσικά χρώματα, απαλή αντίθεση
+
+Vivid colour for portraits
+Ζωηρά χρώματα για πορτρέτα
+
+Neutral skin, quiet colour
+Ουδέτερο δέρμα, ήσυχα χρώματα
+
+More colour, same skin tones
+Περισσότερο χρώμα, ίδιοι τόνοι δέρματος
+
+Ultra colour, punchy everyday
+Υπερχρώματα, έντονο καθημερινό
+
+Bright consumer colour
+Φωτεινά καταναλωτικά χρώματα
+
+Everyday colour, more speed
+Καθημερινά χρώματα, περισσότερη ταχύτητα
+
+Crisp colour, cool and clean
+Καθαρά χρώματα, ψυχρά και τραγανά
+
+Airy pastels, fourth colour layer
+Αέρινα παστέλ, τέταρτο στρώμα χρώματος
+
+Night portraits, soft palette
+Νυχτερινά πορτρέτα, απαλή παλέτα
+
+Natural colour, fine grain
+Φυσικά χρώματα, λεπτός κόκκος
+
+Clean daylight colour
+Καθαρά χρώματα ημέρας
+
+Fuji greens, everyday snaps
+Πράσινα Fuji, καθημερινές λήψεις
+
+Indoor speed, Fuji colour
+Ταχύτητα για εσωτερικούς, χρώματα Fuji
+
+Night snaps, bold grain
+Νυχτερινές λήψεις, έντονος κόκκος
+
+Fast all-rounder, cool shadows
+Γρήγορο για όλα, ψυχρές σκιές
+
+Warm reds, holiday colour
+Ζεστά κόκκινα, χρώματα διακοπών
+
+Saturated, punchy Agfa colour
+Κορεσμένα, έντονα χρώματα Agfa
+
+Shot through the back: red-orange
+Τραβηγμένο από την πίσω πλευρά: κοκκινοπορτοκαλί
+
+Rich colour, softer than the 50
+Πλούσια χρώματα, πιο απαλό από το 50
+
+Neutral slide, balanced colour
+Ουδέτερο σλάιντ, ισορροπημένα χρώματα
+
+Fast slide, clean colour
+Γρήγορο σλάιντ, καθαρά χρώματα
+
+Fast slide, finer grain
+Γρήγορο σλάιντ, λεπτότερος κόκκος
+
+Soft slide film for skin
+Απαλό σλάιντ για δέρμα
+
+Bright consumer slide
+Φωτεινό καταναλωτικό σλάιντ
+
+Legendary fine grain, deep reds
+Θρυλικά λεπτός κόκκος, βαθιά κόκκινα
+
+Magazine colour of the 70s
+Χρώματα περιοδικών της δεκαετίας του 70
+
+Faster Kodachrome, warm grain
+Γρηγορότερο Kodachrome, ζεστός κόκκος
+
+Warm, gentle Ektachrome
+Ζεστό, ήπιο Ektachrome
+
+Very saturated Ektachrome
+Πολύ κορεσμένο Ektachrome
+
+Everyday Kodak slide
+Καθημερινό σλάιντ Kodak
+
+Fast Kodak slide, more grain
+Γρήγορο σλάιντ Kodak, περισσότερος κόκκος
+
+Extra saturated Kodak slide
+Εξτρά κορεσμένο σλάιντ Kodak
+
+Cool, crisp Agfa slide
+Ψυχρό, τραγανό σλάιντ Agfa
+
+Slide in C-41: wild contrast
+Σλάιντ σε C-41: άγρια αντίθεση
+
+Cross-processed, yellow highlights
+Διασταυρωμένη εμφάνιση, κίτρινα φώτα
+
+Cross-process blues and yellows
+Διασταυρωμένη εμφάνιση: μπλε και κίτρινα
+
+Ultra fine grain, smooth tones
+Πολύ λεπτός κόκκος, απαλοί τόνοι
+
+Sharp, modern B&W
+Οξύ, σύγχρονο α/μ
+
+Push-ready, grainy nights
+Έτοιμο για push, κοκκώδεις νύχτες
+
+Chromogenic B&W, smooth grain
+Χρωμογενές α/μ, απαλός κόκκος
+
+Infrared impression, white leaves
+Εντύπωση υπερύθρου, λευκά φύλλα
+
+Fine, sharp modern B&W
+Λεπτό, οξύ σύγχρονο α/μ
+
+Smooth grain at 400
+Απαλός κόκκος στα 400
+
+Pushes into the dark
+Σπρώχνεται στο σκοτάδι
+
+Classic medium speed B&W
+Κλασικό α/μ μεσαίας ευαισθησίας
+
+Slow, super fine grain
+Αργό, εξαιρετικά λεπτός κόκκος
+
+Fast classic Ilford
+Γρήγορο κλασικό Ilford
+
+C-41 B&W, smooth tones
+Α/μ C-41, απαλοί τόνοι
+
+Fine grain, deep blacks
+Λεπτός κόκκος, βαθιά μαύρα
+
+Fast and contrasty B&W
+Γρήγορο α/μ με αντίθεση
+
+Very fine, slow Agfa B&W
+Πολύ λεπτό, αργό α/μ Agfa
+
+Classic Agfa B&W
+Κλασικό α/μ Agfa
+
+Extended red, dark skies
+Εκτεταμένο κόκκινο, σκοτεινοί ουρανοί
+
+Soft tonal B&W
+Απαλό τονικό α/μ
+
+Orthochromatic: reds go dark
+Ορθοχρωματικό: τα κόκκινα σκουραίνουν
+
+Infrared impression, bright leaves
+Εντύπωση υπερύθρου, φωτεινά φύλλα
+
+Portra 800 shot at 1600, pushed a stop
+Portra 800 στα 1600, push ένα στοπ
+
+Portra 800 at 3200, pushed two stops
+Portra 800 στα 3200, push δύο στοπ
+
+Warm everyday Kodak, bright colour
+Ζεστό καθημερινό Kodak, φωτεινά χρώματα
+
+Fuji's cheap and cheerful daylight film
+Το φθηνό και χαρούμενο φιλμ ημέρας της Fuji
+
+Fuji all-rounder, cool greens
+Fuji για όλα, ψυχρά πράσινα
+
+Clean modern slide, neutral colour
+Καθαρό σύγχρονο σλάιντ, ουδέτερα χρώματα
+
+Cine daylight, finest grain
+Σινεμά ημέρας, λεπτότατος κόκκος
+
+Cine tungsten, night goes blue
+Σινεμά τουνγκστεν, η νύχτα μπλε
+
+Cine daylight, soft movie colour
+Σινεμά ημέρας, απαλά κινηματογραφικά χρώματα
+
+Cine night film, tungsten blue
+Νυχτερινό φιλμ σινεμά, μπλε τουνγκστεν
+
+Kodak's new cine daylight stock
+Το νέο φιλμ σινεμά ημέρας της Kodak

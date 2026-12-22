@@ -1,0 +1,1361 @@
+# M-Film Canon in Thai: each text of the film OS as its sources have it (the English), and under it
+# the translation. tools/i18n/pack.py builds the camera's file from this; tools/i18n/README.md says how.
+
+under a minute
+ไม่ถึงนาที
+
+about %d min
+ประมาณ %d นาที
+
+about %d h %02d min
+ประมาณ %d ชม. %02d นาที
+
+Jan
+ม.ค.
+
+Feb
+ก.พ.
+
+Mar
+มี.ค.
+
+Apr
+เม.ย.
+
+May
+พ.ค.
+
+Jun
+มิ.ย.
+
+Jul
+ก.ค.
+
+Aug
+ส.ค.
+
+Sep
+ก.ย.
+
+Oct
+ต.ค.
+
+Nov
+พ.ย.
+
+Dec
+ธ.ค.
+
+D MMM YYYY
+D MMM YYYY
+
+DARKROOM
+ห้องมืด
+
+Darkroom
+ห้องมืด
+
+No rolls yet — finish one, rewind it, and it waits here.
+ยังไม่มีม้วน — ถ่ายให้หมดม้วน กรอกลับ แล้วม้วนจะมารออยู่ที่นี่
+
+No rolls yet — finish one, and it waits here.
+ยังไม่มีม้วน — ถ่ายให้หมดม้วน แล้วม้วนจะมารออยู่ที่นี่
+
+%d roll to develop · %d frames · %s
+รอล้าง %d ม้วน · %d เฟรม · %s
+
+%d rolls to develop · %d frames · %s
+รอล้าง %d ม้วน · %d เฟรม · %s
+
+Everything is developed · %d roll of prints
+ล้างครบแล้ว · มีรูป %d ม้วน
+
+Everything is developed · %d rolls of prints
+ล้างครบแล้ว · มีรูป %d ม้วน
+
+Faster: Darkrooms on a computer
+เร็วกว่า: Darkrooms บนคอมพิวเตอร์
+
+Faster: Darkrooms on a computer · mfilm.app
+เร็วกว่า: Darkrooms บนคอมพิวเตอร์ · mfilm.app
+
+Develop %d
+ล้าง %d
+
+Develop all
+ล้างทั้งหมด
+
+Unmark
+เลิกติ๊ก
+
+Mark
+ติ๊กเลือก
+
+Rewind roll
+กรอฟิล์มกลับ
+
+Finish roll
+จบม้วน
+
+Prints
+ดูรูป
+
+Delete
+ลบ
+
+Develop again
+ล้างใหม่
+
+Back
+กลับ
+
+Roll %03d rewound
+กรอม้วน %03d กลับแล้ว
+
+Roll %03d finished
+จบม้วน %03d แล้ว
+
+Clearing its prints…
+กำลังลบรูปเดิม…
+
+Deleting…
+กำลังลบ…
+
+No frames shot on it yet
+ม้วนนี้ยังไม่ได้ถ่ายสักเฟรม
+
+Still in the camera — rewind it first (SET)
+ยังอยู่ในกล้อง — กรอกลับก่อน (SET)
+
+Still in the camera — finish it first (SET)
+ยังอยู่ในกล้อง — จบม้วนก่อน (SET)
+
+Nothing to develop
+ไม่มีอะไรให้ล้าง
+
+No rolls yet
+ยังไม่มีม้วน
+
+Its prints could not all be cleared
+ลบรูปเดิมได้ไม่ครบ
+
+Not all of it could be deleted
+ลบได้ไม่ครบ
+
+Deleted
+ลบแล้ว
+
+Roll %03d · %d frame · %s
+ม้วน %03d · %d เฟรม · %s
+
+Roll %03d · %d frames · %s
+ม้วน %03d · %d เฟรม · %s
+
+IN CAMERA
+ในกล้อง
+
+DEVELOPED
+ล้างแล้ว
+
+%d OF %d DEVELOPED
+ล้างแล้ว %d จาก %d
+
+TO DEVELOP
+รอล้าง
+
+Small
+เล็ก
+
+Medium
+กลาง
+
+Large
+ใหญ่
+
+Develop roll %03d again?
+ล้างม้วน %03d ใหม่?
+
+New prints of its %d frame, as set now, dated · %s · %s
+รูปใหม่ %d เฟรม ตามค่าตอนนี้ มีวันที่ · %s · %s
+
+New prints of its %d frames, as set now, dated · %s · %s
+รูปใหม่ %d เฟรม ตามค่าตอนนี้ มีวันที่ · %s · %s
+
+New prints of its %d frame, as set now · %s · %s
+รูปใหม่ %d เฟรม ตามค่าตอนนี้ · %s · %s
+
+New prints of its %d frames, as set now · %s · %s
+รูปใหม่ %d เฟรม ตามค่าตอนนี้ · %s · %s
+
+Size: %s
+ขนาด: %s
+
+Cancel
+ยกเลิก
+
+Rewind roll %03d?
+กรอม้วน %03d กลับ?
+
+Finish roll %03d?
+จบม้วน %03d?
+
+%d frame stays unexposed. It then waits here to be developed.
+เหลือ %d เฟรมที่ยังไม่ได้ถ่าย จากนั้นม้วนจะรอล้างอยู่ที่นี่
+
+%d frames stay unexposed. It then waits here to be developed.
+เหลือ %d เฟรมที่ยังไม่ได้ถ่าย จากนั้นม้วนจะรอล้างอยู่ที่นี่
+
+It then waits here to be developed.
+จากนั้นม้วนจะรอล้างอยู่ที่นี่
+
+Rewind
+กรอกลับ
+
+Finish
+จบม้วน
+
+the screen's 720 × 480
+720 × 480 เท่าจอ
+
+a third of the sensor each way, zoom
+1/3 ของเซนเซอร์ต่อด้าน ซูมได้
+
+half the sensor each way, more zoom
+ครึ่งเซนเซอร์ต่อด้าน ซูมได้มากขึ้น
+
+The battery is low. Develop?
+แบตเตอรี่เหลือน้อย ล้างเลยไหม?
+
+Continuous AF is on: the lens may hunt. Turn it off or set the lens to MF.
+Continuous AF เปิดอยู่: เลนส์อาจหาโฟกัสไปมา ปิดก่อน หรือตั้งเลนส์เป็น MF
+
+Develop %d roll?
+ล้าง %d ม้วน?
+
+Develop %d rolls?
+ล้าง %d ม้วน?
+
+%d frame · %s: %s · %s
+%d เฟรม · %s: %s · %s
+
+%d frames · %s: %s · %s
+%d เฟรม · %s: %s · %s
+
+Develop
+ล้าง
+
+Delete its prints?
+ลบรูปของม้วนนี้?
+
+Delete roll %03d?
+ลบม้วน %03d?
+
+Delete all of roll %03d?
+ลบม้วน %03d ทั้งหมด?
+
+Its %d frame, prints and log. They can't come back.
+%d เฟรม รูป และบันทึกของม้วน ลบแล้วกู้คืนไม่ได้
+
+Its %d frames, prints and log. They can't come back.
+%d เฟรม รูป และบันทึกของม้วน ลบแล้วกู้คืนไม่ได้
+
+Prints only keeps the RAW files and the log.
+เฉพาะรูป: ไฟล์ RAW และบันทึกยังอยู่
+
+Its JPEGs in DCIM go too.
+JPEG ใน DCIM ก็ถูกลบด้วย
+
+Prints only
+เฉพาะรูป
+
+Whole roll
+ทั้งม้วน
+
+Keep
+เก็บไว้
+
+Not enough memory for the darkroom.
+หน่วยความจำไม่พอสำหรับห้องมืด
+
+Shot rolls appear here once they are rewound.
+ม้วนที่ถ่ายแล้วจะมาอยู่ที่นี่เมื่อกรอกลับ
+
+Shot rolls appear here once they are finished.
+ม้วนที่ถ่ายแล้วจะมาอยู่ที่นี่เมื่อจบม้วน
+
+%s has left the shelf — the RAWs are still on the card
+%s ไม่อยู่บนชั้นแล้ว — ไฟล์ RAW ยังอยู่ในการ์ด
+
+%s was shot as JPEG — set Image quality to RAW
+%s ถ่ายเป็น JPEG — ตั้งคุณภาพภาพเป็น RAW
+
+%d frames were shot as JPEG — set Image quality to RAW
+%d เฟรมถ่ายเป็น JPEG — ตั้งคุณภาพภาพเป็น RAW
+
+%s isn't on the card — was it deleted?
+ไม่พบ %s ในการ์ด — ถูกลบไปหรือเปล่า?
+
+No RAW file — shoot with Image quality RAW
+ไม่มีไฟล์ RAW — ถ่ายด้วยคุณภาพภาพ RAW
+
+Not enough memory
+หน่วยความจำไม่พอ
+
+Frame %d: %s
+เฟรม %d: %s
+
+Not enough memory to develop
+หน่วยความจำไม่พอสำหรับล้าง
+
+Not enough memory for medium prints: small
+หน่วยความจำไม่พอสำหรับรูปขนาดกลาง: ใช้ขนาดเล็ก
+
+Not enough memory for large prints: medium
+หน่วยความจำไม่พอสำหรับรูปขนาดใหญ่: ใช้ขนาดกลาง
+
+Not enough memory for large prints: small
+หน่วยความจำไม่พอสำหรับรูปขนาดใหญ่: ใช้ขนาดเล็ก
+
+Mixing the chemistry
+กำลังผสมน้ำยา
+
+Exposing the paper
+ฉายแสงลงกระดาษ
+
+Developer
+น้ำยาสร้างภาพ
+
+Fixer · wash
+น้ำยาคงภาพ · ล้างน้ำ
+
+Enlarging
+กำลังขยายภาพ
+
+%d to go · %s
+เหลืออีก %d · %s
+
+DONE
+เสร็จแล้ว
+
+%d roll
+%d ม้วน
+
+%d rolls
+%d ม้วน
+
+%d print
+%d รูป
+
+%d prints
+%d รูป
+
+%d frame could not be developed
+ล้างไม่ได้ %d เฟรม
+
+%d frames could not be developed
+ล้างไม่ได้ %d เฟรม
+
+ROLL %03d
+ม้วน %03d
+
+Frame %d of %d
+เฟรม %d จาก %d
+
+SMALL
+เล็ก
+
+MEDIUM
+กลาง
+
+LARGE
+ใหญ่
+
+See the prints
+ดูรูป
+
+Stop
+หยุด
+
+Any button: screen back
+กดปุ่มใดก็ได้: เปิดจอ
+
+Dim the screen
+หรี่จอ
+
+Keep the camera on
+อย่าปิดกล้อง
+
+Stop developing?
+หยุดล้าง?
+
+The prints made so far are kept; the rest wait in the darkroom.
+รูปที่ล้างแล้วยังอยู่ ส่วนที่เหลือรออยู่ในห้องมืด
+
+Keep going
+ล้างต่อ
+
+PRINTS
+รูป
+
+No prints yet
+ยังไม่มีรูป
+
+Develop a roll in the darkroom and its prints show here.
+ล้างม้วนในห้องมืด แล้วรูปจะมาแสดงที่นี่
+
+DEVELOPED SMALL: NO ZOOM
+ล้างขนาดเล็ก: ซูมไม่ได้
+
+Frame %d was not developed
+เฟรม %d ยังไม่ได้ล้าง
+
+No contact sheet
+ไม่มีคอนแทกต์ชีต
+
+Develop the roll again to make it
+ล้างม้วนนี้ใหม่เพื่อสร้าง
+
+%s was shot as JPEG: set Image quality to RAW
+%s ถ่ายเป็น JPEG: ตั้งคุณภาพภาพเป็น RAW
+
+%s isn't on the card
+ไม่พบ %s ในการ์ด
+
+No RAW file was logged for it
+ไม่มีไฟล์ RAW บันทึกไว้สำหรับเฟรมนี้
+
+%s · frame %d of %d
+%s · เฟรม %d จาก %d
+
+SET SHEET   %s HIDE
+SET ชีต   %s ซ่อน
+
+ARROWS MOVE   SET OUT
+ลูกศร เลื่อน   SET ออก
+
+SET OPEN   WHEEL ROLLS
+SET เปิด   วงล้อ เปลี่ยนม้วน
+
+WHEEL ZOOM   SET SHEET
+วงล้อ ซูม   SET ชีต
+
+can't read the file
+อ่านไฟล์ไม่ได้
+
+not a CR2 file
+ไม่ใช่ไฟล์ CR2
+
+no RAW in this file
+ไม่มี RAW ในไฟล์นี้
+
+can't read the RAW
+อ่าน RAW ไม่ได้
+
+sRAW / mRAW: shoot full RAW
+sRAW / mRAW: ให้ถ่าย RAW เต็ม
+
+can't open the RAW file
+เปิดไฟล์ RAW ไม่ได้
+
+no colour table for this film on the card
+ไม่มีตารางสีของฟิล์มนี้ในการ์ด
+
+can't write the print
+เขียนรูปไม่ได้
+
+Soft warm skin, gentle highlights
+ผิวอุ่นนุ่ม ไฮไลต์ละมุน
+
+Tungsten cine film, night goes blue
+ฟิล์มหนังทังสเตน กลางคืนออกฟ้า
+
+Punchy colour, ultra fine grain
+สีจัดจ้าน เกรนละเอียดมาก
+
+Golden hour, all day long
+แสงทองทั้งวัน
+
+Green shadows, everyday snaps
+เงาอมเขียว ถ่ายเล่นทุกวัน
+
+Vivid slide film, hard contrast
+สไลด์สีสด คอนทราสต์จัด
+
+Classic B&W, forgiving latitude
+ขาวดำคลาสสิก ยืดหยุ่นแสงดี
+
+Gritty contrast, street classic
+คอนทราสต์ดิบ คลาสสิกสายสตรีท
+
+COLOUR
+ฟิล์มสี
+
+SLIDE
+สไลด์
+
+B&W
+ขาวดำ
+
+CINE
+ฟิล์มหนัง
+
+This camera's M·FILM has no darkroom of its own,
+M·FILM ของกล้องรุ่นนี้ไม่มีห้องมืดในตัว
+
+to leave the camera the memory it needs.
+เพื่อเหลือหน่วยความจำให้กล้องใช้
+
+Your rolls are on the card, every frame in RAW:
+ม้วนของคุณอยู่ในการ์ด ทุกเฟรมเป็น RAW:
+
+develop them with Darkrooms on a computer.
+ล้างด้วย Darkrooms บนคอมพิวเตอร์
+
+No film
+ไม่มีฟิล์ม
+
+Load a roll to start shooting
+ใส่ฟิล์มเพื่อเริ่มถ่าย
+
+%d shot · %d left
+ถ่ายแล้ว %d · เหลือ %d
+
+End of roll · rewind to load
+หมดม้วน · กรอกลับเพื่อใส่ม้วนใหม่
+
+End of roll · ready to develop
+หมดม้วน · พร้อมล้าง
+
+HOME
+หน้าหลัก
+
+Select
+เลือก
+
+Open
+เปิด
+
+Settings
+ตั้งค่า
+
+Camera
+กล้อง
+
+Classic
+คลาสสิก
+
+Minimal
+มินิมอล
+
+Rangefinder
+เรนจ์ไฟน์เดอร์
+
+Clean
+คลีน
+
+Off
+ปิด
+
+Load film
+ใส่ฟิล์ม
+
+Choose a stock and start shooting
+เลือกฟิล์มแล้วเริ่มถ่ายได้เลย
+
+%s · %d of %d
+%s · %d จาก %d
+
+%d left · the last frames · rewind the roll
+เหลือ %d · เฟรมล่าสุด · กรอม้วนกลับ
+
+%d left · the last frames · finish the roll
+เหลือ %d · เฟรมล่าสุด · จบม้วน
+
+Rewind roll %03d
+กรอม้วน %03d กลับ
+
+Develop roll %03d
+ล้างม้วน %03d
+
+%s · all %d frames shot
+%s · ถ่ายครบ %d เฟรมแล้ว
+
+Load a new film
+ใส่ฟิล์มม้วนใหม่
+
+Change film
+เปลี่ยนฟิล์ม
+
+This roll waits in the darkroom
+ม้วนนี้รออยู่ในห้องมืด
+
+Rewinds this roll first
+กรอม้วนนี้กลับก่อน
+
+Finishes this roll first
+จบม้วนนี้ก่อน
+
+Develop your rolls · your prints
+ล้างม้วนของคุณ · รูปของคุณ
+
+%s viewfinder · %s prints · %s
+ช่องมองภาพ %s · รูป %s · %s
+
+Realistic
+สมจริง
+
+Basic
+พื้นฐาน
+
+Dial in Av
+วงล้อในโหมด Av
+
+Up / Down
+ขึ้น / ลง
+
+Menu only
+เมนูเท่านั้น
+
+When no film
+เมื่อไม่มีฟิล์ม
+
+Always
+ทุกครั้ง
+
+Free
+อิสระ
+
+Locked
+ล็อก
+
+Auto
+อัตโนมัติ
+
+Normal
+ปกติ
+
+Upside down
+กลับหัว
+
+Mirrored
+กลับซ้ายขวา
+
+Viewfinder
+ช่องมองภาพ
+
+What shows over LiveView while you shoot.
+สิ่งที่แสดงทับ LiveView ขณะถ่าย
+
+Exposure simulation
+จำลองค่าแสง
+
+On: LiveView shows the exposure you'll get. Off: bright, to focus a manual lens.
+เปิด: LiveView แสดงค่าแสงที่จะได้จริง ปิด: จอสว่าง ไว้โฟกัสเลนส์แมนนวล
+
+Print size
+ขนาดรูป
+
+How big the darkroom develops. Bigger prints zoom in further and take longer.
+ขนาดรูปที่ห้องมืดล้าง รูปใหญ่ซูมได้ลึกกว่า แต่ใช้เวลานานกว่า
+
+Date stamp
+วันที่บนรูป
+
+The day it was shot in the corner of each print, like a compact's data back.
+วันที่ถ่ายที่มุมรูปทุกใบ เหมือนกล้องคอมแพกต์ที่มีดาต้าแบ็ก
+
+Film mode
+โหมดฟิล์ม
+
+Basic: a finished roll goes straight to the darkroom. Realistic: rewind it first.
+พื้นฐาน: ถ่ายหมดม้วนแล้วไปห้องมืดได้เลย สมจริง: ต้องกรอกลับก่อน
+
+Film ISO
+ISO ฟิล์ม
+
+Locked: the ISO stays at the film's while a roll is in. Free: turn it as you like.
+ล็อก: ISO คงตามฟิล์มตลอดที่มีม้วนอยู่ อิสระ: ปรับได้ตามใจ
+
+Flash
+แฟลช
+
+On: a flash that is raised, or on the hot shoe, fires. Off: it never does.
+เปิด: แฟลชที่ยกขึ้นหรือติดบนฮอตชูจะยิง ปิด: ไม่ยิงเลย
+
+Manual lens
+เลนส์แมนนวล
+
+The aperture of an adapted lens, which the camera can't read.
+รูรับแสงของเลนส์ที่ใช้ผ่านอะแดปเตอร์ ซึ่งกล้องอ่านค่าไม่ได้
+
+Advanced
+ขั้นสูง
+
+LEDs, wind lever, start up, screen colour, the debug log.
+ไฟ LED คันขึ้นฟิล์ม หน้าเริ่มต้น สีหน้าจอ และบันทึกดีบัก
+
+Canon menu
+เมนู Canon
+
+Leave and open the camera's own menu (format card, RAW...).
+ออกไปเปิดเมนูของกล้องเอง (ฟอร์แมตการ์ด, RAW...)
+
+About
+เกี่ยวกับ
+
+M·FILM by HNGSeries · Barlow typeface by Jeremy Tribby (SIL OFL)
+M·FILM โดย HNGSeries · ฟอนต์ Barlow โดย Jeremy Tribby (SIL OFL)
+
+Support M·FILM
+สนับสนุน M·FILM
+
+Scan the code with your phone to buy the developer a coffee.
+สแกนโค้ดด้วยมือถือเพื่อเลี้ยงกาแฟผู้พัฒนา
+
+Language
+ภาษา
+
+Auto: the language of the camera's own menu, where M·FILM has it.
+อัตโนมัติ: ใช้ภาษาเดียวกับเมนูของกล้อง ถ้า M·FILM มีภาษานั้น
+
+Lens
+เลนส์
+
+Adapted manual lenses report no aperture: set it here.
+เลนส์แมนนวลผ่านอะแดปเตอร์ไม่ส่งค่ารูรับแสง: ตั้งที่นี่
+
+Aperture
+รูรับแสง
+
+The f-stop on the lens ring. Shown in the HUD, logged for the lab.
+ค่า f ที่ตั้งบนวงแหวนเลนส์ แสดงใน HUD และบันทึกไว้ให้ห้องมืด
+
+Widest aperture
+รูรับแสงกว้างสุด
+
+Your manual lens' widest f-stop: the ring stops there.
+ค่า f กว้างสุดของเลนส์แมนนวล: วงแหวนหมุนได้ถึงค่านี้
+
+Aperture control
+การปรับรูรับแสง
+
+How to turn the aperture ring in LiveView.
+วิธีปรับค่ารูรับแสงใน LiveView
+
+LEDs on half-press
+LED เมื่อกดชัตเตอร์ครึ่งหนึ่ง
+
+Like a real SLR: the readout lights while metering, and when you turn a dial.
+เหมือน SLR จริง: ตัวเลขสว่างขณะวัดแสงและเมื่อหมุนวงล้อ
+
+Focusing screen
+โฟกัสสกรีน
+
+A split-image circle, or the rangefinder's patch (decoration only).
+วงกลมสปลิตอิมเมจ หรือแพตช์ของเรนจ์ไฟน์เดอร์ (ตกแต่งเท่านั้น)
+
+Wind lever
+คันขึ้นฟิล์ม
+
+After each frame the viewfinder asks for SET, to wind on.
+หลังถ่ายแต่ละเฟรม ช่องมองภาพจะให้กด SET เพื่อขึ้นฟิล์ม
+
+Battery in the viewfinder
+แบตเตอรี่ในช่องมองภาพ
+
+A small battery beside the readout.
+รูปแบตเตอรี่เล็ก ๆ ข้างตัวเลข
+
+Start screen
+หน้าเริ่มต้น
+
+The film shelf when the camera turns on.
+เปิดชั้นฟิล์มเมื่อเปิดกล้อง
+
+Boot animation
+แอนิเมชันตอนเปิด
+
+The aperture opening on the name at power on.
+รูรับแสงเปิดออกเผยชื่อเมื่อเปิดกล้อง
+
+Page fade
+เฟดระหว่างหน้า
+
+A short fade between the shelf, the darkroom and the prints. Off: they change at once.
+เฟดสั้น ๆ ระหว่างชั้นฟิล์ม ห้องมืด และรูป ปิด: เปลี่ยนหน้าทันที
+
+Hide Canon's graphics
+ซ่อนกราฟิกของ Canon
+
+Canon's exposure scale and icons stay off the viewfinder. Its focus frame goes too.
+สเกลวัดแสงและไอคอนของ Canon จะไม่ขึ้นในช่องมองภาพ กรอบโฟกัสก็หายด้วย
+
+Screen colour
+สีหน้าจอ
+
+Match these colours to what you see around you.
+ปรับสีเหล่านี้ให้ตรงกับที่ตาเห็น
+
+Screen orientation
+การหมุนหน้าจอ
+
+Auto follows the hinge. Set one if the screen shows the wrong way round.
+อัตโนมัติ: ตามบานพับจอ เลือกเองได้ถ้าจอแสดงกลับด้าน
+
+PLAY shows prints only
+PLAY แสดงเฉพาะรูป
+
+Canon's playback would show frames the darkroom hasn't developed.
+หน้าดูภาพของ Canon จะเห็นเฟรมที่ห้องมืดยังไม่ได้ล้าง
+
+Re-apply film settings
+ตั้งค่าฟิล์มซ้ำ
+
+After changing picture style, white balance or ISO by hand.
+ใช้หลังจากเปลี่ยน Picture Style, ไวต์บาลานซ์ หรือ ISO เอง
+
+Debug log
+บันทึกดีบัก
+
+Writes ML/FILMROLL.LOG for troubleshooting.
+เขียน ML/FILMROLL.LOG ไว้ใช้หาสาเหตุปัญหา
+
+Conversion
+การแปลงสี
+
+How colours are sent to the screen. Canon's way suits the EOS M.
+วิธีส่งสีไปที่จอ แบบ Canon เหมาะกับ EOS M
+
+Colour
+ความอิ่มสี
+
+Less or more saturated.
+สีอิ่มน้อยลงหรือมากขึ้น
+
+Warmth
+ความอุ่น
+
+Towards blue or towards amber, white included.
+ไปทางฟ้าหรือทางเหลืองอำพัน รวมถึงสีขาว
+
+Brightness
+ความสว่าง
+
+Deeper or lighter mid tones; black and white stay.
+โทนกลางเข้มขึ้นหรือสว่างขึ้น ดำและขาวคงเดิม
+
+Reset
+รีเซ็ต
+
+Back to the colours as designed.
+กลับไปใช้สีตามที่ออกแบบไว้
+
+The viewfinder, the prints, the film mode
+ช่องมองภาพ รูป และโหมดฟิล์ม
+
+Aperture for adapted lenses
+รูรับแสงสำหรับเลนส์ผ่านอะแดปเตอร์
+
+The details, and what you set once
+รายละเอียด และสิ่งที่ตั้งครั้งเดียว
+
+Live: the whole film OS changes as you go
+เห็นผลทันที: ทั้งระบบเปลี่ยนตามที่ปรับ
+
+SETTINGS
+ตั้งค่า
+
+Change
+เปลี่ยน
+
+Toggle
+เปิด/ปิด
+
+Adjust
+ปรับ
+
+Screen colour as designed
+สีหน้าจอตามที่ออกแบบไว้
+
+Film settings go in when you return to the camera
+ค่าฟิล์มจะถูกตั้งเมื่อกลับไปที่กล้อง
+
+No film loaded
+ยังไม่ได้ใส่ฟิล์ม
+
+An SLR finder: LEDs and a needle
+ช่องมอง SLR: LED กับเข็มวัดแสง
+
+A small readout in the corner
+ตัวเลขเล็ก ๆ ที่มุมจอ
+
+Bright frame lines and a needle
+เส้นกรอบสว่างและเข็มวัดแสง
+
+The count after a shot, no more
+แสดงแค่จำนวนเฟรมหลังถ่าย
+
+Canon's own screen only
+เฉพาะหน้าจอของ Canon
+
+LiveView bright, to focus by
+LiveView สว่าง ไว้ใช้โฟกัส
+
+Nothing over the picture
+ไม่มีอะไรทับภาพ
+
+LEDs light on half-press
+LED ติดเมื่อกดชัตเตอร์ครึ่งหนึ่ง
+
+LEDs always lit
+LED ติดตลอด
+
+LIVEVIEW PREVIEW
+ตัวอย่าง LIVEVIEW
+
+720 × 480, the screen's
+720 × 480 เท่าจอ
+
+A third of the sensor each way
+1/3 ของเซนเซอร์ต่อด้าน
+
+Half the sensor each way
+ครึ่งเซนเซอร์ต่อด้าน
+
+The quickest. No zoom.
+เร็วที่สุด ซูมไม่ได้
+
+About 2 MP from 18. Zooms in.
+ประมาณ 2 MP จาก 18 ซูมได้
+
+About 4.5 MP from 18. Slowest.
+ประมาณ 4.5 MP จาก 18 ช้าที่สุด
+
+PRINT SIZE
+ขนาดรูป
+
+The day, on every print
+มีวันที่บนรูปทุกใบ
+
+No date on the prints
+ไม่มีวันที่บนรูป
+
+DATE STAMP
+วันที่บนรูป
+
+Rewind the roll, as on a film
+กรอม้วนกลับเหมือนกล้องฟิล์ม
+
+Shoot the roll, develop it.
+ถ่ายจนหมดม้วน แล้วล้างได้เลย
+
+camera, before it is developed.
+ก่อนจะนำไปล้าง
+
+Nothing to rewind.
+ไม่ต้องกรอกลับ
+
+FILM MODE
+โหมดฟิล์ม
+
+LOCKED
+ล็อก
+
+FREE
+อิสระ
+
+A film has one speed: turn
+ฟิล์มมีความไวแสงเดียว:
+
+Loading a roll sets the film's ISO;
+ใส่ฟิล์มแล้ว ISO ตั้งตามฟิล์ม
+
+the dial and it comes back.
+หมุนวงล้อแล้วค่าจะกลับมาเอง
+
+the dial changes it after that.
+หลังจากนั้นหมุนวงล้อเปลี่ยนได้
+
+FILM ISO
+ISO ฟิล์ม
+
+WIDEST THE LENS OPENS
+เลนส์เปิดกว้างสุด
+
+SET ON THE RING
+ตั้งที่วงแหวน
+
+APERTURE
+รูรับแสง
+
+TEST CHART
+แผ่นทดสอบสี
+
+Thank you
+ขอบคุณ
+
+for shooting film with M·FILM
+ที่ถ่ายฟิล์มกับ M·FILM
+
+SUPPORT
+สนับสนุน
+
+ABOUT
+เกี่ยวกับ
+
+Film OS for the %s
+ระบบฟิล์มสำหรับ %s
+
+VERSION %s · %s
+เวอร์ชัน %s · %s
+
+Manual
+แมนนวล
+
+Scan the code
+สแกนโค้ด
+
+ROLL
+ม้วน
+
+FRAMES
+เฟรม
+
+NO ROLL
+ไม่มีม้วน
+
+The camera is empty
+ไม่มีฟิล์มในกล้อง
+
+Load a roll from the film shelf.
+ใส่ฟิล์มจากชั้นฟิล์ม
+
+%s · ISO %d · %d exposures
+%s · ISO %d · %d เฟรม
+
+Loaded %s
+ใส่เมื่อ %s
+
+LAST FRAMES
+เฟรมล่าสุด
+
+Nothing shot yet — the roll is fresh.
+ยังไม่ได้ถ่าย — ม้วนยังใหม่อยู่
+
+Rewinding…
+กำลังกรอกลับ…
+
+%d frames stay unexposed. Develop it now, or load a new roll first.
+เหลือ %d เฟรมที่ยังไม่ได้ถ่าย ล้างเลย หรือใส่ม้วนใหม่ก่อนก็ได้
+
+Roll %03d is finished
+ม้วน %03d ถ่ายครบแล้ว
+
+Rewind it, then develop it now or load a new roll first.
+กรอกลับ แล้วล้างเลย หรือใส่ม้วนใหม่ก่อนก็ได้
+
+Develop it now, or load a new roll first.
+ล้างเลย หรือใส่ม้วนใหม่ก่อนก็ได้
+
+Develop now
+ล้างเลย
+
+New roll
+ม้วนใหม่
+
+Not now
+ไว้ก่อน
+
+No sample for this film
+ไม่มีรูปตัวอย่างของฟิล์มนี้
+
+SAMPLE
+ตัวอย่าง
+
+SET LOAD   PLAY BACK
+SET ใส่ฟิล์ม   PLAY กลับ
+
+Favorites are full (%d): unstar one first
+รายการโปรดเต็มแล้ว (%d): เอาดาวออกหนึ่งตัวก่อน
+
+%s starred (%d of %d)
+ติดดาว %s แล้ว (%d จาก %d)
+
+%s unstarred
+เอาดาว %s ออกแล้ว
+
+FILM
+ฟิล์ม
+
+PROCESS
+น้ำยา
+
+EXP
+เฟรม
+
+FAVORITES
+รายการโปรด
+
+RECENT
+ล่าสุด
+
+Film
+ฟิล์ม
+
+Shelf
+ชั้น
+
+Exposures
+จำนวนเฟรม
+
+Rewind & load
+กรอกลับแล้วใส่ฟิล์ม
+
+Finish & load
+จบม้วนแล้วใส่ฟิล์ม
+
+Load
+ใส่ฟิล์ม
+
+Star
+ติดดาว
+
+Sample
+ตัวอย่าง
+
+%d of %d frames on %s are still unexposed. They will be lost.
+ยังเหลือ %d จาก %d เฟรมบน %s ที่ไม่ได้ถ่าย เฟรมพวกนี้จะเสียไป
+
+Rewind and load
+กรอกลับแล้วใส่ฟิล์ม
+
+Finish and load
+จบม้วนแล้วใส่ฟิล์ม
+
+Keep shooting
+ถ่ายต่อ
+
+Loaded
+ใส่ฟิล์มแล้ว
+
+%s  ·  %d exposures
+%s  ·  %d เฟรม
+
+%s  END OF ROLL
+%s  หมดม้วน
+
+HOLD
+กดค้าง
+
+M-Film's own cine look, cool shadows
+ลุคหนังของ M-Film เอง เงาโทนเย็น
+
+Fine grain, natural skin tones
+เกรนละเอียด สีผิวเป็นธรรมชาติ
+
+Low light portraits, warm grain
+พอร์เทรตแสงน้อย เกรนอุ่น
+
+Natural colour, soft contrast
+สีธรรมชาติ คอนทราสต์นุ่ม
+
+Vivid colour for portraits
+สีสดสำหรับพอร์เทรต
+
+Neutral skin, quiet colour
+ผิวเป็นกลาง สีเรียบ
+
+More colour, same skin tones
+สีมากขึ้น สีผิวเท่าเดิม
+
+Ultra colour, punchy everyday
+สีจัดเต็ม ถ่ายสนุกทุกวัน
+
+Bright consumer colour
+สีสดใสแบบฟิล์มตลาด
+
+Everyday colour, more speed
+สีทุกวัน ไวแสงขึ้น
+
+Crisp colour, cool and clean
+สีคมชัด โทนเย็นสะอาด
+
+Airy pastels, fourth colour layer
+พาสเทลโปร่ง มีชั้นสีที่สี่
+
+Night portraits, soft palette
+พอร์เทรตกลางคืน โทนสีนุ่ม
+
+Natural colour, fine grain
+สีธรรมชาติ เกรนละเอียด
+
+Clean daylight colour
+สีกลางวันสะอาดตา
+
+Fuji greens, everyday snaps
+เขียวแบบ Fuji ถ่ายเล่นทุกวัน
+
+Indoor speed, Fuji colour
+ไวพอในร่ม สีแบบ Fuji
+
+Night snaps, bold grain
+ถ่ายกลางคืน เกรนชัด
+
+Fast all-rounder, cool shadows
+ไวและใช้ได้ทุกงาน เงาโทนเย็น
+
+Warm reds, holiday colour
+แดงอุ่น สีวันหยุด
+
+Saturated, punchy Agfa colour
+สีอิ่มจัดจ้านแบบ Agfa
+
+Shot through the back: red-orange
+ถ่ายผ่านด้านหลังฟิล์ม: แดงส้ม
+
+Rich colour, softer than the 50
+สีเข้มข้น นุ่มกว่าตัว 50
+
+Neutral slide, balanced colour
+สไลด์เป็นกลาง สีสมดุล
+
+Fast slide, clean colour
+สไลด์ไวแสง สีสะอาด
+
+Fast slide, finer grain
+สไลด์ไวแสง เกรนละเอียดกว่า
+
+Soft slide film for skin
+สไลด์โทนนุ่มสำหรับผิว
+
+Bright consumer slide
+สไลด์สีสดแบบฟิล์มตลาด
+
+Legendary fine grain, deep reds
+เกรนละเอียดระดับตำนาน แดงลึก
+
+Magazine colour of the 70s
+สีนิตยสารยุค 70
+
+Faster Kodachrome, warm grain
+Kodachrome ที่ไวขึ้น เกรนอุ่น
+
+Warm, gentle Ektachrome
+Ektachrome อุ่นและนุ่ม
+
+Very saturated Ektachrome
+Ektachrome สีอิ่มมาก
+
+Everyday Kodak slide
+สไลด์ Kodak ใช้ทุกวัน
+
+Fast Kodak slide, more grain
+สไลด์ Kodak ไวแสง เกรนมากขึ้น
+
+Extra saturated Kodak slide
+สไลด์ Kodak สีอิ่มพิเศษ
+
+Cool, crisp Agfa slide
+สไลด์ Agfa โทนเย็นคม
+
+Slide in C-41: wild contrast
+สไลด์ล้างแบบ C-41: คอนทราสต์แรงจัด
+
+Cross-processed, yellow highlights
+ครอสโปรเซส ไฮไลต์เหลือง
+
+Cross-process blues and yellows
+ครอสโปรเซส ฟ้าและเหลือง
+
+Ultra fine grain, smooth tones
+เกรนละเอียดมาก โทนเนียน
+
+Sharp, modern B&W
+ขาวดำคมแบบสมัยใหม่
+
+Push-ready, grainy nights
+พร้อมพุช กลางคืนเกรนแตก
+
+Chromogenic B&W, smooth grain
+ขาวดำโครโมเจนิก เกรนเนียน
+
+Infrared impression, white leaves
+ลุคอินฟราเรด ใบไม้ขาว
+
+Fine, sharp modern B&W
+ขาวดำสมัยใหม่ ละเอียดและคม
+
+Smooth grain at 400
+เกรนเนียนที่ ISO 400
+
+Pushes into the dark
+พุชได้ถึงในที่มืด
+
+Classic medium speed B&W
+ขาวดำคลาสสิก ความไวปานกลาง
+
+Slow, super fine grain
+ความไวต่ำ เกรนละเอียดสุด ๆ
+
+Fast classic Ilford
+Ilford คลาสสิกไวแสง
+
+C-41 B&W, smooth tones
+ขาวดำล้าง C-41 โทนเนียน
+
+Fine grain, deep blacks
+เกรนละเอียด ดำลึก
+
+Fast and contrasty B&W
+ขาวดำไวแสง คอนทราสต์จัด
+
+Very fine, slow Agfa B&W
+ขาวดำ Agfa ความไวต่ำ ละเอียดมาก
+
+Classic Agfa B&W
+ขาวดำ Agfa คลาสสิก
+
+Extended red, dark skies
+ไวแสงแดงเพิ่ม ท้องฟ้าเข้ม
+
+Soft tonal B&W
+ขาวดำโทนนุ่ม
+
+Orthochromatic: reds go dark
+ออร์โธโครมาติก: สีแดงออกมืด
+
+Infrared impression, bright leaves
+ลุคอินฟราเรด ใบไม้สว่าง
+
+Portra 800 shot at 1600, pushed a stop
+Portra 800 ถ่ายที่ 1600 พุช 1 สต็อป
+
+Portra 800 at 3200, pushed two stops
+Portra 800 ที่ 3200 พุช 2 สต็อป
+
+Warm everyday Kodak, bright colour
+Kodak อุ่น ๆ ใช้ทุกวัน สีสดใส
+
+Fuji's cheap and cheerful daylight film
+ฟิล์มกลางวันราคาเบา ๆ ของ Fuji
+
+Fuji all-rounder, cool greens
+Fuji ใช้ได้ทุกงาน เขียวโทนเย็น
+
+Clean modern slide, neutral colour
+สไลด์สมัยใหม่สะอาด สีเป็นกลาง
+
+Cine daylight, finest grain
+ฟิล์มหนังเดย์ไลต์ เกรนละเอียดที่สุด
+
+Cine tungsten, night goes blue
+ฟิล์มหนังทังสเตน กลางคืนออกฟ้า
+
+Cine daylight, soft movie colour
+ฟิล์มหนังเดย์ไลต์ สีนุ่มแบบหนัง
+
+Cine night film, tungsten blue
+ฟิล์มหนังกลางคืน ฟ้าทังสเตน
+
+Kodak's new cine daylight stock
+ฟิล์มหนังเดย์ไลต์ตัวใหม่ของ Kodak

@@ -1,0 +1,1361 @@
+# M-Film Canon in Chinese (Traditional): each text of the film OS as its sources have it (the English), and under it
+# the translation. tools/i18n/pack.py builds the camera's file from this; tools/i18n/README.md says how.
+
+under a minute
+不到一分鐘
+
+about %d min
+約 %d 分鐘
+
+about %d h %02d min
+約 %d 小時 %02d 分鐘
+
+Jan
+1月
+
+Feb
+2月
+
+Mar
+3月
+
+Apr
+4月
+
+May
+5月
+
+Jun
+6月
+
+Jul
+7月
+
+Aug
+8月
+
+Sep
+9月
+
+Oct
+10月
+
+Nov
+11月
+
+Dec
+12月
+
+D MMM YYYY
+YYYY年M月D日
+
+DARKROOM
+暗房
+
+Darkroom
+暗房
+
+No rolls yet — finish one, rewind it, and it waits here.
+還沒有底片 — 拍完一捲並回捲，它就會在這裡等待。
+
+No rolls yet — finish one, and it waits here.
+還沒有底片 — 拍完一捲，它就會在這裡等待。
+
+%d roll to develop · %d frames · %s
+待沖洗 %d 捲 · %d 張 · %s
+
+%d rolls to develop · %d frames · %s
+待沖洗 %d 捲 · %d 張 · %s
+
+Everything is developed · %d roll of prints
+全部已沖洗 · %d 捲相片
+
+Everything is developed · %d rolls of prints
+全部已沖洗 · %d 捲相片
+
+Faster: Darkrooms on a computer
+更快：電腦上的 Darkrooms
+
+Faster: Darkrooms on a computer · mfilm.app
+更快：電腦上的 Darkrooms · mfilm.app
+
+Develop %d
+沖洗 %d 捲
+
+Develop all
+全部沖洗
+
+Unmark
+取消選擇
+
+Mark
+選擇
+
+Rewind roll
+回捲底片
+
+Finish roll
+完成底片
+
+Prints
+相片
+
+Delete
+刪除
+
+Develop again
+重新沖洗
+
+Back
+返回
+
+Roll %03d rewound
+底片 %03d 已回捲
+
+Roll %03d finished
+底片 %03d 已完成
+
+Clearing its prints…
+正在清除相片…
+
+Deleting…
+正在刪除…
+
+No frames shot on it yet
+還沒有拍任何一張
+
+Still in the camera — rewind it first (SET)
+仍在相機內 — 請先回捲 (SET)
+
+Still in the camera — finish it first (SET)
+仍在相機內 — 請先完成 (SET)
+
+Nothing to develop
+沒有可沖洗的
+
+No rolls yet
+還沒有底片
+
+Its prints could not all be cleared
+部分相片無法清除
+
+Not all of it could be deleted
+部分內容無法刪除
+
+Deleted
+已刪除
+
+Roll %03d · %d frame · %s
+底片 %03d · %d 張 · %s
+
+Roll %03d · %d frames · %s
+底片 %03d · %d 張 · %s
+
+IN CAMERA
+相機內
+
+DEVELOPED
+已沖洗
+
+%d OF %d DEVELOPED
+已沖洗 %d / %d
+
+TO DEVELOP
+待沖洗
+
+Small
+小
+
+Medium
+中
+
+Large
+大
+
+Develop roll %03d again?
+再次沖洗底片 %03d？
+
+New prints of its %d frame, as set now, dated · %s · %s
+按當前設定重新沖印 %d 張，帶日期 · %s · %s
+
+New prints of its %d frames, as set now, dated · %s · %s
+按當前設定重新沖印 %d 張，帶日期 · %s · %s
+
+New prints of its %d frame, as set now · %s · %s
+按當前設定重新沖印 %d 張 · %s · %s
+
+New prints of its %d frames, as set now · %s · %s
+按當前設定重新沖印 %d 張 · %s · %s
+
+Size: %s
+尺寸：%s
+
+Cancel
+取消
+
+Rewind roll %03d?
+回捲底片 %03d？
+
+Finish roll %03d?
+完成底片 %03d？
+
+%d frame stays unexposed. It then waits here to be developed.
+%d 張將保持未曝光。底片隨後在這裡等待沖洗。
+
+%d frames stay unexposed. It then waits here to be developed.
+%d 張將保持未曝光。底片隨後在這裡等待沖洗。
+
+It then waits here to be developed.
+底片隨後在這裡等待沖洗。
+
+Rewind
+回捲
+
+Finish
+完成
+
+the screen's 720 × 480
+螢幕的 720 × 480
+
+a third of the sensor each way, zoom
+感測器每邊三分之一，可放大
+
+half the sensor each way, more zoom
+感測器每邊一半，放大更多
+
+The battery is low. Develop?
+電量不足。要沖洗嗎？
+
+Continuous AF is on: the lens may hunt. Turn it off or set the lens to MF.
+連續自動對焦已開啟:鏡頭可能來回對焦。請關閉或將鏡頭設為MF。
+
+Develop %d roll?
+沖洗 %d 捲底片？
+
+Develop %d rolls?
+沖洗 %d 捲底片？
+
+%d frame · %s: %s · %s
+%d 張 · %s：%s · %s
+
+%d frames · %s: %s · %s
+%d 張 · %s：%s · %s
+
+Develop
+沖洗
+
+Delete its prints?
+刪除它的相片？
+
+Delete roll %03d?
+刪除底片 %03d？
+
+Delete all of roll %03d?
+刪除整捲底片 %03d？
+
+Its %d frame, prints and log. They can't come back.
+它的 %d 張、相片和記錄。無法恢復。
+
+Its %d frames, prints and log. They can't come back.
+它的 %d 張、相片和記錄。無法恢復。
+
+Prints only keeps the RAW files and the log.
+僅相片：RAW 檔案和記錄會保留。
+
+Its JPEGs in DCIM go too.
+DCIM 中的 JPEG 也會刪除。
+
+Prints only
+僅相片
+
+Whole roll
+整捲
+
+Keep
+保留
+
+Not enough memory for the darkroom.
+記憶體不足，無法使用暗房。
+
+Shot rolls appear here once they are rewound.
+拍完的底片回捲後會出現在這裡。
+
+Shot rolls appear here once they are finished.
+拍完的底片完成後會出現在這裡。
+
+%s has left the shelf — the RAWs are still on the card
+%s 已不在片架上 — RAW 仍在記憶卡上
+
+%s was shot as JPEG — set Image quality to RAW
+%s 以 JPEG 拍攝 — 請將畫質設為 RAW
+
+%d frames were shot as JPEG — set Image quality to RAW
+%d 張以 JPEG 拍攝 — 請將畫質設為 RAW
+
+%s isn't on the card — was it deleted?
+%s 不在記憶卡上 — 是否已刪除？
+
+No RAW file — shoot with Image quality RAW
+沒有 RAW 檔案 — 請以 RAW 畫質拍攝
+
+Not enough memory
+記憶體不足
+
+Frame %d: %s
+第 %d 張：%s
+
+Not enough memory to develop
+記憶體不足，無法沖洗
+
+Not enough memory for medium prints: small
+中尺寸記憶體不足：改為小
+
+Not enough memory for large prints: medium
+大尺寸記憶體不足：改為中
+
+Not enough memory for large prints: small
+大尺寸記憶體不足：改為小
+
+Mixing the chemistry
+正在調配藥水
+
+Exposing the paper
+相紙曝光中
+
+Developer
+顯影液
+
+Fixer · wash
+定影 · 水洗
+
+Enlarging
+放大中
+
+%d to go · %s
+剩餘 %d · %s
+
+DONE
+完成
+
+%d roll
+%d 捲
+
+%d rolls
+%d 捲
+
+%d print
+%d 張相片
+
+%d prints
+%d 張相片
+
+%d frame could not be developed
+%d 張無法沖洗
+
+%d frames could not be developed
+%d 張無法沖洗
+
+ROLL %03d
+底片 %03d
+
+Frame %d of %d
+第 %d/%d 張
+
+SMALL
+小
+
+MEDIUM
+中
+
+LARGE
+大
+
+See the prints
+查看相片
+
+Stop
+停止
+
+Any button: screen back
+任意按鈕：恢復螢幕
+
+Dim the screen
+調暗螢幕
+
+Keep the camera on
+保持相機開啟
+
+Stop developing?
+停止沖洗？
+
+The prints made so far are kept; the rest wait in the darkroom.
+已衝好的相片會保留，其餘在暗房等待。
+
+Keep going
+繼續
+
+PRINTS
+相片
+
+No prints yet
+還沒有相片
+
+Develop a roll in the darkroom and its prints show here.
+在暗房沖洗一捲底片，相片就會出現在這裡。
+
+DEVELOPED SMALL: NO ZOOM
+以小尺寸沖洗：不可放大
+
+Frame %d was not developed
+第 %d 張未沖洗
+
+No contact sheet
+沒有印樣
+
+Develop the roll again to make it
+再次沖洗底片即可生成
+
+%s was shot as JPEG: set Image quality to RAW
+%s 以 JPEG 拍攝：請將畫質設為 RAW
+
+%s isn't on the card
+%s 不在記憶卡上
+
+No RAW file was logged for it
+沒有記錄它的 RAW 檔案
+
+%s · frame %d of %d
+%s · 第 %d / %d 張
+
+SET SHEET   %s HIDE
+SET 印樣   %s 隱藏
+
+ARROWS MOVE   SET OUT
+方向鍵 移動   SET 退出
+
+SET OPEN   WHEEL ROLLS
+SET 開啟   轉盤 底片
+
+WHEEL ZOOM   SET SHEET
+轉盤 放大   SET 印樣
+
+can't read the file
+無法讀取檔案
+
+not a CR2 file
+不是 CR2 檔案
+
+no RAW in this file
+此檔案中沒有 RAW
+
+can't read the RAW
+無法讀取 RAW
+
+sRAW / mRAW: shoot full RAW
+sRAW / mRAW：請拍攝完整 RAW
+
+can't open the RAW file
+無法開啟 RAW 檔案
+
+no colour table for this film on the card
+記憶卡上沒有此底片的色彩表
+
+can't write the print
+無法寫入相片
+
+Soft warm skin, gentle highlights
+柔和溫暖的膚色，柔美的亮部
+
+Tungsten cine film, night goes blue
+燈光型電影底片，夜色偏藍
+
+Punchy colour, ultra fine grain
+色彩濃郁，超細顆粒
+
+Golden hour, all day long
+整天都是黃金時刻
+
+Green shadows, everyday snaps
+暗部偏綠，日常隨拍
+
+Vivid slide film, hard contrast
+鮮豔正片，高反差
+
+Classic B&W, forgiving latitude
+經典黑白，寬容度高
+
+Gritty contrast, street classic
+粗獷反差，街拍經典
+
+COLOUR
+彩色
+
+SLIDE
+正片
+
+B&W
+黑白
+
+CINE
+電影底片
+
+This camera's M·FILM has no darkroom of its own,
+這台相機上的 M·FILM 沒有自己的暗房，
+
+to leave the camera the memory it needs.
+以便為相機留出所需的記憶體。
+
+Your rolls are on the card, every frame in RAW:
+你的底片在記憶卡上，每張都是 RAW：
+
+develop them with Darkrooms on a computer.
+請在電腦上用 Darkrooms 沖洗。
+
+No film
+未裝底片
+
+Load a roll to start shooting
+裝入底片開始拍攝
+
+%d shot · %d left
+已拍 %d · 剩 %d
+
+End of roll · rewind to load
+底片已拍完 · 回捲後再裝片
+
+End of roll · ready to develop
+底片拍完 · 可以沖洗
+
+HOME
+主畫面
+
+Select
+選擇
+
+Open
+開啟
+
+Settings
+設定
+
+Camera
+相機
+
+Classic
+經典
+
+Minimal
+極簡
+
+Rangefinder
+連動測距
+
+Clean
+純淨
+
+Off
+關
+
+Load film
+裝入底片
+
+Choose a stock and start shooting
+選一款底片開始拍攝
+
+%s · %d of %d
+%s · %d / %d
+
+%d left · the last frames · rewind the roll
+剩餘 %d · 最後幾張 · 回捲
+
+%d left · the last frames · finish the roll
+剩餘 %d · 最後幾張 · 完成底片
+
+Rewind roll %03d
+底片 %03d 回捲
+
+Develop roll %03d
+沖洗底片 %03d
+
+%s · all %d frames shot
+%s · %d 張全部拍完
+
+Load a new film
+裝入新底片
+
+Change film
+更換底片
+
+This roll waits in the darkroom
+這捲底片在暗房等待
+
+Rewinds this roll first
+會先回捲這一卷
+
+Finishes this roll first
+先完成這捲底片
+
+Develop your rolls · your prints
+沖洗底片 · 你的相片
+
+%s viewfinder · %s prints · %s
+%s觀景窗 · %s相片 · %s
+
+Realistic
+擬真
+
+Basic
+基本
+
+Dial in Av
+Av 下轉盤
+
+Up / Down
+上 / 下
+
+Menu only
+僅選單
+
+When no film
+沒有底片時
+
+Always
+始終
+
+Free
+自由
+
+Locked
+鎖定
+
+Auto
+自動
+
+Normal
+正常
+
+Upside down
+上下顛倒
+
+Mirrored
+映象
+
+Viewfinder
+觀景窗
+
+What shows over LiveView while you shoot.
+拍攝時疊加在即時取景上的內容。
+
+Exposure simulation
+曝光模擬
+
+On: LiveView shows the exposure you'll get. Off: bright, to focus a manual lens.
+開：即時取景顯示實際曝光。關：明亮，便於手動對焦。
+
+Print size
+相片尺寸
+
+How big the darkroom develops. Bigger prints zoom in further and take longer.
+暗房沖洗的尺寸。越大越能放大，用時越長。
+
+Date stamp
+日期印記
+
+The day it was shot in the corner of each print, like a compact's data back.
+在每張相片角落印上拍攝日期，像傻瓜相機的日期後背。
+
+Film mode
+底片模式
+
+Basic: a finished roll goes straight to the darkroom. Realistic: rewind it first.
+基本：拍完的底片直接進暗房。擬真：先回捲。
+
+Film ISO
+底片 ISO
+
+Locked: the ISO stays at the film's while a roll is in. Free: turn it as you like.
+鎖定：裝著底片時 ISO 保持底片的值。自由：隨意調整。
+
+Flash
+閃光燈
+
+On: a flash that is raised, or on the hot shoe, fires. Off: it never does.
+開：升起的閃光燈或熱靴上的閃光燈會閃光。關：從不閃光。
+
+Manual lens
+手動鏡頭
+
+The aperture of an adapted lens, which the camera can't read.
+轉接鏡頭的光圈，相機無法讀取。
+
+Advanced
+高階
+
+LEDs, wind lever, start up, screen colour, the debug log.
+LED、過片桿、啟動、螢幕顏色、除錯記錄。
+
+Canon menu
+Canon 選單
+
+Leave and open the camera's own menu (format card, RAW...).
+退出並開啟相機自己的選單（格式化記憶卡、RAW...）。
+
+About
+關於
+
+M·FILM by HNGSeries · Barlow typeface by Jeremy Tribby (SIL OFL)
+M·FILM by HNGSeries · Barlow 字型 by Jeremy Tribby (SIL OFL)
+
+Support M·FILM
+支援 M·FILM
+
+Scan the code with your phone to buy the developer a coffee.
+用手機掃碼，請開發者喝杯咖啡。
+
+Language
+語言
+
+Auto: the language of the camera's own menu, where M·FILM has it.
+自動：使用相機選單的語言（如果 M·FILM 有）。
+
+Lens
+鏡頭
+
+Adapted manual lenses report no aperture: set it here.
+轉接的手動鏡頭不會報告光圈：在這裡設定。
+
+Aperture
+光圈
+
+The f-stop on the lens ring. Shown in the HUD, logged for the lab.
+鏡頭光圈環上的值。顯示在 HUD 上，並記錄給沖印店。
+
+Widest aperture
+最大光圈
+
+Your manual lens' widest f-stop: the ring stops there.
+你的手動鏡頭的最大光圈：光圈環在此停止。
+
+Aperture control
+光圈控制
+
+How to turn the aperture ring in LiveView.
+在即時取景中如何轉動光圈環。
+
+LEDs on half-press
+半按時 LED
+
+Like a real SLR: the readout lights while metering, and when you turn a dial.
+像真正的單眼：測光時和轉動轉盤時讀數會亮起。
+
+Focusing screen
+對焦屏
+
+A split-image circle, or the rangefinder's patch (decoration only).
+裂像圓，或旁軸的對焦斑（僅裝飾）。
+
+Wind lever
+過片桿
+
+After each frame the viewfinder asks for SET, to wind on.
+每拍一張，觀景窗會要求按 SET 過片。
+
+Battery in the viewfinder
+觀景窗中的電池
+
+A small battery beside the readout.
+讀數旁邊的小電池。
+
+Start screen
+啟動畫面
+
+The film shelf when the camera turns on.
+開機時的底片架。
+
+Boot animation
+開機動畫
+
+The aperture opening on the name at power on.
+開機時在名稱上張開的光圈。
+
+Page fade
+頁面淡入淡出
+
+A short fade between the shelf, the darkroom and the prints. Off: they change at once.
+片架、暗房和相片之間的短暫淡入淡出。關：立即切換。
+
+Hide Canon's graphics
+隱藏 Canon 圖形
+
+Canon's exposure scale and icons stay off the viewfinder. Its focus frame goes too.
+Canon 的曝游標尺和圖示不顯示在觀景窗上，對焦框也一樣。
+
+Screen colour
+螢幕色彩
+
+Match these colours to what you see around you.
+按你周圍所見調整這些顏色。
+
+Screen orientation
+螢幕方向
+
+Auto follows the hinge. Set one if the screen shows the wrong way round.
+自動跟隨鉸鏈。如果畫面方向不對，請手動設定。
+
+PLAY shows prints only
+PLAY 只顯示相片
+
+Canon's playback would show frames the darkroom hasn't developed.
+Canon 的回放會顯示暗房尚未沖洗的相片。
+
+Re-apply film settings
+重新應用底片設定
+
+After changing picture style, white balance or ISO by hand.
+手動更改相片風格、白平衡或 ISO 之後。
+
+Debug log
+除錯記錄
+
+Writes ML/FILMROLL.LOG for troubleshooting.
+寫入 ML/FILMROLL.LOG 以便排查問題。
+
+Conversion
+轉換
+
+How colours are sent to the screen. Canon's way suits the EOS M.
+顏色如何送到螢幕。Canon 的方式適合 EOS M。
+
+Colour
+色彩
+
+Less or more saturated.
+飽和度更低或更高。
+
+Warmth
+色溫
+
+Towards blue or towards amber, white included.
+偏藍或偏琥珀色，白色也一樣。
+
+Brightness
+亮度
+
+Deeper or lighter mid tones; black and white stay.
+中間調更深或更淺；黑白不變。
+
+Reset
+重置
+
+Back to the colours as designed.
+恢復設計的顏色。
+
+The viewfinder, the prints, the film mode
+觀景窗、相片、底片模式
+
+Aperture for adapted lenses
+轉接鏡頭的光圈
+
+The details, and what you set once
+細節，以及只需設定一次的專案
+
+Live: the whole film OS changes as you go
+實時：整個底片系統立即變化
+
+SETTINGS
+設定
+
+Change
+變更
+
+Toggle
+切換
+
+Adjust
+調整
+
+Screen colour as designed
+螢幕顏色按設計
+
+Film settings go in when you return to the camera
+回到相機時應用底片設定
+
+No film loaded
+未裝底片
+
+An SLR finder: LEDs and a needle
+單眼觀景窗：LED 和指標
+
+A small readout in the corner
+角落的小讀數
+
+Bright frame lines and a needle
+明亮框線和指標
+
+The count after a shot, no more
+拍後只顯示計數
+
+Canon's own screen only
+只有 Canon 自己的螢幕
+
+LiveView bright, to focus by
+明亮即時取景，便於對焦
+
+Nothing over the picture
+畫面上什麼都不疊加
+
+LEDs light on half-press
+半按時 LED 亮起
+
+LEDs always lit
+LED 常亮
+
+LIVEVIEW PREVIEW
+即時取景預覽
+
+720 × 480, the screen's
+螢幕的 720 × 480
+
+A third of the sensor each way
+感測器每邊三分之一
+
+Half the sensor each way
+感測器每邊一半
+
+The quickest. No zoom.
+最快。不可放大。
+
+About 2 MP from 18. Zooms in.
+1800萬中約200萬畫素。可放大。
+
+About 4.5 MP from 18. Slowest.
+1800萬中約450萬畫素。最慢。
+
+PRINT SIZE
+相片尺寸
+
+The day, on every print
+每張相片都有日期
+
+No date on the prints
+相片上沒有日期
+
+DATE STAMP
+日期印記
+
+Rewind the roll, as on a film
+像底片相機一樣回捲，
+
+Shoot the roll, develop it.
+拍完底片，沖洗。
+
+camera, before it is developed.
+然後再沖洗。
+
+Nothing to rewind.
+無需回捲。
+
+FILM MODE
+底片模式
+
+LOCKED
+鎖定
+
+FREE
+自由
+
+A film has one speed: turn
+底片只有一個感光度：
+
+Loading a roll sets the film's ISO;
+裝片會設定底片的 ISO；
+
+the dial and it comes back.
+轉動轉盤，它會恢復。
+
+the dial changes it after that.
+之後可用轉盤更改。
+
+FILM ISO
+底片 ISO
+
+WIDEST THE LENS OPENS
+鏡頭最大光圈
+
+SET ON THE RING
+在光圈環上設定
+
+APERTURE
+光圈
+
+TEST CHART
+測試卡
+
+Thank you
+謝謝
+
+for shooting film with M·FILM
+用 M·FILM 拍攝底片
+
+SUPPORT
+支援
+
+ABOUT
+關於
+
+Film OS for the %s
+%s 的底片系統
+
+VERSION %s · %s
+版本 %s · %s
+
+Manual
+手動
+
+Scan the code
+掃描 QR 碼
+
+ROLL
+底片
+
+FRAMES
+張數
+
+NO ROLL
+沒有底片
+
+The camera is empty
+相機是空的
+
+Load a roll from the film shelf.
+從底片架裝入一捲底片。
+
+%s · ISO %d · %d exposures
+%s · ISO %d · %d 張
+
+Loaded %s
+裝入於 %s
+
+LAST FRAMES
+最近幾張
+
+Nothing shot yet — the roll is fresh.
+還沒有拍攝 — 這是新底片。
+
+Rewinding…
+正在回捲…
+
+%d frames stay unexposed. Develop it now, or load a new roll first.
+%d 張將保持未曝光。現在沖洗，或先裝入新底片。
+
+Roll %03d is finished
+底片 %03d 已拍完
+
+Rewind it, then develop it now or load a new roll first.
+先回捲，然後現在沖洗，或先裝入新底片。
+
+Develop it now, or load a new roll first.
+現在沖洗，或先裝入新底片。
+
+Develop now
+現在沖洗
+
+New roll
+新底片
+
+Not now
+以後再說
+
+No sample for this film
+此底片沒有樣片
+
+SAMPLE
+樣片
+
+SET LOAD   PLAY BACK
+SET 裝片   PLAY 返回
+
+Favorites are full (%d): unstar one first
+最愛已滿 (%d)：請先取消一個
+
+%s starred (%d of %d)
+已加入最愛 %s (%d/%d)
+
+%s unstarred
+已取消最愛 %s
+
+FILM
+底片
+
+PROCESS
+沖洗方式
+
+EXP
+張數
+
+FAVORITES
+最愛
+
+RECENT
+最近
+
+Film
+底片
+
+Shelf
+片架
+
+Exposures
+張數
+
+Rewind & load
+回捲並裝片
+
+Finish & load
+完成並裝片
+
+Load
+裝片
+
+Star
+星標
+
+Sample
+樣片
+
+%d of %d frames on %s are still unexposed. They will be lost.
+%d / %d 張（%s）仍未曝光，它們將會丟失。
+
+Rewind and load
+回捲並裝片
+
+Finish and load
+完成並裝片
+
+Keep shooting
+繼續拍攝
+
+Loaded
+已裝入
+
+%s  ·  %d exposures
+%s  ·  %d 張
+
+%s  END OF ROLL
+%s  底片拍完
+
+HOLD
+按住
+
+M-Film's own cine look, cool shadows
+M-Film 自家的電影感，冷調暗部
+
+Fine grain, natural skin tones
+細顆粒，自然膚色
+
+Low light portraits, warm grain
+弱光人像，溫暖顆粒
+
+Natural colour, soft contrast
+自然色彩，柔和反差
+
+Vivid colour for portraits
+適合人像的鮮豔色彩
+
+Neutral skin, quiet colour
+中性膚色，沉靜色彩
+
+More colour, same skin tones
+色彩更濃，膚色不變
+
+Ultra colour, punchy everyday
+超高飽和，日常也濃烈
+
+Bright consumer colour
+明亮的大眾彩色
+
+Everyday colour, more speed
+日常彩色，感光度更高
+
+Crisp colour, cool and clean
+色彩清爽，冷調乾淨
+
+Airy pastels, fourth colour layer
+通透粉彩，第四感色層
+
+Night portraits, soft palette
+夜間人像，柔和色調
+
+Natural colour, fine grain
+自然色彩，細顆粒
+
+Clean daylight colour
+乾淨的日光色彩
+
+Fuji greens, everyday snaps
+Fuji 的綠，日常隨拍
+
+Indoor speed, Fuji colour
+室內感光度，Fuji 色彩
+
+Night snaps, bold grain
+夜間隨拍，粗獷顆粒
+
+Fast all-rounder, cool shadows
+高速全能，冷調暗部
+
+Warm reds, holiday colour
+溫暖的紅，假日色彩
+
+Saturated, punchy Agfa colour
+飽和濃烈的 Agfa 色彩
+
+Shot through the back: red-orange
+從片基背面曝光：橘紅色
+
+Rich colour, softer than the 50
+色彩濃郁，比 50 更柔和
+
+Neutral slide, balanced colour
+中性正片，色彩均衡
+
+Fast slide, clean colour
+高速正片，色彩乾淨
+
+Fast slide, finer grain
+高速正片，顆粒更細
+
+Soft slide film for skin
+適合膚色的柔和正片
+
+Bright consumer slide
+明亮的大眾正片
+
+Legendary fine grain, deep reds
+傳奇細顆粒，深邃的紅
+
+Magazine colour of the 70s
+70 年代的雜誌色彩
+
+Faster Kodachrome, warm grain
+更高速的 Kodachrome，溫暖顆粒
+
+Warm, gentle Ektachrome
+溫暖柔和的 Ektachrome
+
+Very saturated Ektachrome
+高飽和的 Ektachrome
+
+Everyday Kodak slide
+日常 Kodak 正片
+
+Fast Kodak slide, more grain
+高速 Kodak 正片，顆粒更粗
+
+Extra saturated Kodak slide
+超飽和 Kodak 正片
+
+Cool, crisp Agfa slide
+冷調清爽的 Agfa 正片
+
+Slide in C-41: wild contrast
+正片用 C-41 沖洗：狂野反差
+
+Cross-processed, yellow highlights
+正片負沖，亮部偏黃
+
+Cross-process blues and yellows
+正片負沖的藍與黃
+
+Ultra fine grain, smooth tones
+超細顆粒，影調平滑
+
+Sharp, modern B&W
+銳利的現代黑白
+
+Push-ready, grainy nights
+適合增感，顆粒感的夜
+
+Chromogenic B&W, smooth grain
+染料型黑白，顆粒平滑
+
+Infrared impression, white leaves
+紅外線效果，樹葉發白
+
+Fine, sharp modern B&W
+細膩銳利的現代黑白
+
+Smooth grain at 400
+400 度下顆粒平滑
+
+Pushes into the dark
+可增感到暗處
+
+Classic medium speed B&W
+經典中速黑白
+
+Slow, super fine grain
+低速，超細顆粒
+
+Fast classic Ilford
+高速經典 Ilford
+
+C-41 B&W, smooth tones
+C-41 黑白，影調平滑
+
+Fine grain, deep blacks
+細顆粒，深邃的黑
+
+Fast and contrasty B&W
+高速高反差黑白
+
+Very fine, slow Agfa B&W
+極細膩的低速 Agfa 黑白
+
+Classic Agfa B&W
+經典 Agfa 黑白
+
+Extended red, dark skies
+延伸感紅，天空深暗
+
+Soft tonal B&W
+影調柔和的黑白
+
+Orthochromatic: reds go dark
+正色片：紅色變暗
+
+Infrared impression, bright leaves
+紅外線效果，樹葉明亮
+
+Portra 800 shot at 1600, pushed a stop
+Portra 800 以 1600 拍攝，增感一級
+
+Portra 800 at 3200, pushed two stops
+Portra 800 以 3200，增感兩級
+
+Warm everyday Kodak, bright colour
+溫暖的日常 Kodak，色彩明亮
+
+Fuji's cheap and cheerful daylight film
+Fuji 便宜又討喜的日光片
+
+Fuji all-rounder, cool greens
+Fuji 全能底片，冷調的綠
+
+Clean modern slide, neutral colour
+乾淨的現代正片，中性色彩
+
+Cine daylight, finest grain
+電影日光片，顆粒最細
+
+Cine tungsten, night goes blue
+電影燈光片，夜色偏藍
+
+Cine daylight, soft movie colour
+電影日光片，柔和的電影色彩
+
+Cine night film, tungsten blue
+電影夜景片，燈光藍調
+
+Kodak's new cine daylight stock
+Kodak 新款電影日光片

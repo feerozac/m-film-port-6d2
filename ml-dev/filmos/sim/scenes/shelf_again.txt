@@ -1,0 +1,16 @@
+# FOS_RECENT=0x030201: the three films loaded last are the whole shelf. Home -> the shelf -> INFO
+# (another length of roll) -> MENU, nothing loaded -> the darkroom, which gives the labels up -> Home
+# -> the shelf again: each label is painted once, for the length the shelf shows (cardtest: the shelf
+# entered again)
+roll 1 14 36
+open home
+600 down
+900 set
+2200 info
+3200 menu
+4000 down
+4300 set
+5500 menu
+6300 up
+6600 set
+8500 end

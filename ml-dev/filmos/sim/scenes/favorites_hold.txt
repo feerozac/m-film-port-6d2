@@ -1,0 +1,14 @@
+# a camera with no trash button (the EOS M, FOS_STAR_HOLD=1): DOWN held stars the film in the middle and
+# the shelf stays; DOWN pressed is still the next shelf, as the button is let go; held there it stars
+# that shelf's film; and held on the first film again, its star comes off
+noroll
+open shelf
+900 hold
+900 down
+3000 down
+4200 hold
+4200 down
+6400 up
+7400 hold
+7400 down
+9600 end

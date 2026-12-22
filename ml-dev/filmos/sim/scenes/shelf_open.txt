@@ -1,0 +1,9 @@
+# The films loaded last hold neither the roll's film nor its shelf: the shelf must open on the film
+# the camera holds, so that SET loads that one (cardtest: the film that will load is the one in the
+# camera). Before the fix the shelf opened on the first of the films loaded last, which is the stock
+# before the chosen one, marked as the selection.
+roll 2 12 36
+open shelf
+1200 set
+1500 set
+3600 end

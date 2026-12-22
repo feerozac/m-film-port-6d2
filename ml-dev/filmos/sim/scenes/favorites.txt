@@ -1,0 +1,9 @@
+# star two films (TRASH), the FAVORITES shelf comes above RECENT; unstar one there
+noroll
+open shelf
+900 home
+1600 wr
+2200 home
+3200 up
+4400 home
+5600 end

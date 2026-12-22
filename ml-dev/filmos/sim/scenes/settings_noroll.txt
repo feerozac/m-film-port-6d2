@@ -1,0 +1,26 @@
+# no roll in the camera: the roll page (empty), and Settings > Advanced > Re-apply film settings says so
+noroll
+open home
+600 info
+1500 down
+1700 down
+1900 down
+2100 down
+2300 down
+2500 down
+2700 down
+3100 set
+4000 down
+4200 down
+4400 down
+4600 down
+4800 down
+5000 down
+5200 down
+5400 down
+5600 down
+5800 down
+6200 set
+7400 menu
+8300 menu
+9200 end

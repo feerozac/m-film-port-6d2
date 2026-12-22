@@ -1,0 +1,9 @@
+# developing stopped while frame 1's big print is being written (cardtest.sh, #270): MENU (at 3750 ms,
+# its JPEG and zoom file only begun) asks, and developing waits; SET stops it
+noroll
+open darkroom
+1500 info
+2400 set
+3750 menu
+4350 set
+5500 end

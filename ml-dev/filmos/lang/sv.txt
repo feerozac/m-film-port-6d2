@@ -1,0 +1,1361 @@
+# M-Film Canon in Swedish: each text of the film OS as its sources have it (the English), and under it
+# the translation. tools/i18n/pack.py builds the camera's file from this; tools/i18n/README.md says how.
+
+under a minute
+under en minut
+
+about %d min
+ca %d min
+
+about %d h %02d min
+ca %d h %02d min
+
+Jan
+jan
+
+Feb
+feb
+
+Mar
+mar
+
+Apr
+apr
+
+May
+maj
+
+Jun
+jun
+
+Jul
+jul
+
+Aug
+aug
+
+Sep
+sep
+
+Oct
+okt
+
+Nov
+nov
+
+Dec
+dec
+
+D MMM YYYY
+D MMM YYYY
+
+DARKROOM
+MÖRKRUM
+
+Darkroom
+Mörkrum
+
+No rolls yet — finish one, rewind it, and it waits here.
+Inga rullar än — fota klart en, spola tillbaka den, så väntar den här.
+
+No rolls yet — finish one, and it waits here.
+Inga rullar än — fota klart en, så väntar den här.
+
+%d roll to develop · %d frames · %s
+%d rulle att framkalla · %d bilder · %s
+
+%d rolls to develop · %d frames · %s
+%d rullar att framkalla · %d bilder · %s
+
+Everything is developed · %d roll of prints
+Allt är framkallat · %d rulle med kopior
+
+Everything is developed · %d rolls of prints
+Allt är framkallat · %d rullar med kopior
+
+Faster: Darkrooms on a computer
+Snabbare: Darkrooms på en dator
+
+Faster: Darkrooms on a computer · mfilm.app
+Snabbare: Darkrooms på en dator · mfilm.app
+
+Develop %d
+Framkalla %d
+
+Develop all
+Framkalla alla
+
+Unmark
+Avmarkera
+
+Mark
+Markera
+
+Rewind roll
+Spola tillbaka rullen
+
+Finish roll
+Avsluta rullen
+
+Prints
+Kopior
+
+Delete
+Radera
+
+Develop again
+Framkalla igen
+
+Back
+Tillbaka
+
+Roll %03d rewound
+Rulle %03d tillbakaspolad
+
+Roll %03d finished
+Rulle %03d avslutad
+
+Clearing its prints…
+Rensar kopior…
+
+Deleting…
+Raderar…
+
+No frames shot on it yet
+Inga bilder tagna på den än
+
+Still in the camera — rewind it first (SET)
+Fortfarande i kameran — spola tillbaka den först (SET)
+
+Still in the camera — finish it first (SET)
+Fortfarande i kameran — avsluta den först (SET)
+
+Nothing to develop
+Inget att framkalla
+
+No rolls yet
+Inga rullar än
+
+Its prints could not all be cleared
+Alla kopior kunde inte rensas
+
+Not all of it could be deleted
+Allt kunde inte raderas
+
+Deleted
+Raderat
+
+Roll %03d · %d frame · %s
+Rulle %03d · %d bild · %s
+
+Roll %03d · %d frames · %s
+Rulle %03d · %d bilder · %s
+
+IN CAMERA
+I KAMERAN
+
+DEVELOPED
+FRAMKALLAD
+
+%d OF %d DEVELOPED
+%d AV %d FRAMKALLADE
+
+TO DEVELOP
+ATT FRAMKALLA
+
+Small
+Liten
+
+Medium
+Mellan
+
+Large
+Stor
+
+Develop roll %03d again?
+Framkalla rulle %03d igen?
+
+New prints of its %d frame, as set now, dated · %s · %s
+Nya kopior av %d bild, som inställt nu, med datum · %s · %s
+
+New prints of its %d frames, as set now, dated · %s · %s
+Nya kopior av %d bilder, som inställt nu, med datum · %s · %s
+
+New prints of its %d frame, as set now · %s · %s
+Nya kopior av %d bild, som inställt nu · %s · %s
+
+New prints of its %d frames, as set now · %s · %s
+Nya kopior av %d bilder, som inställt nu · %s · %s
+
+Size: %s
+Storlek: %s
+
+Cancel
+Avbryt
+
+Rewind roll %03d?
+Spola tillbaka rulle %03d?
+
+Finish roll %03d?
+Avsluta rulle %03d?
+
+%d frame stays unexposed. It then waits here to be developed.
+%d bild förblir oexponerad. Rullen väntar sedan här på framkallning.
+
+%d frames stay unexposed. It then waits here to be developed.
+%d bilder förblir oexponerade. Rullen väntar sedan här på framkallning.
+
+It then waits here to be developed.
+Rullen väntar sedan här på framkallning.
+
+Rewind
+Spola tillbaka
+
+Finish
+Avsluta
+
+the screen's 720 × 480
+skärmens 720 × 480
+
+a third of the sensor each way, zoom
+en tredjedel av sensorn åt varje håll, zoom
+
+half the sensor each way, more zoom
+halva sensorn åt varje håll, mer zoom
+
+The battery is low. Develop?
+Batteriet är svagt. Framkalla?
+
+Continuous AF is on: the lens may hunt. Turn it off or set the lens to MF.
+Kontinuerlig AF är på: objektivet kan söka fokus. Stäng av det eller ställ objektivet på MF.
+
+Develop %d roll?
+Framkalla %d rulle?
+
+Develop %d rolls?
+Framkalla %d rullar?
+
+%d frame · %s: %s · %s
+%d bild · %s: %s · %s
+
+%d frames · %s: %s · %s
+%d bilder · %s: %s · %s
+
+Develop
+Framkalla
+
+Delete its prints?
+Radera dess kopior?
+
+Delete roll %03d?
+Radera rulle %03d?
+
+Delete all of roll %03d?
+Radera hela rulle %03d?
+
+Its %d frame, prints and log. They can't come back.
+Dess %d bild, kopior och logg. De kan inte återställas.
+
+Its %d frames, prints and log. They can't come back.
+Dess %d bilder, kopior och logg. De kan inte återställas.
+
+Prints only keeps the RAW files and the log.
+Bara kopior behåller RAW-filerna och loggen.
+
+Its JPEGs in DCIM go too.
+Dess JPEG-filer i DCIM försvinner också.
+
+Prints only
+Bara kopior
+
+Whole roll
+Hela rullen
+
+Keep
+Behåll
+
+Not enough memory for the darkroom.
+Inte tillräckligt med minne för mörkrummet.
+
+Shot rolls appear here once they are rewound.
+Fotade rullar visas här när de har spolats tillbaka.
+
+Shot rolls appear here once they are finished.
+Fotade rullar visas här när de har avslutats.
+
+%s has left the shelf — the RAWs are still on the card
+%s finns inte längre på hyllan — RAW-filerna finns kvar på kortet
+
+%s was shot as JPEG — set Image quality to RAW
+%s togs som JPEG — ställ Bildkvalitet på RAW
+
+%d frames were shot as JPEG — set Image quality to RAW
+%d bilder togs som JPEG — ställ Bildkvalitet på RAW
+
+%s isn't on the card — was it deleted?
+%s finns inte på kortet — har den raderats?
+
+No RAW file — shoot with Image quality RAW
+Ingen RAW-fil — fota med Bildkvalitet RAW
+
+Not enough memory
+Inte tillräckligt med minne
+
+Frame %d: %s
+Bild %d: %s
+
+Not enough memory to develop
+Inte tillräckligt med minne för att framkalla
+
+Not enough memory for medium prints: small
+För lite minne för mellanstora kopior: liten
+
+Not enough memory for large prints: medium
+För lite minne för stora kopior: mellan
+
+Not enough memory for large prints: small
+För lite minne för stora kopior: liten
+
+Mixing the chemistry
+Kemikalierna blandas
+
+Exposing the paper
+Papperet exponeras
+
+Developer
+Framkallare
+
+Fixer · wash
+Fixer · sköljning
+
+Enlarging
+Förstorar
+
+%d to go · %s
+%d kvar · %s
+
+DONE
+KLART
+
+%d roll
+%d rulle
+
+%d rolls
+%d rullar
+
+%d print
+%d kopia
+
+%d prints
+%d kopior
+
+%d frame could not be developed
+%d bild kunde inte framkallas
+
+%d frames could not be developed
+%d bilder kunde inte framkallas
+
+ROLL %03d
+RULLE %03d
+
+Frame %d of %d
+Bild %d av %d
+
+SMALL
+LITEN
+
+MEDIUM
+MELLAN
+
+LARGE
+STOR
+
+See the prints
+Se kopiorna
+
+Stop
+Stopp
+
+Any button: screen back
+Valfri knapp: skärmen tillbaka
+
+Dim the screen
+Dämpa skärmen
+
+Keep the camera on
+Håll kameran på
+
+Stop developing?
+Avbryta framkallningen?
+
+The prints made so far are kept; the rest wait in the darkroom.
+Kopiorna som är gjorda behålls; resten väntar i mörkrummet.
+
+Keep going
+Fortsätt
+
+PRINTS
+KOPIOR
+
+No prints yet
+Inga kopior än
+
+Develop a roll in the darkroom and its prints show here.
+Framkalla en rulle i mörkrummet så visas dess kopior här.
+
+DEVELOPED SMALL: NO ZOOM
+FRAMKALLAD LITEN: INGEN ZOOM
+
+Frame %d was not developed
+Bild %d framkallades inte
+
+No contact sheet
+Inget kontaktark
+
+Develop the roll again to make it
+Framkalla rullen igen för att göra det
+
+%s was shot as JPEG: set Image quality to RAW
+%s togs som JPEG: ställ Bildkvalitet på RAW
+
+%s isn't on the card
+%s finns inte på kortet
+
+No RAW file was logged for it
+Ingen RAW-fil loggades för den
+
+%s · frame %d of %d
+%s · bild %d av %d
+
+SET SHEET   %s HIDE
+SET ARK   %s DÖLJ
+
+ARROWS MOVE   SET OUT
+PILAR FLYTTA   SET UT
+
+SET OPEN   WHEEL ROLLS
+SET ÖPPNA   HJUL RULLAR
+
+WHEEL ZOOM   SET SHEET
+HJUL ZOOM   SET ARK
+
+can't read the file
+kan inte läsa filen
+
+not a CR2 file
+inte en CR2-fil
+
+no RAW in this file
+ingen RAW i den här filen
+
+can't read the RAW
+kan inte läsa RAW
+
+sRAW / mRAW: shoot full RAW
+sRAW / mRAW: fota i full RAW
+
+can't open the RAW file
+kan inte öppna RAW-filen
+
+no colour table for this film on the card
+ingen färgtabell för den här filmen på kortet
+
+can't write the print
+kan inte skriva kopian
+
+Soft warm skin, gentle highlights
+Mjuk, varm hy, milda högdagrar
+
+Tungsten cine film, night goes blue
+Tungsten-biofilm, natten blir blå
+
+Punchy colour, ultra fine grain
+Kraftiga färger, ultrafint korn
+
+Golden hour, all day long
+Gyllene timmen, hela dagen
+
+Green shadows, everyday snaps
+Gröna skuggor, vardagsbilder
+
+Vivid slide film, hard contrast
+Livfull diafilm, hård kontrast
+
+Classic B&W, forgiving latitude
+Klassisk sv/v, förlåtande latitud
+
+Gritty contrast, street classic
+Rå kontrast, gatuklassiker
+
+COLOUR
+FÄRG
+
+SLIDE
+DIA
+
+B&W
+SV/V
+
+CINE
+BIO
+
+This camera's M·FILM has no darkroom of its own,
+M·FILM i den här kameran har inget eget mörkrum,
+
+to leave the camera the memory it needs.
+så att kameran behåller minnet den behöver.
+
+Your rolls are on the card, every frame in RAW:
+Dina rullar finns på kortet, varje bild i RAW:
+
+develop them with Darkrooms on a computer.
+framkalla dem med Darkrooms på en dator.
+
+No film
+Ingen film
+
+Load a roll to start shooting
+Ladda en rulle för att börja fota
+
+%d shot · %d left
+%d tagna · %d kvar
+
+End of roll · rewind to load
+Rullen är slut · spola tillbaka
+
+End of roll · ready to develop
+Rullen är slut · redo att framkallas
+
+HOME
+HEM
+
+Select
+Välj
+
+Open
+Öppna
+
+Settings
+Inställningar
+
+Camera
+Kamera
+
+Classic
+Klassisk
+
+Minimal
+Minimal
+
+Rangefinder
+Avståndsmätare
+
+Clean
+Ren
+
+Off
+Av
+
+Load film
+Ladda film
+
+Choose a stock and start shooting
+Välj en film och börja fota
+
+%s · %d of %d
+%s · %d av %d
+
+%d left · the last frames · rewind the roll
+%d kvar · sista bilderna · spola tillbaka
+
+%d left · the last frames · finish the roll
+%d kvar · sista bilderna · avsluta
+
+Rewind roll %03d
+Spola tillbaka rulle %03d
+
+Develop roll %03d
+Framkalla rulle %03d
+
+%s · all %d frames shot
+%s · alla %d bilder tagna
+
+Load a new film
+Ladda en ny film
+
+Change film
+Byt film
+
+This roll waits in the darkroom
+Den här rullen väntar i mörkrummet
+
+Rewinds this roll first
+Spolar först tillbaka den här rullen
+
+Finishes this roll first
+Avslutar först den här rullen
+
+Develop your rolls · your prints
+Framkalla dina rullar · dina kopior
+
+%s viewfinder · %s prints · %s
+%s sökare · %s kopior · %s
+
+Realistic
+Realistisk
+
+Basic
+Enkel
+
+Dial in Av
+Hjul i Av
+
+Up / Down
+Upp / Ned
+
+Menu only
+Bara meny
+
+When no film
+Utan film
+
+Always
+Alltid
+
+Free
+Fri
+
+Locked
+Låst
+
+Auto
+Auto
+
+Normal
+Normal
+
+Upside down
+Upp och ned
+
+Mirrored
+Spegelvänd
+
+Viewfinder
+Sökare
+
+What shows over LiveView while you shoot.
+Vad som visas över LiveView medan du fotar.
+
+Exposure simulation
+Exponeringssimulering
+
+On: LiveView shows the exposure you'll get. Off: bright, to focus a manual lens.
+På: LiveView visar exponeringen du får. Av: ljust, för manuell fokus.
+
+Print size
+Kopiestorlek
+
+How big the darkroom develops. Bigger prints zoom in further and take longer.
+Hur stort mörkrummet framkallar. Större kopior zoomar längre in och tar längre tid.
+
+Date stamp
+Datumstämpel
+
+The day it was shot in the corner of each print, like a compact's data back.
+Dagen bilden togs i hörnet av varje kopia, som en kompaktkameras databack.
+
+Film mode
+Filmläge
+
+Basic: a finished roll goes straight to the darkroom. Realistic: rewind it first.
+Enkel: en slutfotad rulle går direkt till mörkrummet. Realistisk: spola tillbaka först.
+
+Film ISO
+Film-ISO
+
+Locked: the ISO stays at the film's while a roll is in. Free: turn it as you like.
+Låst: ISO stannar på filmens medan en rulle är i. Fri: vrid som du vill.
+
+Flash
+Blixt
+
+On: a flash that is raised, or on the hot shoe, fires. Off: it never does.
+På: en uppfälld blixt eller en i blixtskon avfyras. Av: aldrig.
+
+Manual lens
+Manuellt objektiv
+
+The aperture of an adapted lens, which the camera can't read.
+Bländaren på ett objektiv med adapter, som kameran inte kan läsa.
+
+Advanced
+Avancerat
+
+LEDs, wind lever, start up, screen colour, the debug log.
+Lysdioder, frammatningsspak, start, skärmfärg, felsökningslogg.
+
+Canon menu
+Canon-meny
+
+Leave and open the camera's own menu (format card, RAW...).
+Lämna och öppna kamerans egen meny (formatera kort, RAW...).
+
+About
+Om
+
+M·FILM by HNGSeries · Barlow typeface by Jeremy Tribby (SIL OFL)
+M·FILM av HNGSeries · typsnittet Barlow av Jeremy Tribby (SIL OFL)
+
+Support M·FILM
+Stöd M·FILM
+
+Scan the code with your phone to buy the developer a coffee.
+Skanna koden med telefonen för att bjuda utvecklaren på en kaffe.
+
+Language
+Språk
+
+Auto: the language of the camera's own menu, where M·FILM has it.
+Auto: språket i kamerans egen meny, om M·FILM har det.
+
+Lens
+Objektiv
+
+Adapted manual lenses report no aperture: set it here.
+Manuella objektiv med adapter anger ingen bländare: ställ in den här.
+
+Aperture
+Bländare
+
+The f-stop on the lens ring. Shown in the HUD, logged for the lab.
+Bländartalet på objektivringen. Visas i HUD:en, loggas för labbet.
+
+Widest aperture
+Största bländare
+
+Your manual lens' widest f-stop: the ring stops there.
+Ditt manuella objektivs största bländare: ringen stannar där.
+
+Aperture control
+Bländarstyrning
+
+How to turn the aperture ring in LiveView.
+Hur bländarringen vrids i LiveView.
+
+LEDs on half-press
+Lysdioder vid halvtryck
+
+Like a real SLR: the readout lights while metering, and when you turn a dial.
+Som en riktig spegelreflex: visningen lyser vid mätning och när du vrider ett hjul.
+
+Focusing screen
+Mattskiva
+
+A split-image circle, or the rangefinder's patch (decoration only).
+En delad bildcirkel eller avståndsmätarens fält (bara pynt).
+
+Wind lever
+Frammatningsspak
+
+After each frame the viewfinder asks for SET, to wind on.
+Efter varje bild ber sökaren om SET för att mata fram.
+
+Battery in the viewfinder
+Batteri i sökaren
+
+A small battery beside the readout.
+Ett litet batteri bredvid visningen.
+
+Start screen
+Startskärm
+
+The film shelf when the camera turns on.
+Filmhyllan när kameran slås på.
+
+Boot animation
+Startanimation
+
+The aperture opening on the name at power on.
+Bländaren som öppnas på namnet vid start.
+
+Page fade
+Sidtoning
+
+A short fade between the shelf, the darkroom and the prints. Off: they change at once.
+Kort toning mellan hyllan, mörkrummet och kopiorna. Av: byt direkt.
+
+Hide Canon's graphics
+Dölj Canons grafik
+
+Canon's exposure scale and icons stay off the viewfinder. Its focus frame goes too.
+Canons exponeringsskala och ikoner hålls borta från sökaren. Fokusramen också.
+
+Screen colour
+Skärmfärg
+
+Match these colours to what you see around you.
+Anpassa de här färgerna efter det du ser runt dig.
+
+Screen orientation
+Skärmriktning
+
+Auto follows the hinge. Set one if the screen shows the wrong way round.
+Auto följer gångjärnet. Välj en om skärmen visas åt fel håll.
+
+PLAY shows prints only
+PLAY visar bara kopior
+
+Canon's playback would show frames the darkroom hasn't developed.
+Canons uppspelning skulle visa bilder som mörkrummet inte framkallat.
+
+Re-apply film settings
+Tillämpa filminställningar igen
+
+After changing picture style, white balance or ISO by hand.
+Efter att ha ändrat bildstil, vitbalans eller ISO för hand.
+
+Debug log
+Felsökningslogg
+
+Writes ML/FILMROLL.LOG for troubleshooting.
+Skriver ML/FILMROLL.LOG för felsökning.
+
+Conversion
+Konvertering
+
+How colours are sent to the screen. Canon's way suits the EOS M.
+Hur färgerna skickas till skärmen. Canons sätt passar EOS M.
+
+Colour
+Färg
+
+Less or more saturated.
+Mindre eller mer mättad.
+
+Warmth
+Värme
+
+Towards blue or towards amber, white included.
+Mot blått eller mot bärnsten, vitt inräknat.
+
+Brightness
+Ljusstyrka
+
+Deeper or lighter mid tones; black and white stay.
+Djupare eller ljusare mellantoner; svart och vitt består.
+
+Reset
+Återställ
+
+Back to the colours as designed.
+Tillbaka till färgerna som de är formgivna.
+
+The viewfinder, the prints, the film mode
+Sökaren, kopiorna, filmläget
+
+Aperture for adapted lenses
+Bländare för objektiv med adapter
+
+The details, and what you set once
+Detaljerna, och det du ställer in en gång
+
+Live: the whole film OS changes as you go
+Live: hela film-OS:et ändras direkt
+
+SETTINGS
+INSTÄLLNINGAR
+
+Change
+Byt
+
+Toggle
+Slå på/av
+
+Adjust
+Justera
+
+Screen colour as designed
+Skärmfärg som formgiven
+
+Film settings go in when you return to the camera
+Filminställningar tillämpas när du går tillbaka till kameran
+
+No film loaded
+Ingen film laddad
+
+An SLR finder: LEDs and a needle
+SLR-sökare: lysdioder och en nål
+
+A small readout in the corner
+En liten visning i hörnet
+
+Bright frame lines and a needle
+Ljusa ramlinjer och en nål
+
+The count after a shot, no more
+Bara räknaren efter en bild
+
+Canon's own screen only
+Bara Canons egen skärm
+
+LiveView bright, to focus by
+LiveView ljust, för fokus
+
+Nothing over the picture
+Inget över bilden
+
+LEDs light on half-press
+Lysdioder vid halvtryck
+
+LEDs always lit
+Lysdioder alltid tända
+
+LIVEVIEW PREVIEW
+LIVEVIEW-VISNING
+
+720 × 480, the screen's
+skärmens 720 × 480
+
+A third of the sensor each way
+En tredjedel av sensorn per led
+
+Half the sensor each way
+Halva sensorn per led
+
+The quickest. No zoom.
+Snabbast. Ingen zoom.
+
+About 2 MP from 18. Zooms in.
+Ca 2 MP av 18. Med zoom.
+
+About 4.5 MP from 18. Slowest.
+Ca 4,5 MP av 18. Långsammast.
+
+PRINT SIZE
+KOPIESTORLEK
+
+The day, on every print
+Dagen, på varje kopia
+
+No date on the prints
+Inget datum på kopiorna
+
+DATE STAMP
+DATUMSTÄMPEL
+
+Rewind the roll, as on a film
+Spola tillbaka rullen som i en
+
+Shoot the roll, develop it.
+Fota rullen, framkalla den.
+
+camera, before it is developed.
+filmkamera, och framkalla den.
+
+Nothing to rewind.
+Inget att spola tillbaka.
+
+FILM MODE
+FILMLÄGE
+
+LOCKED
+LÅST
+
+FREE
+FRI
+
+A film has one speed: turn
+En film har en känslighet: vrid
+
+Loading a roll sets the film's ISO;
+Laddning sätter filmens ISO;
+
+the dial and it comes back.
+på hjulet så kommer den tillbaka.
+
+the dial changes it after that.
+sedan ändrar hjulet den.
+
+FILM ISO
+FILM-ISO
+
+WIDEST THE LENS OPENS
+STÖRSTA BLÄNDARE
+
+SET ON THE RING
+INSTÄLLD PÅ RINGEN
+
+APERTURE
+BLÄNDARE
+
+TEST CHART
+TESTKORT
+
+Thank you
+Tack
+
+for shooting film with M·FILM
+för att du fotar film med M·FILM
+
+SUPPORT
+STÖD
+
+ABOUT
+OM
+
+Film OS for the %s
+Film-OS för %s
+
+VERSION %s · %s
+VERSION %s · %s
+
+Manual
+Manuell
+
+Scan the code
+Skanna koden
+
+ROLL
+RULLE
+
+FRAMES
+BILDER
+
+NO ROLL
+INGEN RULLE
+
+The camera is empty
+Kameran är tom
+
+Load a roll from the film shelf.
+Ladda en rulle från filmhyllan.
+
+%s · ISO %d · %d exposures
+%s · ISO %d · %d bilder
+
+Loaded %s
+Laddad %s
+
+LAST FRAMES
+SENASTE BILDERNA
+
+Nothing shot yet — the roll is fresh.
+Inget taget än — rullen är ny.
+
+Rewinding…
+Spolar tillbaka…
+
+%d frames stay unexposed. Develop it now, or load a new roll first.
+%d bilder förblir oexponerade. Framkalla den nu, eller ladda först en ny rulle.
+
+Roll %03d is finished
+Rulle %03d är avslutad
+
+Rewind it, then develop it now or load a new roll first.
+Spola tillbaka den, och framkalla den nu eller ladda först en ny rulle.
+
+Develop it now, or load a new roll first.
+Framkalla den nu, eller ladda först en ny rulle.
+
+Develop now
+Framkalla nu
+
+New roll
+Ny rulle
+
+Not now
+Inte nu
+
+No sample for this film
+Inget exempel för den här filmen
+
+SAMPLE
+EXEMPEL
+
+SET LOAD   PLAY BACK
+SET LADDA   PLAY TILLBAKA
+
+Favorites are full (%d): unstar one first
+Favoriterna är fulla (%d): ta bort en stjärna först
+
+%s starred (%d of %d)
+%s stjärnmärkt (%d av %d)
+
+%s unstarred
+%s inte stjärnmärkt
+
+FILM
+FILM
+
+PROCESS
+PROCESS
+
+EXP
+BILD
+
+FAVORITES
+FAVORITER
+
+RECENT
+SENASTE
+
+Film
+Film
+
+Shelf
+Hylla
+
+Exposures
+Bilder
+
+Rewind & load
+Spola & ladda
+
+Finish & load
+Avsluta & ladda
+
+Load
+Ladda
+
+Star
+Stjärna
+
+Sample
+Exempel
+
+%d of %d frames on %s are still unexposed. They will be lost.
+%d av %d bilder på %s är fortfarande oexponerade. De går förlorade.
+
+Rewind and load
+Spola tillbaka och ladda
+
+Finish and load
+Avsluta och ladda
+
+Keep shooting
+Fota vidare
+
+Loaded
+Laddad
+
+%s  ·  %d exposures
+%s  ·  %d bilder
+
+%s  END OF ROLL
+%s  RULLEN ÄR SLUT
+
+HOLD
+HÅLL
+
+M-Film's own cine look, cool shadows
+M-Films egen biolook, svala skuggor
+
+Fine grain, natural skin tones
+Fint korn, naturliga hudtoner
+
+Low light portraits, warm grain
+Porträtt i svagt ljus, varmt korn
+
+Natural colour, soft contrast
+Naturliga färger, mjuk kontrast
+
+Vivid colour for portraits
+Livfulla färger för porträtt
+
+Neutral skin, quiet colour
+Neutral hy, lugna färger
+
+More colour, same skin tones
+Mer färg, samma hudtoner
+
+Ultra colour, punchy everyday
+Ultrafärg, kraftig vardag
+
+Bright consumer colour
+Klara konsumentfärger
+
+Everyday colour, more speed
+Vardagsfärger, mer fart
+
+Crisp colour, cool and clean
+Krispiga färger, svala och rena
+
+Airy pastels, fourth colour layer
+Luftiga pasteller, fjärde färglagret
+
+Night portraits, soft palette
+Nattporträtt, mjuk palett
+
+Natural colour, fine grain
+Naturliga färger, fint korn
+
+Clean daylight colour
+Rena dagsljusfärger
+
+Fuji greens, everyday snaps
+Fuji-grönt, vardagsbilder
+
+Indoor speed, Fuji colour
+Inomhusfart, Fuji-färger
+
+Night snaps, bold grain
+Nattbilder, grovt korn
+
+Fast all-rounder, cool shadows
+Snabb allroundfilm, svala skuggor
+
+Warm reds, holiday colour
+Varma röda, semesterfärger
+
+Saturated, punchy Agfa colour
+Mättade, kraftiga Agfa-färger
+
+Shot through the back: red-orange
+Fotad genom baksidan: rödorange
+
+Rich colour, softer than the 50
+Fylliga färger, mjukare än 50:an
+
+Neutral slide, balanced colour
+Neutral dia, balanserade färger
+
+Fast slide, clean colour
+Snabb dia, rena färger
+
+Fast slide, finer grain
+Snabb dia, finare korn
+
+Soft slide film for skin
+Mjuk diafilm för hy
+
+Bright consumer slide
+Klar konsumentdia
+
+Legendary fine grain, deep reds
+Legendariskt fint korn, djupa röda
+
+Magazine colour of the 70s
+70-talets tidningsfärger
+
+Faster Kodachrome, warm grain
+Snabbare Kodachrome, varmt korn
+
+Warm, gentle Ektachrome
+Varm, mild Ektachrome
+
+Very saturated Ektachrome
+Mycket mättad Ektachrome
+
+Everyday Kodak slide
+Vardags-Kodak-dia
+
+Fast Kodak slide, more grain
+Snabb Kodak-dia, mer korn
+
+Extra saturated Kodak slide
+Extra mättad Kodak-dia
+
+Cool, crisp Agfa slide
+Sval, krispig Agfa-dia
+
+Slide in C-41: wild contrast
+Dia i C-41: vild kontrast
+
+Cross-processed, yellow highlights
+Korsframkallad, gula högdagrar
+
+Cross-process blues and yellows
+Korsframkallat blått och gult
+
+Ultra fine grain, smooth tones
+Ultrafint korn, mjuka toner
+
+Sharp, modern B&W
+Skarp, modern sv/v
+
+Push-ready, grainy nights
+Redo för push, korniga nätter
+
+Chromogenic B&W, smooth grain
+Kromogen sv/v, mjukt korn
+
+Infrared impression, white leaves
+Infrarött intryck, vita löv
+
+Fine, sharp modern B&W
+Fin, skarp modern sv/v
+
+Smooth grain at 400
+Mjukt korn vid 400
+
+Pushes into the dark
+Kan pushas in i mörkret
+
+Classic medium speed B&W
+Klassisk sv/v, mellankänslig
+
+Slow, super fine grain
+Långsam, superfint korn
+
+Fast classic Ilford
+Snabb klassisk Ilford
+
+C-41 B&W, smooth tones
+C-41 sv/v, mjuka toner
+
+Fine grain, deep blacks
+Fint korn, djupa svarta
+
+Fast and contrasty B&W
+Snabb sv/v med kontrast
+
+Very fine, slow Agfa B&W
+Mycket fin, långsam Agfa sv/v
+
+Classic Agfa B&W
+Klassisk Agfa sv/v
+
+Extended red, dark skies
+Utökat rött, mörka himlar
+
+Soft tonal B&W
+Mjuk tonal sv/v
+
+Orthochromatic: reds go dark
+Ortokromatisk: rött blir mörkt
+
+Infrared impression, bright leaves
+Infrarött intryck, ljusa löv
+
+Portra 800 shot at 1600, pushed a stop
+Portra 800 fotad på 1600, pushad ett steg
+
+Portra 800 at 3200, pushed two stops
+Portra 800 på 3200, pushad två steg
+
+Warm everyday Kodak, bright colour
+Varm vardags-Kodak, klara färger
+
+Fuji's cheap and cheerful daylight film
+Fujis billiga och glada dagsljusfilm
+
+Fuji all-rounder, cool greens
+Fuji-allround, svala gröna
+
+Clean modern slide, neutral colour
+Ren modern dia, neutrala färger
+
+Cine daylight, finest grain
+Bio-dagsljus, finaste korn
+
+Cine tungsten, night goes blue
+Bio-tungsten, natten blir blå
+
+Cine daylight, soft movie colour
+Bio-dagsljus, mjuka filmfärger
+
+Cine night film, tungsten blue
+Bio-nattfilm, tungstenblått
+
+Kodak's new cine daylight stock
+Kodaks nya bio-dagsljusfilm

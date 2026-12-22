@@ -1,0 +1,1361 @@
+# M-Film Canon in Romanian: each text of the film OS as its sources have it (the English), and under it
+# the translation. tools/i18n/pack.py builds the camera's file from this; tools/i18n/README.md says how.
+
+under a minute
+sub un minut
+
+about %d min
+circa %d min
+
+about %d h %02d min
+circa %d h %02d min
+
+Jan
+ian.
+
+Feb
+feb.
+
+Mar
+mar.
+
+Apr
+apr.
+
+May
+mai
+
+Jun
+iun.
+
+Jul
+iul.
+
+Aug
+aug.
+
+Sep
+sept.
+
+Oct
+oct.
+
+Nov
+nov.
+
+Dec
+dec.
+
+D MMM YYYY
+D MMM YYYY
+
+DARKROOM
+CAMERA OBSCURĂ
+
+Darkroom
+Camera obscură
+
+No rolls yet — finish one, rewind it, and it waits here.
+Încă nicio rolă — terminați una, derulați-o înapoi și așteaptă aici.
+
+No rolls yet — finish one, and it waits here.
+Încă nicio rolă — terminați una și așteaptă aici.
+
+%d roll to develop · %d frames · %s
+%d rolă de developat · %d cadre · %s
+
+%d rolls to develop · %d frames · %s
+%d role de developat · %d cadre · %s
+
+Everything is developed · %d roll of prints
+Totul e developat · %d rolă cu poze
+
+Everything is developed · %d rolls of prints
+Totul e developat · %d role cu poze
+
+Faster: Darkrooms on a computer
+Mai rapid: Darkrooms pe un computer
+
+Faster: Darkrooms on a computer · mfilm.app
+Mai rapid: Darkrooms pe un computer · mfilm.app
+
+Develop %d
+Developează %d
+
+Develop all
+Developează tot
+
+Unmark
+Debifează
+
+Mark
+Bifează
+
+Rewind roll
+Derulează rola
+
+Finish roll
+Termină rola
+
+Prints
+Poze
+
+Delete
+Șterge
+
+Develop again
+Developează din nou
+
+Back
+Înapoi
+
+Roll %03d rewound
+Rola %03d derulată
+
+Roll %03d finished
+Rola %03d terminată
+
+Clearing its prints…
+Se șterg pozele…
+
+Deleting…
+Se șterge…
+
+No frames shot on it yet
+Niciun cadru fotografiat încă
+
+Still in the camera — rewind it first (SET)
+Încă în aparat — derulați-o întâi (SET)
+
+Still in the camera — finish it first (SET)
+Încă în aparat — terminați-o întâi (SET)
+
+Nothing to develop
+Nimic de developat
+
+No rolls yet
+Încă nicio rolă
+
+Its prints could not all be cleared
+Nu toate pozele au putut fi șterse
+
+Not all of it could be deleted
+Nu totul a putut fi șters
+
+Deleted
+Șters
+
+Roll %03d · %d frame · %s
+Rola %03d · %d cadru · %s
+
+Roll %03d · %d frames · %s
+Rola %03d · %d cadre · %s
+
+IN CAMERA
+ÎN APARAT
+
+DEVELOPED
+DEVELOPATĂ
+
+%d OF %d DEVELOPED
+%d DIN %d DEVELOPATE
+
+TO DEVELOP
+DE DEVELOPAT
+
+Small
+Mică
+
+Medium
+Medie
+
+Large
+Mare
+
+Develop roll %03d again?
+Developați din nou rola %03d?
+
+New prints of its %d frame, as set now, dated · %s · %s
+Poze noi din %d cadru, cu setările de acum, cu dată · %s · %s
+
+New prints of its %d frames, as set now, dated · %s · %s
+Poze noi din %d cadre, cu setările de acum, cu dată · %s · %s
+
+New prints of its %d frame, as set now · %s · %s
+Poze noi din %d cadru, cu setările de acum · %s · %s
+
+New prints of its %d frames, as set now · %s · %s
+Poze noi din %d cadre, cu setările de acum · %s · %s
+
+Size: %s
+Mărime: %s
+
+Cancel
+Anulează
+
+Rewind roll %03d?
+Derulați rola %03d?
+
+Finish roll %03d?
+Terminați rola %03d?
+
+%d frame stays unexposed. It then waits here to be developed.
+%d cadru rămâne neexpus. Rola așteaptă apoi aici developarea.
+
+%d frames stay unexposed. It then waits here to be developed.
+%d cadre rămân neexpuse. Rola așteaptă apoi aici developarea.
+
+It then waits here to be developed.
+Rola așteaptă apoi aici developarea.
+
+Rewind
+Derulează
+
+Finish
+Termină
+
+the screen's 720 × 480
+720 × 480, cât ecranul
+
+a third of the sensor each way, zoom
+o treime din senzor pe fiecare latură, zoom
+
+half the sensor each way, more zoom
+jumătate din senzor pe fiecare latură, mai mult zoom
+
+The battery is low. Develop?
+Bateria e slabă. Developați?
+
+Continuous AF is on: the lens may hunt. Turn it off or set the lens to MF.
+AF continuu activat: obiectivul poate căuta focalizarea. Opriți-l sau treceți pe MF.
+
+Develop %d roll?
+Developați %d rolă?
+
+Develop %d rolls?
+Developați %d role?
+
+%d frame · %s: %s · %s
+%d cadru · %s: %s · %s
+
+%d frames · %s: %s · %s
+%d cadre · %s: %s · %s
+
+Develop
+Developează
+
+Delete its prints?
+Ștergeți pozele ei?
+
+Delete roll %03d?
+Ștergeți rola %03d?
+
+Delete all of roll %03d?
+Ștergeți toată rola %03d?
+
+Its %d frame, prints and log. They can't come back.
+%d cadru, poze și jurnal. Nu mai pot fi recuperate.
+
+Its %d frames, prints and log. They can't come back.
+%d cadre, poze și jurnal. Nu mai pot fi recuperate.
+
+Prints only keeps the RAW files and the log.
+Doar pozele păstrează fișierele RAW și jurnalul.
+
+Its JPEGs in DCIM go too.
+Se șterg și JPEG-urile din DCIM.
+
+Prints only
+Doar pozele
+
+Whole roll
+Toată rola
+
+Keep
+Păstrează
+
+Not enough memory for the darkroom.
+Memorie insuficientă pentru camera obscură.
+
+Shot rolls appear here once they are rewound.
+Rolele fotografiate apar aici după ce sunt derulate.
+
+Shot rolls appear here once they are finished.
+Rolele fotografiate apar aici după ce sunt terminate.
+
+%s has left the shelf — the RAWs are still on the card
+%s nu mai e pe raft — fișierele RAW sunt încă pe card
+
+%s was shot as JPEG — set Image quality to RAW
+%s a fost făcut ca JPEG — setați Calitatea imaginii la RAW
+
+%d frames were shot as JPEG — set Image quality to RAW
+%d cadre au fost făcute ca JPEG — setați Calitatea imaginii la RAW
+
+%s isn't on the card — was it deleted?
+%s nu e pe card — a fost șters?
+
+No RAW file — shoot with Image quality RAW
+Niciun fișier RAW — fotografiați cu Calitatea imaginii RAW
+
+Not enough memory
+Memorie insuficientă
+
+Frame %d: %s
+Cadrul %d: %s
+
+Not enough memory to develop
+Memorie insuficientă pentru developare
+
+Not enough memory for medium prints: small
+Memorie puțină pentru poze medii: mici
+
+Not enough memory for large prints: medium
+Memorie puțină pentru poze mari: medii
+
+Not enough memory for large prints: small
+Memorie puțină pentru poze mari: mici
+
+Mixing the chemistry
+Se prepară chimicalele
+
+Exposing the paper
+Se expune hârtia
+
+Developer
+Revelator
+
+Fixer · wash
+Fixator · spălare
+
+Enlarging
+Mărire
+
+%d to go · %s
+mai sunt %d · %s
+
+DONE
+GATA
+
+%d roll
+%d rolă
+
+%d rolls
+%d role
+
+%d print
+%d poză
+
+%d prints
+%d poze
+
+%d frame could not be developed
+%d cadru nu a putut fi developat
+
+%d frames could not be developed
+%d cadre nu au putut fi developate
+
+ROLL %03d
+ROLA %03d
+
+Frame %d of %d
+Cadrul %d din %d
+
+SMALL
+MICĂ
+
+MEDIUM
+MEDIE
+
+LARGE
+MARE
+
+See the prints
+Vezi pozele
+
+Stop
+Stop
+
+Any button: screen back
+Orice buton: ecranul revine
+
+Dim the screen
+Estompează ecranul
+
+Keep the camera on
+Ține aparatul pornit
+
+Stop developing?
+Opriți developarea?
+
+The prints made so far are kept; the rest wait in the darkroom.
+Pozele făcute rămân; restul așteaptă în camera obscură.
+
+Keep going
+Continuă
+
+PRINTS
+POZE
+
+No prints yet
+Încă nicio poză
+
+Develop a roll in the darkroom and its prints show here.
+Developați o rolă în camera obscură și pozele ei apar aici.
+
+DEVELOPED SMALL: NO ZOOM
+DEVELOPAT MIC: FĂRĂ ZOOM
+
+Frame %d was not developed
+Cadrul %d nu a fost developat
+
+No contact sheet
+Nicio foaie de contact
+
+Develop the roll again to make it
+Developați rola din nou pentru a o face
+
+%s was shot as JPEG: set Image quality to RAW
+%s a fost făcut ca JPEG: setați Calitatea imaginii la RAW
+
+%s isn't on the card
+%s nu e pe card
+
+No RAW file was logged for it
+Nu s-a înregistrat niciun fișier RAW pentru el
+
+%s · frame %d of %d
+%s · cadrul %d din %d
+
+SET SHEET   %s HIDE
+SET FOAIE   %s ASCUNDE
+
+ARROWS MOVE   SET OUT
+SĂGEȚI MUTĂ   SET IEȘIRE
+
+SET OPEN   WHEEL ROLLS
+SET DESCHIDE   ROTIȚĂ ROLE
+
+WHEEL ZOOM   SET SHEET
+ROTIȚĂ ZOOM   SET FOAIE
+
+can't read the file
+fișierul nu poate fi citit
+
+not a CR2 file
+nu e un fișier CR2
+
+no RAW in this file
+fișierul nu conține RAW
+
+can't read the RAW
+RAW-ul nu poate fi citit
+
+sRAW / mRAW: shoot full RAW
+sRAW / mRAW: fotografiați în RAW complet
+
+can't open the RAW file
+fișierul RAW nu poate fi deschis
+
+no colour table for this film on the card
+nu există tabel de culori pentru acest film pe card
+
+can't write the print
+poza nu poate fi scrisă
+
+Soft warm skin, gentle highlights
+Piele caldă și moale, lumini blânde
+
+Tungsten cine film, night goes blue
+Film de cinema tungsten, noaptea e albastră
+
+Punchy colour, ultra fine grain
+Culori puternice, granulație ultrafină
+
+Golden hour, all day long
+Ora de aur toată ziua
+
+Green shadows, everyday snaps
+Umbre verzi, poze de zi cu zi
+
+Vivid slide film, hard contrast
+Diapozitiv viu, contrast dur
+
+Classic B&W, forgiving latitude
+A/n clasic, latitudine iertătoare
+
+Gritty contrast, street classic
+Contrast aspru, clasic de stradă
+
+COLOUR
+COLOR
+
+SLIDE
+DIAPOZITIV
+
+B&W
+A/N
+
+CINE
+CINEMA
+
+This camera's M·FILM has no darkroom of its own,
+M·FILM pe acest aparat nu are camera obscură proprie,
+
+to leave the camera the memory it needs.
+ca aparatului să-i rămână memoria de care are nevoie.
+
+Your rolls are on the card, every frame in RAW:
+Rolele sunt pe card, fiecare cadru în RAW:
+
+develop them with Darkrooms on a computer.
+developați-le cu Darkrooms pe un computer.
+
+No film
+Fără film
+
+Load a roll to start shooting
+Încărcați o rolă pentru a fotografia
+
+%d shot · %d left
+%d făcute · %d rămase
+
+End of roll · rewind to load
+Sfârșit de rolă · derulați
+
+End of roll · ready to develop
+Sfârșit de rolă · gata de developat
+
+HOME
+ACASĂ
+
+Select
+Alege
+
+Open
+Deschide
+
+Settings
+Setări
+
+Camera
+Aparat
+
+Classic
+Clasic
+
+Minimal
+Minimal
+
+Rangefinder
+Telemetru
+
+Clean
+Curat
+
+Off
+Oprit
+
+Load film
+Încarcă film
+
+Choose a stock and start shooting
+Alegeți un film și fotografiați
+
+%s · %d of %d
+%s · %d din %d
+
+%d left · the last frames · rewind the roll
+%d rămase · ultimele cadre · derulați
+
+%d left · the last frames · finish the roll
+%d rămase · ultimele cadre · terminați
+
+Rewind roll %03d
+Derulează rola %03d
+
+Develop roll %03d
+Developează rola %03d
+
+%s · all %d frames shot
+%s · toate cele %d cadre făcute
+
+Load a new film
+Încarcă un film nou
+
+Change film
+Schimbă filmul
+
+This roll waits in the darkroom
+Rola așteaptă în camera obscură
+
+Rewinds this roll first
+Întâi derulează această rolă
+
+Finishes this roll first
+Întâi termină această rolă
+
+Develop your rolls · your prints
+Developați rolele · pozele voastre
+
+%s viewfinder · %s prints · %s
+Vizor %s · poze %s · %s
+
+Realistic
+Realist
+
+Basic
+Simplu
+
+Dial in Av
+Rotiță în Av
+
+Up / Down
+Sus / Jos
+
+Menu only
+Doar meniu
+
+When no film
+Când nu e film
+
+Always
+Mereu
+
+Free
+Liber
+
+Locked
+Blocat
+
+Auto
+Auto
+
+Normal
+Normal
+
+Upside down
+Cu susul în jos
+
+Mirrored
+În oglindă
+
+Viewfinder
+Vizor
+
+What shows over LiveView while you shoot.
+Ce apare peste LiveView când fotografiați.
+
+Exposure simulation
+Simularea expunerii
+
+On: LiveView shows the exposure you'll get. Off: bright, to focus a manual lens.
+Pornit: LiveView arată expunerea finală. Oprit: luminos, pentru focalizare manuală.
+
+Print size
+Mărimea pozei
+
+How big the darkroom develops. Bigger prints zoom in further and take longer.
+Cât de mare developează camera obscură. Mai mari: mai mult zoom, durează mai mult.
+
+Date stamp
+Dată pe poză
+
+The day it was shot in the corner of each print, like a compact's data back.
+Ziua fotografierii în colțul fiecărei poze, ca spatele cu dată al unui compact.
+
+Film mode
+Modul film
+
+Basic: a finished roll goes straight to the darkroom. Realistic: rewind it first.
+Simplu: o rolă terminată merge direct la camera obscură. Realist: întâi derulați.
+
+Film ISO
+ISO film
+
+Locked: the ISO stays at the film's while a roll is in. Free: turn it as you like.
+Blocat: ISO rămâne al filmului cât timp e o rolă. Liber: rotiți cum vreți.
+
+Flash
+Bliț
+
+On: a flash that is raised, or on the hot shoe, fires. Off: it never does.
+Pornit: blițul ridicat sau din patină se declanșează. Oprit: niciodată.
+
+Manual lens
+Obiectiv manual
+
+The aperture of an adapted lens, which the camera can't read.
+Diafragma unui obiectiv cu adaptor, pe care aparatul nu o poate citi.
+
+Advanced
+Avansat
+
+LEDs, wind lever, start up, screen colour, the debug log.
+LED-uri, manetă de armare, pornire, culoarea ecranului, jurnal de depanare.
+
+Canon menu
+Meniu Canon
+
+Leave and open the camera's own menu (format card, RAW...).
+Ieșiți și deschideți meniul propriu al aparatului (formatare card, RAW...).
+
+About
+Despre
+
+M·FILM by HNGSeries · Barlow typeface by Jeremy Tribby (SIL OFL)
+M·FILM de HNGSeries · fontul Barlow de Jeremy Tribby (SIL OFL)
+
+Support M·FILM
+Susțineți M·FILM
+
+Scan the code with your phone to buy the developer a coffee.
+Scanați codul cu telefonul pentru a-i oferi dezvoltatorului o cafea.
+
+Language
+Limbă
+
+Auto: the language of the camera's own menu, where M·FILM has it.
+Auto: limba meniului aparatului, dacă M·FILM o are.
+
+Lens
+Obiectiv
+
+Adapted manual lenses report no aperture: set it here.
+Obiectivele manuale cu adaptor nu raportează diafragma: setați-o aici.
+
+Aperture
+Diafragmă
+
+The f-stop on the lens ring. Shown in the HUD, logged for the lab.
+Valoarea f de pe inelul obiectivului. Apare în HUD, se notează pentru laborator.
+
+Widest aperture
+Diafragma maximă
+
+Your manual lens' widest f-stop: the ring stops there.
+Diafragma maximă a obiectivului manual: inelul se oprește acolo.
+
+Aperture control
+Controlul diafragmei
+
+How to turn the aperture ring in LiveView.
+Cum se rotește inelul diafragmei în LiveView.
+
+LEDs on half-press
+LED-uri la apăsare pe jumătate
+
+Like a real SLR: the readout lights while metering, and when you turn a dial.
+Ca un SLR adevărat: afișajul se aprinde la măsurare și când rotiți o rotiță.
+
+Focusing screen
+Ecran de focalizare
+
+A split-image circle, or the rangefinder's patch (decoration only).
+Un cerc cu imagine divizată sau pata telemetrului (doar decor).
+
+Wind lever
+Manetă de armare
+
+After each frame the viewfinder asks for SET, to wind on.
+După fiecare cadru vizorul cere SET pentru armare.
+
+Battery in the viewfinder
+Baterie în vizor
+
+A small battery beside the readout.
+O baterie mică lângă afișaj.
+
+Start screen
+Ecran de pornire
+
+The film shelf when the camera turns on.
+Raftul de filme la pornirea aparatului.
+
+Boot animation
+Animație la pornire
+
+The aperture opening on the name at power on.
+Diafragma ce se deschide pe nume la pornire.
+
+Page fade
+Estompare pagini
+
+A short fade between the shelf, the darkroom and the prints. Off: they change at once.
+O scurtă estompare între raft, camera obscură și poze. Oprit: schimbare imediată.
+
+Hide Canon's graphics
+Ascunde grafica Canon
+
+Canon's exposure scale and icons stay off the viewfinder. Its focus frame goes too.
+Scala de expunere și pictogramele Canon nu apar în vizor. Nici cadrul de focalizare.
+
+Screen colour
+Culoarea ecranului
+
+Match these colours to what you see around you.
+Potriviți aceste culori cu ce vedeți în jur.
+
+Screen orientation
+Orientarea ecranului
+
+Auto follows the hinge. Set one if the screen shows the wrong way round.
+Auto urmează balamaua. Setați una dacă ecranul e întors greșit.
+
+PLAY shows prints only
+PLAY arată doar pozele
+
+Canon's playback would show frames the darkroom hasn't developed.
+Redarea Canon ar arăta cadre pe care camera obscură nu le-a developat.
+
+Re-apply film settings
+Reaplică setările filmului
+
+After changing picture style, white balance or ISO by hand.
+După schimbarea manuală a stilului, balansului de alb sau ISO.
+
+Debug log
+Jurnal de depanare
+
+Writes ML/FILMROLL.LOG for troubleshooting.
+Scrie ML/FILMROLL.LOG pentru depanare.
+
+Conversion
+Conversie
+
+How colours are sent to the screen. Canon's way suits the EOS M.
+Cum sunt trimise culorile la ecran. Metoda Canon se potrivește la EOS M.
+
+Colour
+Culoare
+
+Less or more saturated.
+Mai puțin sau mai mult saturat.
+
+Warmth
+Căldură
+
+Towards blue or towards amber, white included.
+Spre albastru sau spre chihlimbar, inclusiv albul.
+
+Brightness
+Luminozitate
+
+Deeper or lighter mid tones; black and white stay.
+Tonuri medii mai adânci sau mai deschise; negrul și albul rămân.
+
+Reset
+Resetează
+
+Back to the colours as designed.
+Înapoi la culorile proiectate.
+
+The viewfinder, the prints, the film mode
+Vizorul, pozele, modul film
+
+Aperture for adapted lenses
+Diafragmă pentru obiective cu adaptor
+
+The details, and what you set once
+Detaliile și ce setați o singură dată
+
+Live: the whole film OS changes as you go
+Live: tot sistemul se schimbă imediat
+
+SETTINGS
+SETĂRI
+
+Change
+Schimbă
+
+Toggle
+Comută
+
+Adjust
+Ajustează
+
+Screen colour as designed
+Culoarea ecranului proiectată
+
+Film settings go in when you return to the camera
+Setările filmului se aplică la revenirea la aparat
+
+No film loaded
+Niciun film încărcat
+
+An SLR finder: LEDs and a needle
+Vizor SLR: LED-uri și un ac
+
+A small readout in the corner
+O mică citire în colț
+
+Bright frame lines and a needle
+Rame luminoase și un ac
+
+The count after a shot, no more
+Doar contorul după cadru
+
+Canon's own screen only
+Doar ecranul Canon
+
+LiveView bright, to focus by
+LiveView luminos, pentru focus
+
+Nothing over the picture
+Nimic peste imagine
+
+LEDs light on half-press
+LED-uri la apăsare parțială
+
+LEDs always lit
+LED-uri mereu aprinse
+
+LIVEVIEW PREVIEW
+PREVIZUALIZARE LIVEVIEW
+
+720 × 480, the screen's
+720 × 480, cât ecranul
+
+A third of the sensor each way
+O treime din senzor pe latură
+
+Half the sensor each way
+Jumătate din senzor pe latură
+
+The quickest. No zoom.
+Cea mai rapidă. Fără zoom.
+
+About 2 MP from 18. Zooms in.
+Cca 2 MP din 18. Cu zoom.
+
+About 4.5 MP from 18. Slowest.
+Cca 4,5 MP din 18. Cea mai lentă.
+
+PRINT SIZE
+MĂRIMEA POZEI
+
+The day, on every print
+Ziua, pe fiecare poză
+
+No date on the prints
+Fără dată pe poze
+
+DATE STAMP
+DATĂ PE POZĂ
+
+Rewind the roll, as on a film
+Derulați rola, ca la un aparat
+
+Shoot the roll, develop it.
+Terminați rola, developați.
+
+camera, before it is developed.
+pe film, apoi developați-o.
+
+Nothing to rewind.
+Nimic de derulat.
+
+FILM MODE
+MODUL FILM
+
+LOCKED
+BLOCAT
+
+FREE
+LIBER
+
+A film has one speed: turn
+Un film are o sensibilitate:
+
+Loading a roll sets the film's ISO;
+Încărcarea setează ISO-ul lui;
+
+the dial and it comes back.
+rotiți rotița și revine.
+
+the dial changes it after that.
+apoi rotița îl schimbă.
+
+FILM ISO
+ISO FILM
+
+WIDEST THE LENS OPENS
+DIAFRAGMA MAXIMĂ
+
+SET ON THE RING
+SETATĂ PE INEL
+
+APERTURE
+DIAFRAGMĂ
+
+TEST CHART
+IMAGINE DE TEST
+
+Thank you
+Mulțumim
+
+for shooting film with M·FILM
+că fotografiați film cu M·FILM
+
+SUPPORT
+SUSȚINERE
+
+ABOUT
+DESPRE
+
+Film OS for the %s
+Sistem de film: %s
+
+VERSION %s · %s
+VERSIUNEA %s · %s
+
+Manual
+Manual
+
+Scan the code
+Scanați codul
+
+ROLL
+ROLA
+
+FRAMES
+CADRE
+
+NO ROLL
+NICIO ROLĂ
+
+The camera is empty
+Aparatul e gol
+
+Load a roll from the film shelf.
+Încărcați o rolă din raftul de filme.
+
+%s · ISO %d · %d exposures
+%s · ISO %d · %d cadre
+
+Loaded %s
+Încărcată %s
+
+LAST FRAMES
+ULTIMELE CADRE
+
+Nothing shot yet — the roll is fresh.
+Nimic fotografiat încă — rola e nouă.
+
+Rewinding…
+Se derulează…
+
+%d frames stay unexposed. Develop it now, or load a new roll first.
+%d cadre rămân neexpuse. Developați acum sau încărcați întâi o rolă nouă.
+
+Roll %03d is finished
+Rola %03d e terminată
+
+Rewind it, then develop it now or load a new roll first.
+Derulați-o, apoi developați acum sau încărcați întâi o rolă nouă.
+
+Develop it now, or load a new roll first.
+Developați acum sau încărcați întâi o rolă nouă.
+
+Develop now
+Developează acum
+
+New roll
+Rolă nouă
+
+Not now
+Nu acum
+
+No sample for this film
+Niciun exemplu pentru acest film
+
+SAMPLE
+EXEMPLU
+
+SET LOAD   PLAY BACK
+SET ÎNCARCĂ   PLAY ÎNAPOI
+
+Favorites are full (%d): unstar one first
+Favoritele sunt pline (%d): scoateți întâi o stea
+
+%s starred (%d of %d)
+%s cu stea (%d din %d)
+
+%s unstarred
+%s fără stea
+
+FILM
+FILM
+
+PROCESS
+PROCES
+
+EXP
+EXP
+
+FAVORITES
+FAVORITE
+
+RECENT
+RECENTE
+
+Film
+Film
+
+Shelf
+Raft
+
+Exposures
+Cadre
+
+Rewind & load
+Derul. și încarcă
+
+Finish & load
+Gata și încarcă
+
+Load
+Încarcă
+
+Star
+Stea
+
+Sample
+Exemplu
+
+%d of %d frames on %s are still unexposed. They will be lost.
+%d din %d cadre pe %s sunt încă neexpuse. Se vor pierde.
+
+Rewind and load
+Derulează și încarcă
+
+Finish and load
+Termină și încarcă
+
+Keep shooting
+Fotografiați mai departe
+
+Loaded
+Încărcată
+
+%s  ·  %d exposures
+%s  ·  %d cadre
+
+%s  END OF ROLL
+%s  SFÂRȘIT DE ROLĂ
+
+HOLD
+ȚINEȚI
+
+M-Film's own cine look, cool shadows
+Aspectul de cinema al M-Film, umbre reci
+
+Fine grain, natural skin tones
+Granulație fină, tonuri naturale ale pielii
+
+Low light portraits, warm grain
+Portrete în lumină slabă, granulație caldă
+
+Natural colour, soft contrast
+Culori naturale, contrast moale
+
+Vivid colour for portraits
+Culori vii pentru portrete
+
+Neutral skin, quiet colour
+Piele neutră, culori liniștite
+
+More colour, same skin tones
+Mai multă culoare, aceleași tonuri de piele
+
+Ultra colour, punchy everyday
+Ultra culoare, puternic de zi cu zi
+
+Bright consumer colour
+Culori luminoase de consum
+
+Everyday colour, more speed
+Culori de zi cu zi, mai multă viteză
+
+Crisp colour, cool and clean
+Culori clare, reci și curate
+
+Airy pastels, fourth colour layer
+Pasteluri aerisite, al patrulea strat de culoare
+
+Night portraits, soft palette
+Portrete de noapte, paletă moale
+
+Natural colour, fine grain
+Culori naturale, granulație fină
+
+Clean daylight colour
+Culori curate de zi
+
+Fuji greens, everyday snaps
+Verdele Fuji, poze de zi cu zi
+
+Indoor speed, Fuji colour
+Viteză pentru interior, culori Fuji
+
+Night snaps, bold grain
+Poze de noapte, granulație îndrăzneață
+
+Fast all-rounder, cool shadows
+Universal rapid, umbre reci
+
+Warm reds, holiday colour
+Roșuri calde, culori de vacanță
+
+Saturated, punchy Agfa colour
+Culori Agfa saturate, puternice
+
+Shot through the back: red-orange
+Expus prin spate: roșu-portocaliu
+
+Rich colour, softer than the 50
+Culori bogate, mai blând decât 50
+
+Neutral slide, balanced colour
+Diapozitiv neutru, culori echilibrate
+
+Fast slide, clean colour
+Diapozitiv rapid, culori curate
+
+Fast slide, finer grain
+Diapozitiv rapid, granulație mai fină
+
+Soft slide film for skin
+Diapozitiv moale pentru piele
+
+Bright consumer slide
+Diapozitiv luminos de consum
+
+Legendary fine grain, deep reds
+Granulație fină legendară, roșuri adânci
+
+Magazine colour of the 70s
+Culorile revistelor anilor '70
+
+Faster Kodachrome, warm grain
+Kodachrome mai rapid, granulație caldă
+
+Warm, gentle Ektachrome
+Ektachrome cald și blând
+
+Very saturated Ektachrome
+Ektachrome foarte saturat
+
+Everyday Kodak slide
+Diapozitiv Kodak de zi cu zi
+
+Fast Kodak slide, more grain
+Diapozitiv Kodak rapid, mai multă granulație
+
+Extra saturated Kodak slide
+Diapozitiv Kodak extra saturat
+
+Cool, crisp Agfa slide
+Diapozitiv Agfa rece și clar
+
+Slide in C-41: wild contrast
+Diapozitiv în C-41: contrast sălbatic
+
+Cross-processed, yellow highlights
+Procesare încrucișată, lumini galbene
+
+Cross-process blues and yellows
+Procesare încrucișată: albastru și galben
+
+Ultra fine grain, smooth tones
+Granulație ultrafină, tonuri netede
+
+Sharp, modern B&W
+A/n clar și modern
+
+Push-ready, grainy nights
+Gata de forțat, nopți granulate
+
+Chromogenic B&W, smooth grain
+A/n cromogen, granulație netedă
+
+Infrared impression, white leaves
+Impresie infraroșie, frunze albe
+
+Fine, sharp modern B&W
+A/n modern, fin și clar
+
+Smooth grain at 400
+Granulație netedă la 400
+
+Pushes into the dark
+Se forțează în întuneric
+
+Classic medium speed B&W
+A/n clasic de sensibilitate medie
+
+Slow, super fine grain
+Lent, granulație superfină
+
+Fast classic Ilford
+Ilford clasic rapid
+
+C-41 B&W, smooth tones
+A/n C-41, tonuri netede
+
+Fine grain, deep blacks
+Granulație fină, negru adânc
+
+Fast and contrasty B&W
+A/n rapid și contrastant
+
+Very fine, slow Agfa B&W
+A/n Agfa lent, foarte fin
+
+Classic Agfa B&W
+A/n Agfa clasic
+
+Extended red, dark skies
+Roșu extins, cer întunecat
+
+Soft tonal B&W
+A/n cu tonuri moi
+
+Orthochromatic: reds go dark
+Ortocromatic: roșul devine întunecat
+
+Infrared impression, bright leaves
+Impresie infraroșie, frunze luminoase
+
+Portra 800 shot at 1600, pushed a stop
+Portra 800 la 1600, forțat o treaptă
+
+Portra 800 at 3200, pushed two stops
+Portra 800 la 3200, forțat două trepte
+
+Warm everyday Kodak, bright colour
+Kodak cald de zi cu zi, culori vii
+
+Fuji's cheap and cheerful daylight film
+Filmul de zi ieftin și vesel al Fuji
+
+Fuji all-rounder, cool greens
+Universal Fuji, verde rece
+
+Clean modern slide, neutral colour
+Diapozitiv modern curat, culori neutre
+
+Cine daylight, finest grain
+Cinema de zi, cea mai fină granulație
+
+Cine tungsten, night goes blue
+Cinema tungsten, noaptea e albastră
+
+Cine daylight, soft movie colour
+Cinema de zi, culori moi de film
+
+Cine night film, tungsten blue
+Film de cinema de noapte, albastru tungsten
+
+Kodak's new cine daylight stock
+Noul film de cinema de zi al Kodak

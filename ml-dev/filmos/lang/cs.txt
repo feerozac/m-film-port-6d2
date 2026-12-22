@@ -1,0 +1,1361 @@
+# M-Film Canon in Czech: each text of the film OS as its sources have it (the English), and under it
+# the translation. tools/i18n/pack.py builds the camera's file from this; tools/i18n/README.md says how.
+
+under a minute
+méně než minuta
+
+about %d min
+asi %d min
+
+about %d h %02d min
+asi %d h %02d min
+
+Jan
+led
+
+Feb
+úno
+
+Mar
+bře
+
+Apr
+dub
+
+May
+kvě
+
+Jun
+čvn
+
+Jul
+čvc
+
+Aug
+srp
+
+Sep
+zář
+
+Oct
+říj
+
+Nov
+lis
+
+Dec
+pro
+
+D MMM YYYY
+D. M. YYYY
+
+DARKROOM
+TEMNÁ KOMORA
+
+Darkroom
+Temná komora
+
+No rolls yet — finish one, rewind it, and it waits here.
+Zatím žádné svitky — dofoťte jeden, převiňte ho a počká tady.
+
+No rolls yet — finish one, and it waits here.
+Zatím žádné svitky — dofoťte jeden a počká tady.
+
+%d roll to develop · %d frames · %s
+K vyvolání: %d svitek · snímků: %d · %s
+
+%d rolls to develop · %d frames · %s
+K vyvolání svitků: %d · snímků: %d · %s
+
+Everything is developed · %d roll of prints
+Vše vyvoláno · %d svitek fotek
+
+Everything is developed · %d rolls of prints
+Vše vyvoláno · svitků s fotkami: %d
+
+Faster: Darkrooms on a computer
+Rychleji: Darkrooms na počítači
+
+Faster: Darkrooms on a computer · mfilm.app
+Rychleji: Darkrooms na počítači · mfilm.app
+
+Develop %d
+Vyvolat %d
+
+Develop all
+Vyvolat vše
+
+Unmark
+Odznačit
+
+Mark
+Označit
+
+Rewind roll
+Převinout svitek
+
+Finish roll
+Dokončit svitek
+
+Prints
+Fotky
+
+Delete
+Smazat
+
+Develop again
+Vyvolat znovu
+
+Back
+Zpět
+
+Roll %03d rewound
+Svitek %03d převinut
+
+Roll %03d finished
+Svitek %03d dokončen
+
+Clearing its prints…
+Mažou se fotky…
+
+Deleting…
+Maže se…
+
+No frames shot on it yet
+Zatím na něm nejsou žádné snímky
+
+Still in the camera — rewind it first (SET)
+Stále ve fotoaparátu — nejdřív ho převiňte (SET)
+
+Still in the camera — finish it first (SET)
+Stále ve fotoaparátu — nejdřív ho dokončete (SET)
+
+Nothing to develop
+Není co vyvolat
+
+No rolls yet
+Zatím žádné svitky
+
+Its prints could not all be cleared
+Nepodařilo se smazat všechny fotky
+
+Not all of it could be deleted
+Nepodařilo se smazat vše
+
+Deleted
+Smazáno
+
+Roll %03d · %d frame · %s
+Svitek %03d · %d snímek · %s
+
+Roll %03d · %d frames · %s
+Svitek %03d · snímků: %d · %s
+
+IN CAMERA
+VE FOTOAPARÁTU
+
+DEVELOPED
+VYVOLÁNO
+
+%d OF %d DEVELOPED
+VYVOLÁNO %d Z %d
+
+TO DEVELOP
+K VYVOLÁNÍ
+
+Small
+Malé
+
+Medium
+Střední
+
+Large
+Velké
+
+Develop roll %03d again?
+Vyvolat svitek %03d znovu?
+
+New prints of its %d frame, as set now, dated · %s · %s
+Nové fotky z %d snímku, podle nynějšího nastavení, s datem · %s · %s
+
+New prints of its %d frames, as set now, dated · %s · %s
+Nové fotky (snímků: %d), podle nynějšího nastavení, s datem · %s · %s
+
+New prints of its %d frame, as set now · %s · %s
+Nové fotky z %d snímku, podle nynějšího nastavení · %s · %s
+
+New prints of its %d frames, as set now · %s · %s
+Nové fotky (snímků: %d), podle nynějšího nastavení · %s · %s
+
+Size: %s
+Velikost: %s
+
+Cancel
+Zrušit
+
+Rewind roll %03d?
+Převinout svitek %03d?
+
+Finish roll %03d?
+Dokončit svitek %03d?
+
+%d frame stays unexposed. It then waits here to be developed.
+%d snímek zůstane neexponovaný. Svitek pak počká tady na vyvolání.
+
+%d frames stay unexposed. It then waits here to be developed.
+Neexponovaných snímků: %d. Svitek pak počká tady na vyvolání.
+
+It then waits here to be developed.
+Svitek pak počká tady na vyvolání.
+
+Rewind
+Převinout
+
+Finish
+Dokončit
+
+the screen's 720 × 480
+720 × 480 jako displej
+
+a third of the sensor each way, zoom
+třetina snímače na každou stranu, zoom
+
+half the sensor each way, more zoom
+polovina snímače na každou stranu, větší zoom
+
+The battery is low. Develop?
+Baterie je slabá. Vyvolat?
+
+Continuous AF is on: the lens may hunt. Turn it off or set the lens to MF.
+Kontinuální AF zapnuto: objektiv může hledat ostření. Vypněte jej nebo dejte MF.
+
+Develop %d roll?
+Vyvolat %d svitek?
+
+Develop %d rolls?
+Vyvolat svitky (%d)?
+
+%d frame · %s: %s · %s
+%d snímek · %s: %s · %s
+
+%d frames · %s: %s · %s
+Snímků: %d · %s: %s · %s
+
+Develop
+Vyvolat
+
+Delete its prints?
+Smazat jeho fotky?
+
+Delete roll %03d?
+Smazat svitek %03d?
+
+Delete all of roll %03d?
+Smazat celý svitek %03d?
+
+Its %d frame, prints and log. They can't come back.
+Jeho %d snímek, fotky a záznam. Nelze je vrátit.
+
+Its %d frames, prints and log. They can't come back.
+Jeho snímky (%d), fotky a záznam. Nelze je vrátit.
+
+Prints only keeps the RAW files and the log.
+Jen fotky ponechá soubory RAW a záznam.
+
+Its JPEGs in DCIM go too.
+Smažou se i jeho JPEGy v DCIM.
+
+Prints only
+Jen fotky
+
+Whole roll
+Celý svitek
+
+Keep
+Ponechat
+
+Not enough memory for the darkroom.
+Na temnou komoru není dost paměti.
+
+Shot rolls appear here once they are rewound.
+Nafocené svitky se tu objeví po převinutí.
+
+Shot rolls appear here once they are finished.
+Nafocené svitky se tu objeví po dokončení.
+
+%s has left the shelf — the RAWs are still on the card
+%s už není v polici — soubory RAW jsou stále na kartě
+
+%s was shot as JPEG — set Image quality to RAW
+%s byl pořízen jako JPEG — nastavte kvalitu snímku RAW
+
+%d frames were shot as JPEG — set Image quality to RAW
+Snímků v JPEG: %d — nastavte kvalitu snímku RAW
+
+%s isn't on the card — was it deleted?
+%s není na kartě — byl smazán?
+
+No RAW file — shoot with Image quality RAW
+Žádný soubor RAW — foťte s kvalitou snímku RAW
+
+Not enough memory
+Nedostatek paměti
+
+Frame %d: %s
+Snímek %d: %s
+
+Not enough memory to develop
+Na vyvolání není dost paměti
+
+Not enough memory for medium prints: small
+Málo paměti na střední fotky: malé
+
+Not enough memory for large prints: medium
+Málo paměti na velké fotky: střední
+
+Not enough memory for large prints: small
+Málo paměti na velké fotky: malé
+
+Mixing the chemistry
+Míchání chemie
+
+Exposing the paper
+Expozice papíru
+
+Developer
+Vývojka
+
+Fixer · wash
+Ustalovač · praní
+
+Enlarging
+Zvětšování
+
+%d to go · %s
+zbývá %d · %s
+
+DONE
+HOTOVO
+
+%d roll
+%d svitek
+
+%d rolls
+Svitků: %d
+
+%d print
+%d fotka
+
+%d prints
+Fotek: %d
+
+%d frame could not be developed
+%d snímek nešlo vyvolat
+
+%d frames could not be developed
+Nevyvolaných snímků: %d
+
+ROLL %03d
+SVITEK %03d
+
+Frame %d of %d
+Snímek %d z %d
+
+SMALL
+MALÉ
+
+MEDIUM
+STŘEDNÍ
+
+LARGE
+VELKÉ
+
+See the prints
+Zobrazit fotky
+
+Stop
+Stop
+
+Any button: screen back
+Libovolné tlačítko: zpět displej
+
+Dim the screen
+Ztlumit displej
+
+Keep the camera on
+Nechat fotoaparát zapnutý
+
+Stop developing?
+Zastavit vyvolávání?
+
+The prints made so far are kept; the rest wait in the darkroom.
+Hotové fotky zůstanou; zbytek počká v temné komoře.
+
+Keep going
+Pokračovat
+
+PRINTS
+FOTKY
+
+No prints yet
+Zatím žádné fotky
+
+Develop a roll in the darkroom and its prints show here.
+Vyvolejte svitek v temné komoře a jeho fotky se objeví tady.
+
+DEVELOPED SMALL: NO ZOOM
+VYVOLÁNO MALÉ: BEZ ZOOMU
+
+Frame %d was not developed
+Snímek %d nebyl vyvolán
+
+No contact sheet
+Žádný kontaktní arch
+
+Develop the roll again to make it
+Vyvolejte svitek znovu, aby vznikl
+
+%s was shot as JPEG: set Image quality to RAW
+%s byl pořízen jako JPEG: nastavte kvalitu snímku RAW
+
+%s isn't on the card
+%s není na kartě
+
+No RAW file was logged for it
+Pro něj nebyl zaznamenán soubor RAW
+
+%s · frame %d of %d
+%s · snímek %d z %d
+
+SET SHEET   %s HIDE
+SET ARCH   %s SKRÝT
+
+ARROWS MOVE   SET OUT
+ŠIPKY POSUN   SET VEN
+
+SET OPEN   WHEEL ROLLS
+SET OTEVŘÍT   KOLEČKO SVITKY
+
+WHEEL ZOOM   SET SHEET
+KOLEČKO ZOOM   SET ARCH
+
+can't read the file
+soubor nelze přečíst
+
+not a CR2 file
+není to soubor CR2
+
+no RAW in this file
+v souboru není RAW
+
+can't read the RAW
+RAW nelze přečíst
+
+sRAW / mRAW: shoot full RAW
+sRAW / mRAW: foťte plný RAW
+
+can't open the RAW file
+soubor RAW nelze otevřít
+
+no colour table for this film on the card
+na kartě chybí barevná tabulka tohoto filmu
+
+can't write the print
+fotku nelze zapsat
+
+Soft warm skin, gentle highlights
+Měkká teplá pleť, jemné světlo
+
+Tungsten cine film, night goes blue
+Kinofilm pro žárovky, noc zmodrá
+
+Punchy colour, ultra fine grain
+Výrazné barvy, ultrajemné zrno
+
+Golden hour, all day long
+Zlatá hodinka po celý den
+
+Green shadows, everyday snaps
+Zelené stíny, běžné momentky
+
+Vivid slide film, hard contrast
+Živý diafilm, tvrdý kontrast
+
+Classic B&W, forgiving latitude
+Klasická č/b, velká expoziční pružnost
+
+Gritty contrast, street classic
+Drsný kontrast, pouliční klasika
+
+COLOUR
+BAREVNÉ
+
+SLIDE
+DIA
+
+B&W
+Č/B
+
+CINE
+KINO
+
+This camera's M·FILM has no darkroom of its own,
+M·FILM v tomto fotoaparátu nemá vlastní temnou komoru,
+
+to leave the camera the memory it needs.
+aby fotoaparátu zůstala paměť, kterou potřebuje.
+
+Your rolls are on the card, every frame in RAW:
+Vaše svitky jsou na kartě, každý snímek v RAW:
+
+develop them with Darkrooms on a computer.
+vyvolejte je v Darkrooms na počítači.
+
+No film
+Bez filmu
+
+Load a roll to start shooting
+Založte svitek a začněte fotit
+
+%d shot · %d left
+%d nafoceno · zbývá %d
+
+End of roll · rewind to load
+Konec svitku · převiňte ho
+
+End of roll · ready to develop
+Konec svitku · připraven k vyvolání
+
+HOME
+DOMŮ
+
+Select
+Vybrat
+
+Open
+Otevřít
+
+Settings
+Nastavení
+
+Camera
+Fotoaparát
+
+Classic
+Klasický
+
+Minimal
+Minimální
+
+Rangefinder
+Dálkoměr
+
+Clean
+Čistý
+
+Off
+Vyp.
+
+Load film
+Založit film
+
+Choose a stock and start shooting
+Vyberte film a foťte
+
+%s · %d of %d
+%s · %d z %d
+
+%d left · the last frames · rewind the roll
+zbývá %d · poslední snímky · převinout
+
+%d left · the last frames · finish the roll
+zbývá %d · poslední snímky · dokončit
+
+Rewind roll %03d
+Převinout svitek %03d
+
+Develop roll %03d
+Vyvolat svitek %03d
+
+%s · all %d frames shot
+%s · nafoceno všech %d
+
+Load a new film
+Založit nový film
+
+Change film
+Vyměnit film
+
+This roll waits in the darkroom
+Tento svitek čeká v temné komoře
+
+Rewinds this roll first
+Nejdřív převine tento svitek
+
+Finishes this roll first
+Nejdřív dokončí tento svitek
+
+Develop your rolls · your prints
+Vyvolejte svitky · vaše fotky
+
+%s viewfinder · %s prints · %s
+Hledáček %s · fotky %s · %s
+
+Realistic
+Realistický
+
+Basic
+Základní
+
+Dial in Av
+Kolečko v Av
+
+Up / Down
+Nahoru / Dolů
+
+Menu only
+Jen v menu
+
+When no film
+Bez filmu
+
+Always
+Vždy
+
+Free
+Volné
+
+Locked
+Zamčené
+
+Auto
+Auto
+
+Normal
+Normální
+
+Upside down
+Vzhůru nohama
+
+Mirrored
+Zrcadlově
+
+Viewfinder
+Hledáček
+
+What shows over LiveView while you shoot.
+Co se zobrazuje přes LiveView při focení.
+
+Exposure simulation
+Simulace expozice
+
+On: LiveView shows the exposure you'll get. Off: bright, to focus a manual lens.
+Zap.: LiveView ukazuje výslednou expozici. Vyp.: jasně, pro ruční ostření.
+
+Print size
+Velikost fotek
+
+How big the darkroom develops. Bigger prints zoom in further and take longer.
+Jak velké fotky temná komora vyvolá. Větší víc přiblíží a trvají déle.
+
+Date stamp
+Datum na fotce
+
+The day it was shot in the corner of each print, like a compact's data back.
+Den pořízení v rohu každé fotky, jako datovací záda kompaktu.
+
+Film mode
+Režim filmu
+
+Basic: a finished roll goes straight to the darkroom. Realistic: rewind it first.
+Základní: dofocený svitek jde rovnou do temné komory. Realistický: nejdřív převinout.
+
+Film ISO
+ISO filmu
+
+Locked: the ISO stays at the film's while a roll is in. Free: turn it as you like.
+Zamčené: ISO zůstává podle filmu, dokud je svitek založen. Volné: jak chcete.
+
+Flash
+Blesk
+
+On: a flash that is raised, or on the hot shoe, fires. Off: it never does.
+Zap.: vyklopený blesk nebo blesk v sáňkách odpálí. Vyp.: nikdy.
+
+Manual lens
+Manuální objektiv
+
+The aperture of an adapted lens, which the camera can't read.
+Clona objektivu na adaptéru, kterou fotoaparát nepřečte.
+
+Advanced
+Pokročilé
+
+LEDs, wind lever, start up, screen colour, the debug log.
+LED, natahovací páka, spuštění, barva displeje, ladicí záznam.
+
+Canon menu
+Menu Canon
+
+Leave and open the camera's own menu (format card, RAW...).
+Odejít a otevřít vlastní menu fotoaparátu (formát karty, RAW...).
+
+About
+O aplikaci
+
+M·FILM by HNGSeries · Barlow typeface by Jeremy Tribby (SIL OFL)
+M·FILM od HNGSeries · písmo Barlow od Jeremy Tribby (SIL OFL)
+
+Support M·FILM
+Podpořte M·FILM
+
+Scan the code with your phone to buy the developer a coffee.
+Naskenujte kód telefonem a kupte vývojáři kávu.
+
+Language
+Jazyk
+
+Auto: the language of the camera's own menu, where M·FILM has it.
+Auto: jazyk menu fotoaparátu, pokud ho M·FILM má.
+
+Lens
+Objektiv
+
+Adapted manual lenses report no aperture: set it here.
+Manuální objektivy na adaptéru neudávají clonu: nastavte ji tady.
+
+Aperture
+Clona
+
+The f-stop on the lens ring. Shown in the HUD, logged for the lab.
+Clonové číslo na kroužku objektivu. Zobrazí se v HUD, zapíše se pro laboratoř.
+
+Widest aperture
+Nejširší clona
+
+Your manual lens' widest f-stop: the ring stops there.
+Nejširší clona vašeho manuálního objektivu: kroužek se tam zastaví.
+
+Aperture control
+Ovládání clony
+
+How to turn the aperture ring in LiveView.
+Jak otáčet clonovým kroužkem v LiveView.
+
+LEDs on half-press
+LED při namáčknutí
+
+Like a real SLR: the readout lights while metering, and when you turn a dial.
+Jako skutečná zrcadlovka: údaje svítí při měření a při otočení kolečkem.
+
+Focusing screen
+Matnice
+
+A split-image circle, or the rangefinder's patch (decoration only).
+Klínový dálkoměr nebo pole dálkoměru (jen ozdoba).
+
+Wind lever
+Natahovací páka
+
+After each frame the viewfinder asks for SET, to wind on.
+Po každém snímku hledáček žádá SET k natažení.
+
+Battery in the viewfinder
+Baterie v hledáčku
+
+A small battery beside the readout.
+Malá baterie vedle údajů.
+
+Start screen
+Úvodní obrazovka
+
+The film shelf when the camera turns on.
+Police filmů po zapnutí fotoaparátu.
+
+Boot animation
+Animace při spuštění
+
+The aperture opening on the name at power on.
+Clona, která se otevře na názvu při zapnutí.
+
+Page fade
+Prolínání stránek
+
+A short fade between the shelf, the darkroom and the prints. Off: they change at once.
+Krátké prolnutí mezi policí, temnou komorou a fotkami. Vyp.: změna hned.
+
+Hide Canon's graphics
+Skrýt grafiku Canon
+
+Canon's exposure scale and icons stay off the viewfinder. Its focus frame goes too.
+Expoziční stupnice a ikony Canon zmizí z hledáčku. Rámeček ostření také.
+
+Screen colour
+Barva displeje
+
+Match these colours to what you see around you.
+Slaďte tyto barvy s tím, co vidíte kolem sebe.
+
+Screen orientation
+Orientace displeje
+
+Auto follows the hinge. Set one if the screen shows the wrong way round.
+Auto sleduje kloub. Nastavte ručně, pokud je obraz obráceně.
+
+PLAY shows prints only
+PLAY ukazuje jen fotky
+
+Canon's playback would show frames the darkroom hasn't developed.
+Přehrávání Canon by ukázalo snímky, které temná komora nevyvolala.
+
+Re-apply film settings
+Znovu použít nastavení filmu
+
+After changing picture style, white balance or ISO by hand.
+Po ruční změně stylu snímku, vyvážení bílé nebo ISO.
+
+Debug log
+Ladicí záznam
+
+Writes ML/FILMROLL.LOG for troubleshooting.
+Zapisuje ML/FILMROLL.LOG pro řešení potíží.
+
+Conversion
+Převod
+
+How colours are sent to the screen. Canon's way suits the EOS M.
+Jak se barvy posílají na displej. Způsob Canon sedí k EOS M.
+
+Colour
+Barva
+
+Less or more saturated.
+Méně nebo více sytá.
+
+Warmth
+Teplota
+
+Towards blue or towards amber, white included.
+K modré nebo k jantarové, včetně bílé.
+
+Brightness
+Jas
+
+Deeper or lighter mid tones; black and white stay.
+Hlubší nebo světlejší střední tóny; černá a bílá zůstanou.
+
+Reset
+Obnovit
+
+Back to the colours as designed.
+Zpět k barvám podle návrhu.
+
+The viewfinder, the prints, the film mode
+Hledáček, fotky, režim filmu
+
+Aperture for adapted lenses
+Clona pro objektivy na adaptéru
+
+The details, and what you set once
+Podrobnosti a to, co nastavíte jednou
+
+Live: the whole film OS changes as you go
+Živě: celý filmový systém se mění hned
+
+SETTINGS
+NASTAVENÍ
+
+Change
+Změnit
+
+Toggle
+Přepnout
+
+Adjust
+Upravit
+
+Screen colour as designed
+Barva displeje podle návrhu
+
+Film settings go in when you return to the camera
+Nastavení filmu se použije po návratu k fotoaparátu
+
+No film loaded
+Není založen film
+
+An SLR finder: LEDs and a needle
+Hledáček SLR: LED a ručka
+
+A small readout in the corner
+Malé údaje v rohu
+
+Bright frame lines and a needle
+Světlé rámečky a ručka
+
+The count after a shot, no more
+Jen počítadlo po snímku
+
+Canon's own screen only
+Jen vlastní displej Canon
+
+LiveView bright, to focus by
+Jasné LiveView, k ostření
+
+Nothing over the picture
+Nic přes obraz
+
+LEDs light on half-press
+LED svítí při namáčknutí
+
+LEDs always lit
+LED svítí stále
+
+LIVEVIEW PREVIEW
+NÁHLED LIVEVIEW
+
+720 × 480, the screen's
+720 × 480 jako displej
+
+A third of the sensor each way
+Třetina snímače na stranu
+
+Half the sensor each way
+Polovina snímače na stranu
+
+The quickest. No zoom.
+Nejrychlejší. Bez zoomu.
+
+About 2 MP from 18. Zooms in.
+Asi 2 MP z 18. Se zoomem.
+
+About 4.5 MP from 18. Slowest.
+Asi 4,5 MP z 18. Nejpomalejší.
+
+PRINT SIZE
+VELIKOST FOTEK
+
+The day, on every print
+Den, na každé fotce
+
+No date on the prints
+Fotky bez data
+
+DATE STAMP
+DATUM NA FOTCE
+
+Rewind the roll, as on a film
+Převiňte svitek jako u
+
+Shoot the roll, develop it.
+Nafoťte svitek, vyvolejte.
+
+camera, before it is developed.
+filmového aparátu, pak vyvolejte.
+
+Nothing to rewind.
+Nic se nepřevíjí.
+
+FILM MODE
+REŽIM FILMU
+
+LOCKED
+ZAMČENÉ
+
+FREE
+VOLNÉ
+
+A film has one speed: turn
+Film má jednu citlivost: otočte
+
+Loading a roll sets the film's ISO;
+Založení nastaví ISO filmu;
+
+the dial and it comes back.
+kolečkem a vrátí se zpět.
+
+the dial changes it after that.
+pak ho mění kolečko.
+
+FILM ISO
+ISO FILMU
+
+WIDEST THE LENS OPENS
+NEJŠIRŠÍ CLONA
+
+SET ON THE RING
+NASTAVENO NA KROUŽKU
+
+APERTURE
+CLONA
+
+TEST CHART
+TESTOVACÍ OBRAZEC
+
+Thank you
+Děkujeme
+
+for shooting film with M·FILM
+že fotíte film s M·FILM
+
+SUPPORT
+PODPORA
+
+ABOUT
+O APLIKACI
+
+Film OS for the %s
+Filmový systém pro %s
+
+VERSION %s · %s
+VERZE %s · %s
+
+Manual
+Ruční
+
+Scan the code
+Naskenujte kód
+
+ROLL
+SVITEK
+
+FRAMES
+SNÍMKY
+
+NO ROLL
+ŽÁDNÝ SVITEK
+
+The camera is empty
+Fotoaparát je prázdný
+
+Load a roll from the film shelf.
+Založte svitek z police filmů.
+
+%s · ISO %d · %d exposures
+%s · ISO %d · snímků: %d
+
+Loaded %s
+Založeno %s
+
+LAST FRAMES
+POSLEDNÍ SNÍMKY
+
+Nothing shot yet — the roll is fresh.
+Zatím nic nenafoceno — svitek je nový.
+
+Rewinding…
+Převíjení…
+
+%d frames stay unexposed. Develop it now, or load a new roll first.
+Neexponovaných snímků: %d. Vyvolejte ho teď, nebo nejdřív založte nový svitek.
+
+Roll %03d is finished
+Svitek %03d je dokončen
+
+Rewind it, then develop it now or load a new roll first.
+Převiňte ho a vyvolejte teď, nebo nejdřív založte nový svitek.
+
+Develop it now, or load a new roll first.
+Vyvolejte ho teď, nebo nejdřív založte nový svitek.
+
+Develop now
+Vyvolat teď
+
+New roll
+Nový svitek
+
+Not now
+Teď ne
+
+No sample for this film
+Pro tento film není ukázka
+
+SAMPLE
+UKÁZKA
+
+SET LOAD   PLAY BACK
+SET ZALOŽIT   PLAY ZPĚT
+
+Favorites are full (%d): unstar one first
+Oblíbené jsou plné (%d): nejdřív jednu odeberte
+
+%s starred (%d of %d)
+%s s hvězdičkou (%d z %d)
+
+%s unstarred
+%s bez hvězdičky
+
+FILM
+FILM
+
+PROCESS
+PROCES
+
+EXP
+SNÍM
+
+FAVORITES
+OBLÍBENÉ
+
+RECENT
+NEDÁVNÉ
+
+Film
+Film
+
+Shelf
+Police
+
+Exposures
+Snímky
+
+Rewind & load
+Převinout a založit
+
+Finish & load
+Dokončit a založit
+
+Load
+Založit
+
+Star
+Hvězda
+
+Sample
+Ukázka
+
+%d of %d frames on %s are still unexposed. They will be lost.
+%d z %d snímků na %s je stále neexponováno. Budou ztraceny.
+
+Rewind and load
+Převinout a založit
+
+Finish and load
+Dokončit a založit
+
+Keep shooting
+Fotit dál
+
+Loaded
+Založeno
+
+%s  ·  %d exposures
+%s  ·  snímků: %d
+
+%s  END OF ROLL
+%s  KONEC SVITKU
+
+HOLD
+DRŽTE
+
+M-Film's own cine look, cool shadows
+Vlastní kino vzhled M-Film, chladné stíny
+
+Fine grain, natural skin tones
+Jemné zrno, přirozené tóny pleti
+
+Low light portraits, warm grain
+Portréty při slabém světle, teplé zrno
+
+Natural colour, soft contrast
+Přirozené barvy, měkký kontrast
+
+Vivid colour for portraits
+Živé barvy pro portréty
+
+Neutral skin, quiet colour
+Neutrální pleť, klidné barvy
+
+More colour, same skin tones
+Více barev, stejné tóny pleti
+
+Ultra colour, punchy everyday
+Ultra barvy, výrazný všední film
+
+Bright consumer colour
+Jasné spotřební barvy
+
+Everyday colour, more speed
+Všední barvy, větší citlivost
+
+Crisp colour, cool and clean
+Svěží barvy, chladné a čisté
+
+Airy pastels, fourth colour layer
+Vzdušné pastely, čtvrtá barevná vrstva
+
+Night portraits, soft palette
+Noční portréty, jemná paleta
+
+Natural colour, fine grain
+Přirozené barvy, jemné zrno
+
+Clean daylight colour
+Čisté denní barvy
+
+Fuji greens, everyday snaps
+Zelené Fuji, běžné momentky
+
+Indoor speed, Fuji colour
+Citlivost na interiér, barvy Fuji
+
+Night snaps, bold grain
+Noční momentky, výrazné zrno
+
+Fast all-rounder, cool shadows
+Rychlý univerzál, chladné stíny
+
+Warm reds, holiday colour
+Teplé červené, dovolenkové barvy
+
+Saturated, punchy Agfa colour
+Syté, výrazné barvy Agfa
+
+Shot through the back: red-orange
+Exponováno zezadu: červenooranžová
+
+Rich colour, softer than the 50
+Bohaté barvy, měkčí než padesátka
+
+Neutral slide, balanced colour
+Neutrální dia, vyvážené barvy
+
+Fast slide, clean colour
+Rychlý diafilm, čisté barvy
+
+Fast slide, finer grain
+Rychlý diafilm, jemnější zrno
+
+Soft slide film for skin
+Měkký diafilm pro pleť
+
+Bright consumer slide
+Jasný spotřební diafilm
+
+Legendary fine grain, deep reds
+Legendárně jemné zrno, hluboké červené
+
+Magazine colour of the 70s
+Časopisecké barvy 70. let
+
+Faster Kodachrome, warm grain
+Rychlejší Kodachrome, teplé zrno
+
+Warm, gentle Ektachrome
+Teplý, jemný Ektachrome
+
+Very saturated Ektachrome
+Velmi sytý Ektachrome
+
+Everyday Kodak slide
+Všední diafilm Kodak
+
+Fast Kodak slide, more grain
+Rychlý diafilm Kodak, víc zrna
+
+Extra saturated Kodak slide
+Extra sytý diafilm Kodak
+
+Cool, crisp Agfa slide
+Chladný, svěží diafilm Agfa
+
+Slide in C-41: wild contrast
+Dia v C-41: divoký kontrast
+
+Cross-processed, yellow highlights
+Křížové vyvolání, žlutá světla
+
+Cross-process blues and yellows
+Křížové vyvolání, modrá a žlutá
+
+Ultra fine grain, smooth tones
+Ultrajemné zrno, hladké tóny
+
+Sharp, modern B&W
+Ostrý, moderní č/b
+
+Push-ready, grainy nights
+Připraven na push, zrnité noci
+
+Chromogenic B&W, smooth grain
+Chromogenní č/b, hladké zrno
+
+Infrared impression, white leaves
+Infračervený dojem, bílé listí
+
+Fine, sharp modern B&W
+Jemný, ostrý moderní č/b
+
+Smooth grain at 400
+Hladké zrno při 400
+
+Pushes into the dark
+Pushuje se do tmy
+
+Classic medium speed B&W
+Klasický č/b střední citlivosti
+
+Slow, super fine grain
+Pomalý, superjemné zrno
+
+Fast classic Ilford
+Rychlý klasický Ilford
+
+C-41 B&W, smooth tones
+Č/b C-41, hladké tóny
+
+Fine grain, deep blacks
+Jemné zrno, hluboké černé
+
+Fast and contrasty B&W
+Rychlý a kontrastní č/b
+
+Very fine, slow Agfa B&W
+Velmi jemný, pomalý Agfa č/b
+
+Classic Agfa B&W
+Klasický Agfa č/b
+
+Extended red, dark skies
+Rozšířená červená, tmavá obloha
+
+Soft tonal B&W
+Měkký tónový č/b
+
+Orthochromatic: reds go dark
+Ortochromatický: červená tmavne
+
+Infrared impression, bright leaves
+Infračervený dojem, světlé listí
+
+Portra 800 shot at 1600, pushed a stop
+Portra 800 na 1600, push o stupeň
+
+Portra 800 at 3200, pushed two stops
+Portra 800 na 3200, push o dva stupně
+
+Warm everyday Kodak, bright colour
+Teplý všední Kodak, jasné barvy
+
+Fuji's cheap and cheerful daylight film
+Levný a veselý denní film Fuji
+
+Fuji all-rounder, cool greens
+Univerzál Fuji, chladné zelené
+
+Clean modern slide, neutral colour
+Čistý moderní diafilm, neutrální barvy
+
+Cine daylight, finest grain
+Kino denní světlo, nejjemnější zrno
+
+Cine tungsten, night goes blue
+Kino žárovkové, noc zmodrá
+
+Cine daylight, soft movie colour
+Kino denní světlo, měkké filmové barvy
+
+Cine night film, tungsten blue
+Noční kinofilm, žárovková modř
+
+Kodak's new cine daylight stock
+Nový denní kinofilm Kodak

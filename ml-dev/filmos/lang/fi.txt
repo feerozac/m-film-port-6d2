@@ -1,0 +1,1361 @@
+# M-Film Canon in Finnish: each text of the film OS as its sources have it (the English), and under it
+# the translation. tools/i18n/pack.py builds the camera's file from this; tools/i18n/README.md says how.
+
+under a minute
+alle minuutti
+
+about %d min
+noin %d min
+
+about %d h %02d min
+noin %d h %02d min
+
+Jan
+tammi
+
+Feb
+helmi
+
+Mar
+maalis
+
+Apr
+huhti
+
+May
+touko
+
+Jun
+kesä
+
+Jul
+heinä
+
+Aug
+elo
+
+Sep
+syys
+
+Oct
+loka
+
+Nov
+marras
+
+Dec
+joulu
+
+D MMM YYYY
+D.M.YYYY
+
+DARKROOM
+PIMIÖ
+
+Darkroom
+Pimiö
+
+No rolls yet — finish one, rewind it, and it waits here.
+Ei vielä rullia — kuvaa yksi loppuun, kelaa se takaisin, niin se odottaa täällä.
+
+No rolls yet — finish one, and it waits here.
+Ei vielä rullia — kuvaa yksi loppuun, niin se odottaa täällä.
+
+%d roll to develop · %d frames · %s
+Kehitettävänä %d rulla · %d kuvaa · %s
+
+%d rolls to develop · %d frames · %s
+Kehitettävänä %d rullaa · %d kuvaa · %s
+
+Everything is developed · %d roll of prints
+Kaikki kehitetty · %d rulla vedoksia
+
+Everything is developed · %d rolls of prints
+Kaikki kehitetty · %d rullaa vedoksia
+
+Faster: Darkrooms on a computer
+Nopeammin: Darkrooms tietokoneella
+
+Faster: Darkrooms on a computer · mfilm.app
+Nopeammin: Darkrooms tietokoneella · mfilm.app
+
+Develop %d
+Kehitä %d
+
+Develop all
+Kehitä kaikki
+
+Unmark
+Poista merkintä
+
+Mark
+Merkitse
+
+Rewind roll
+Kelaa rulla takaisin
+
+Finish roll
+Lopeta rulla
+
+Prints
+Vedokset
+
+Delete
+Poista
+
+Develop again
+Kehitä uudelleen
+
+Back
+Takaisin
+
+Roll %03d rewound
+Rulla %03d kelattu takaisin
+
+Roll %03d finished
+Rulla %03d lopetettu
+
+Clearing its prints…
+Poistetaan vedoksia…
+
+Deleting…
+Poistetaan…
+
+No frames shot on it yet
+Siihen ei ole vielä kuvattu
+
+Still in the camera — rewind it first (SET)
+Yhä kamerassa — kelaa se ensin takaisin (SET)
+
+Still in the camera — finish it first (SET)
+Yhä kamerassa — lopeta se ensin (SET)
+
+Nothing to develop
+Ei mitään kehitettävää
+
+No rolls yet
+Ei vielä rullia
+
+Its prints could not all be cleared
+Kaikkia vedoksia ei voitu poistaa
+
+Not all of it could be deleted
+Kaikkea ei voitu poistaa
+
+Deleted
+Poistettu
+
+Roll %03d · %d frame · %s
+Rulla %03d · %d kuva · %s
+
+Roll %03d · %d frames · %s
+Rulla %03d · %d kuvaa · %s
+
+IN CAMERA
+KAMERASSA
+
+DEVELOPED
+KEHITETTY
+
+%d OF %d DEVELOPED
+%d / %d KEHITETTY
+
+TO DEVELOP
+KEHITETTÄVÄ
+
+Small
+Pieni
+
+Medium
+Keski
+
+Large
+Suuri
+
+Develop roll %03d again?
+Kehitetäänkö rulla %03d uudelleen?
+
+New prints of its %d frame, as set now, dated · %s · %s
+Uudet vedokset %d kuvasta, nykyisin asetuksin, päiväyksellä · %s · %s
+
+New prints of its %d frames, as set now, dated · %s · %s
+Uudet vedokset %d kuvasta, nykyisin asetuksin, päiväyksellä · %s · %s
+
+New prints of its %d frame, as set now · %s · %s
+Uudet vedokset %d kuvasta, nykyisin asetuksin · %s · %s
+
+New prints of its %d frames, as set now · %s · %s
+Uudet vedokset %d kuvasta, nykyisin asetuksin · %s · %s
+
+Size: %s
+Koko: %s
+
+Cancel
+Peruuta
+
+Rewind roll %03d?
+Kelataanko rulla %03d takaisin?
+
+Finish roll %03d?
+Lopetetaanko rulla %03d?
+
+%d frame stays unexposed. It then waits here to be developed.
+%d kuva jää valottamatta. Rulla odottaa sitten täällä kehitystä.
+
+%d frames stay unexposed. It then waits here to be developed.
+%d kuvaa jää valottamatta. Rulla odottaa sitten täällä kehitystä.
+
+It then waits here to be developed.
+Rulla odottaa sitten täällä kehitystä.
+
+Rewind
+Kelaa takaisin
+
+Finish
+Lopeta
+
+the screen's 720 × 480
+näytön 720 × 480
+
+a third of the sensor each way, zoom
+kolmannes kennosta kumpaankin suuntaan, zoom
+
+half the sensor each way, more zoom
+puolet kennosta kumpaankin suuntaan, enemmän zoomia
+
+The battery is low. Develop?
+Akku on vähissä. Kehitetäänkö?
+
+Continuous AF is on: the lens may hunt. Turn it off or set the lens to MF.
+Jatkuva AF päällä: objektiivi voi etsiä tarkennusta. Kytke pois tai aseta MF.
+
+Develop %d roll?
+Kehitetäänkö %d rulla?
+
+Develop %d rolls?
+Kehitetäänkö %d rullaa?
+
+%d frame · %s: %s · %s
+%d kuva · %s: %s · %s
+
+%d frames · %s: %s · %s
+%d kuvaa · %s: %s · %s
+
+Develop
+Kehitä
+
+Delete its prints?
+Poistetaanko sen vedokset?
+
+Delete roll %03d?
+Poistetaanko rulla %03d?
+
+Delete all of roll %03d?
+Poistetaanko koko rulla %03d?
+
+Its %d frame, prints and log. They can't come back.
+Sen %d kuva, vedokset ja loki. Niitä ei saa takaisin.
+
+Its %d frames, prints and log. They can't come back.
+Sen %d kuvaa, vedokset ja loki. Niitä ei saa takaisin.
+
+Prints only keeps the RAW files and the log.
+Vain vedokset säilyttää RAW-tiedostot ja lokin.
+
+Its JPEGs in DCIM go too.
+Myös sen JPEGit DCIM-kansiossa poistuvat.
+
+Prints only
+Vain vedokset
+
+Whole roll
+Koko rulla
+
+Keep
+Säilytä
+
+Not enough memory for the darkroom.
+Muisti ei riitä pimiölle.
+
+Shot rolls appear here once they are rewound.
+Kuvatut rullat näkyvät täällä, kun ne on kelattu takaisin.
+
+Shot rolls appear here once they are finished.
+Kuvatut rullat näkyvät täällä, kun ne on lopetettu.
+
+%s has left the shelf — the RAWs are still on the card
+%s ei ole enää hyllyssä — RAWit ovat yhä kortilla
+
+%s was shot as JPEG — set Image quality to RAW
+%s kuvattiin JPEGinä — aseta kuvanlaaduksi RAW
+
+%d frames were shot as JPEG — set Image quality to RAW
+%d kuvaa kuvattiin JPEGinä — aseta kuvanlaaduksi RAW
+
+%s isn't on the card — was it deleted?
+%s ei ole kortilla — poistettiinko se?
+
+No RAW file — shoot with Image quality RAW
+Ei RAW-tiedostoa — kuvaa kuvanlaadulla RAW
+
+Not enough memory
+Muisti ei riitä
+
+Frame %d: %s
+Kuva %d: %s
+
+Not enough memory to develop
+Muisti ei riitä kehitykseen
+
+Not enough memory for medium prints: small
+Muisti ei riitä keskikokoon: pieni
+
+Not enough memory for large prints: medium
+Muisti ei riitä suureen kokoon: keski
+
+Not enough memory for large prints: small
+Muisti ei riitä suureen kokoon: pieni
+
+Mixing the chemistry
+Kemikaaleja sekoitetaan
+
+Exposing the paper
+Paperia valotetaan
+
+Developer
+Kehite
+
+Fixer · wash
+Kiinnite · huuhtelu
+
+Enlarging
+Suurennetaan
+
+%d to go · %s
+%d jäljellä · %s
+
+DONE
+VALMIS
+
+%d roll
+%d rulla
+
+%d rolls
+%d rullaa
+
+%d print
+%d vedos
+
+%d prints
+%d vedosta
+
+%d frame could not be developed
+%d kuvaa ei voitu kehittää
+
+%d frames could not be developed
+%d kuvaa ei voitu kehittää
+
+ROLL %03d
+RULLA %03d
+
+Frame %d of %d
+Kuva %d / %d
+
+SMALL
+PIENI
+
+MEDIUM
+KESKI
+
+LARGE
+SUURI
+
+See the prints
+Katso vedokset
+
+Stop
+Pysäytä
+
+Any button: screen back
+Mikä tahansa painike: näyttö takaisin
+
+Dim the screen
+Himmennä näyttö
+
+Keep the camera on
+Pidä kamera päällä
+
+Stop developing?
+Pysäytetäänkö kehitys?
+
+The prints made so far are kept; the rest wait in the darkroom.
+Tehdyt vedokset säilyvät; loput odottavat pimiössä.
+
+Keep going
+Jatka
+
+PRINTS
+VEDOKSET
+
+No prints yet
+Ei vielä vedoksia
+
+Develop a roll in the darkroom and its prints show here.
+Kehitä rulla pimiössä, niin sen vedokset näkyvät täällä.
+
+DEVELOPED SMALL: NO ZOOM
+KEHITETTY PIENENÄ: EI ZOOMIA
+
+Frame %d was not developed
+Kuvaa %d ei kehitetty
+
+No contact sheet
+Ei kontaktiarkkia
+
+Develop the roll again to make it
+Kehitä rulla uudelleen tehdäksesi sen
+
+%s was shot as JPEG: set Image quality to RAW
+%s kuvattiin JPEGinä: aseta kuvanlaaduksi RAW
+
+%s isn't on the card
+%s ei ole kortilla
+
+No RAW file was logged for it
+Sille ei kirjattu RAW-tiedostoa
+
+%s · frame %d of %d
+%s · kuva %d / %d
+
+SET SHEET   %s HIDE
+SET ARKKI   %s PIILOTA
+
+ARROWS MOVE   SET OUT
+NUOLET SIIRRÄ   SET POIS
+
+SET OPEN   WHEEL ROLLS
+SET AVAA   KIEKKO RULLAT
+
+WHEEL ZOOM   SET SHEET
+KIEKKO ZOOM   SET ARKKI
+
+can't read the file
+tiedostoa ei voi lukea
+
+not a CR2 file
+ei CR2-tiedosto
+
+no RAW in this file
+tiedostossa ei ole RAWia
+
+can't read the RAW
+RAWia ei voi lukea
+
+sRAW / mRAW: shoot full RAW
+sRAW / mRAW: kuvaa täysi RAW
+
+can't open the RAW file
+RAW-tiedostoa ei voi avata
+
+no colour table for this film on the card
+kortilla ei ole tämän filmin väritaulukkoa
+
+can't write the print
+vedosta ei voi tallentaa
+
+Soft warm skin, gentle highlights
+Pehmeä lämmin iho, lempeät valot
+
+Tungsten cine film, night goes blue
+Keinovalon elokuvafilmi, yö sinertää
+
+Punchy colour, ultra fine grain
+Iskevät värit, erittäin hieno rae
+
+Golden hour, all day long
+Kultainen tunti koko päivän
+
+Green shadows, everyday snaps
+Vihreät varjot, arjen kuvat
+
+Vivid slide film, hard contrast
+Eloisa diafilmi, kova kontrasti
+
+Classic B&W, forgiving latitude
+Klassinen mv, anteeksiantava
+
+Gritty contrast, street classic
+Karhea kontrasti, katuklassikko
+
+COLOUR
+VÄRI
+
+SLIDE
+DIA
+
+B&W
+MV
+
+CINE
+ELOKUVA
+
+This camera's M·FILM has no darkroom of its own,
+Tämän kameran M·FILMissä ei ole omaa pimiötä,
+
+to leave the camera the memory it needs.
+jotta kameralle jää sen tarvitsema muisti.
+
+Your rolls are on the card, every frame in RAW:
+Rullasi ovat kortilla, jokainen kuva RAWina:
+
+develop them with Darkrooms on a computer.
+kehitä ne Darkroomsilla tietokoneella.
+
+No film
+Ei filmiä
+
+Load a roll to start shooting
+Lataa rulla ja aloita kuvaus
+
+%d shot · %d left
+%d kuvattu · %d jäljellä
+
+End of roll · rewind to load
+Rulla loppu · kelaa takaisin
+
+End of roll · ready to develop
+Rulla loppu · valmis kehitettäväksi
+
+HOME
+KOTI
+
+Select
+Valitse
+
+Open
+Avaa
+
+Settings
+Asetukset
+
+Camera
+Kamera
+
+Classic
+Klassinen
+
+Minimal
+Minimaali
+
+Rangefinder
+Etäisyysmittari
+
+Clean
+Puhdas
+
+Off
+Pois
+
+Load film
+Lataa filmi
+
+Choose a stock and start shooting
+Valitse filmi ja kuvaa
+
+%s · %d of %d
+%s · %d / %d
+
+%d left · the last frames · rewind the roll
+%d jäljellä · viimeiset · kelaa
+
+%d left · the last frames · finish the roll
+%d jäljellä · viimeiset · lopeta
+
+Rewind roll %03d
+Kelaa rulla %03d
+
+Develop roll %03d
+Kehitä rulla %03d
+
+%s · all %d frames shot
+%s · kaikki %d kuvattu
+
+Load a new film
+Lataa uusi filmi
+
+Change film
+Vaihda filmi
+
+This roll waits in the darkroom
+Tämä rulla odottaa pimiössä
+
+Rewinds this roll first
+Kelaa ensin tämän rullan
+
+Finishes this roll first
+Lopettaa ensin tämän rullan
+
+Develop your rolls · your prints
+Kehitä rullat · vedoksesi
+
+%s viewfinder · %s prints · %s
+%s etsin · %s vedos · %s
+
+Realistic
+Realistinen
+
+Basic
+Perus
+
+Dial in Av
+Kiekko Av:ssa
+
+Up / Down
+Ylös / Alas
+
+Menu only
+Vain valikko
+
+When no film
+Kun ei filmiä
+
+Always
+Aina
+
+Free
+Vapaa
+
+Locked
+Lukittu
+
+Auto
+Auto
+
+Normal
+Normaali
+
+Upside down
+Ylösalaisin
+
+Mirrored
+Peilattu
+
+Viewfinder
+Etsin
+
+What shows over LiveView while you shoot.
+Mitä LiveView'n päällä näkyy kuvatessa.
+
+Exposure simulation
+Valotuksen simulointi
+
+On: LiveView shows the exposure you'll get. Off: bright, to focus a manual lens.
+Päällä: LiveView näyttää saatavan valotuksen. Pois: kirkas, käsitarkennukseen.
+
+Print size
+Vedoskoko
+
+How big the darkroom develops. Bigger prints zoom in further and take longer.
+Kuinka suurena pimiö kehittää. Suuremmat zoomaavat pidemmälle ja vievät kauemmin.
+
+Date stamp
+Päiväysleima
+
+The day it was shot in the corner of each print, like a compact's data back.
+Kuvauspäivä jokaisen vedoksen kulmaan, kuin pokkarin päiväystaustalla.
+
+Film mode
+Filmitila
+
+Basic: a finished roll goes straight to the darkroom. Realistic: rewind it first.
+Perus: valmis rulla menee suoraan pimiöön. Realistinen: kelaa ensin.
+
+Film ISO
+Filmin ISO
+
+Locked: the ISO stays at the film's while a roll is in. Free: turn it as you like.
+Lukittu: ISO pysyy filmin arvossa rullan ollessa sisällä. Vapaa: säädä vapaasti.
+
+Flash
+Salama
+
+On: a flash that is raised, or on the hot shoe, fires. Off: it never does.
+Päällä: nostettu tai kengässä oleva salama välähtää. Pois: ei koskaan.
+
+Manual lens
+Manuaaliobjektiivi
+
+The aperture of an adapted lens, which the camera can't read.
+Sovittimella liitetyn objektiivin aukko, jota kamera ei lue.
+
+Advanced
+Lisäasetukset
+
+LEDs, wind lever, start up, screen colour, the debug log.
+LEDit, vetovipu, käynnistys, näytön väri, vianetsintäloki.
+
+Canon menu
+Canon-valikko
+
+Leave and open the camera's own menu (format card, RAW...).
+Poistu ja avaa kameran oma valikko (kortin alustus, RAW...).
+
+About
+Tietoja
+
+M·FILM by HNGSeries · Barlow typeface by Jeremy Tribby (SIL OFL)
+M·FILM: HNGSeries · Barlow-kirjasin: Jeremy Tribby (SIL OFL)
+
+Support M·FILM
+Tue M·FILMiä
+
+Scan the code with your phone to buy the developer a coffee.
+Skannaa koodi puhelimella ja tarjoa kehittäjälle kahvi.
+
+Language
+Kieli
+
+Auto: the language of the camera's own menu, where M·FILM has it.
+Auto: kameran oman valikon kieli, jos M·FILMissä on se.
+
+Lens
+Objektiivi
+
+Adapted manual lenses report no aperture: set it here.
+Sovitetut manuaaliobjektiivit eivät kerro aukkoa: aseta se tässä.
+
+Aperture
+Aukko
+
+The f-stop on the lens ring. Shown in the HUD, logged for the lab.
+Objektiivin renkaan aukkoarvo. Näkyy HUDissa, kirjataan labraa varten.
+
+Widest aperture
+Suurin aukko
+
+Your manual lens' widest f-stop: the ring stops there.
+Manuaaliobjektiivisi suurin aukko: rengas pysähtyy siihen.
+
+Aperture control
+Aukon ohjaus
+
+How to turn the aperture ring in LiveView.
+Miten aukkorengasta käännetään LiveView'ssa.
+
+LEDs on half-press
+LEDit puolipainalla
+
+Like a real SLR: the readout lights while metering, and when you turn a dial.
+Kuin oikeassa järjestelmäkamerassa: näyttö syttyy mitatessa ja kiekkoa käännettäessä.
+
+Focusing screen
+Tähyslasi
+
+A split-image circle, or the rangefinder's patch (decoration only).
+Jakokuvaympyrä tai etäisyysmittarin kenttä (vain koriste).
+
+Wind lever
+Vetovipu
+
+After each frame the viewfinder asks for SET, to wind on.
+Jokaisen kuvan jälkeen etsin pyytää SET-painallusta filmin siirtoon.
+
+Battery in the viewfinder
+Akku etsimessä
+
+A small battery beside the readout.
+Pieni akku lukeman vieressä.
+
+Start screen
+Aloitusnäyttö
+
+The film shelf when the camera turns on.
+Filmihylly, kun kamera käynnistyy.
+
+Boot animation
+Käynnistysanimaatio
+
+The aperture opening on the name at power on.
+Nimen päällä avautuva aukko käynnistyessä.
+
+Page fade
+Sivun häivytys
+
+A short fade between the shelf, the darkroom and the prints. Off: they change at once.
+Lyhyt häivytys hyllyn, pimiön ja vedosten välillä. Pois: vaihto heti.
+
+Hide Canon's graphics
+Piilota Canonin grafiikka
+
+Canon's exposure scale and icons stay off the viewfinder. Its focus frame goes too.
+Canonin valotusasteikko ja kuvakkeet pysyvät pois etsimestä. Samoin tarkennuskehys.
+
+Screen colour
+Näytön väri
+
+Match these colours to what you see around you.
+Sovita nämä värit siihen, mitä näet ympärilläsi.
+
+Screen orientation
+Näytön suunta
+
+Auto follows the hinge. Set one if the screen shows the wrong way round.
+Auto seuraa saranaa. Valitse, jos näyttö on väärin päin.
+
+PLAY shows prints only
+PLAY näyttää vain vedokset
+
+Canon's playback would show frames the darkroom hasn't developed.
+Canonin toisto näyttäisi kuvia, joita pimiö ei ole kehittänyt.
+
+Re-apply film settings
+Käytä filmiasetuksia uudelleen
+
+After changing picture style, white balance or ISO by hand.
+Kun kuvatyyliä, valkotasapainoa tai ISOa on muutettu käsin.
+
+Debug log
+Vianetsintäloki
+
+Writes ML/FILMROLL.LOG for troubleshooting.
+Kirjoittaa ML/FILMROLL.LOG-tiedoston vianetsintään.
+
+Conversion
+Muunnos
+
+How colours are sent to the screen. Canon's way suits the EOS M.
+Miten värit lähetetään näytölle. Canonin tapa sopii EOS M:lle.
+
+Colour
+Väri
+
+Less or more saturated.
+Vähemmän tai enemmän kylläinen.
+
+Warmth
+Lämpö
+
+Towards blue or towards amber, white included.
+Kohti sinistä tai meripihkaa, myös valkoinen.
+
+Brightness
+Kirkkaus
+
+Deeper or lighter mid tones; black and white stay.
+Tummemmat tai vaaleammat keskisävyt; musta ja valkoinen pysyvät.
+
+Reset
+Palauta
+
+Back to the colours as designed.
+Takaisin suunniteltuihin väreihin.
+
+The viewfinder, the prints, the film mode
+Etsin, vedokset, filmitila
+
+Aperture for adapted lenses
+Aukko sovitetuille objektiiveille
+
+The details, and what you set once
+Yksityiskohdat ja kerran asetettavat
+
+Live: the whole film OS changes as you go
+Live: koko filmi-OS muuttuu heti
+
+SETTINGS
+ASETUKSET
+
+Change
+Vaihda
+
+Toggle
+Päälle/pois
+
+Adjust
+Säädä
+
+Screen colour as designed
+Näytön väri suunnitellusti
+
+Film settings go in when you return to the camera
+Filmiasetukset otetaan käyttöön palatessa kameraan
+
+No film loaded
+Ei filmiä ladattuna
+
+An SLR finder: LEDs and a needle
+SLR-etsin: LEDit ja neula
+
+A small readout in the corner
+Pieni lukema kulmassa
+
+Bright frame lines and a needle
+Kirkkaat kehykset ja neula
+
+The count after a shot, no more
+Vain laskuri kuvan jälkeen
+
+Canon's own screen only
+Vain Canonin oma näyttö
+
+LiveView bright, to focus by
+Kirkas LiveView tarkennukseen
+
+Nothing over the picture
+Ei mitään kuvan päällä
+
+LEDs light on half-press
+LEDit syttyvät puolipainalla
+
+LEDs always lit
+LEDit palavat aina
+
+LIVEVIEW PREVIEW
+LIVEVIEW-ESIKATSELU
+
+720 × 480, the screen's
+näytön 720 × 480
+
+A third of the sensor each way
+Kolmannes kennosta suuntaansa
+
+Half the sensor each way
+Puolet kennosta suuntaansa
+
+The quickest. No zoom.
+Nopein. Ei zoomia.
+
+About 2 MP from 18. Zooms in.
+Noin 2 MP 18:sta. Zoomaa.
+
+About 4.5 MP from 18. Slowest.
+Noin 4,5 MP 18:sta. Hitain.
+
+PRINT SIZE
+VEDOSKOKO
+
+The day, on every print
+Päivä jokaisessa vedoksessa
+
+No date on the prints
+Ei päiväystä vedoksissa
+
+DATE STAMP
+PÄIVÄYSLEIMA
+
+Rewind the roll, as on a film
+Kelaa rulla takaisin kuten
+
+Shoot the roll, develop it.
+Kuvaa rulla, kehitä se.
+
+camera, before it is developed.
+filmikamerassa, ja kehitä se.
+
+Nothing to rewind.
+Ei mitään kelattavaa.
+
+FILM MODE
+FILMITILA
+
+LOCKED
+LUKITTU
+
+FREE
+VAPAA
+
+A film has one speed: turn
+Filmillä on yksi herkkyys:
+
+Loading a roll sets the film's ISO;
+Lataus asettaa filmin ISOn;
+
+the dial and it comes back.
+käännä kiekkoa, se palaa.
+
+the dial changes it after that.
+sen jälkeen kiekko muuttaa sitä.
+
+FILM ISO
+FILMIN ISO
+
+WIDEST THE LENS OPENS
+OBJEKTIIVIN SUURIN AUKKO
+
+SET ON THE RING
+ASETETTU RENKAASTA
+
+APERTURE
+AUKKO
+
+TEST CHART
+TESTIKUVA
+
+Thank you
+Kiitos
+
+for shooting film with M·FILM
+että kuvaat filmille M·FILMillä
+
+SUPPORT
+TUKI
+
+ABOUT
+TIETOJA
+
+Film OS for the %s
+Filmi-OS: %s
+
+VERSION %s · %s
+VERSIO %s · %s
+
+Manual
+Manuaali
+
+Scan the code
+Skannaa koodi
+
+ROLL
+RULLA
+
+FRAMES
+KUVAT
+
+NO ROLL
+EI RULLAA
+
+The camera is empty
+Kamera on tyhjä
+
+Load a roll from the film shelf.
+Lataa rulla filmihyllystä.
+
+%s · ISO %d · %d exposures
+%s · ISO %d · %d kuvaa
+
+Loaded %s
+Ladattu %s
+
+LAST FRAMES
+VIIMEISET KUVAT
+
+Nothing shot yet — the roll is fresh.
+Mitään ei ole vielä kuvattu — rulla on uusi.
+
+Rewinding…
+Kelataan…
+
+%d frames stay unexposed. Develop it now, or load a new roll first.
+%d kuvaa jää valottamatta. Kehitä nyt tai lataa ensin uusi rulla.
+
+Roll %03d is finished
+Rulla %03d on lopetettu
+
+Rewind it, then develop it now or load a new roll first.
+Kelaa se takaisin, ja kehitä nyt tai lataa ensin uusi rulla.
+
+Develop it now, or load a new roll first.
+Kehitä nyt tai lataa ensin uusi rulla.
+
+Develop now
+Kehitä nyt
+
+New roll
+Uusi rulla
+
+Not now
+Ei nyt
+
+No sample for this film
+Tälle filmille ei ole esimerkkiä
+
+SAMPLE
+ESIMERKKI
+
+SET LOAD   PLAY BACK
+SET LATAA   PLAY TAKAISIN
+
+Favorites are full (%d): unstar one first
+Suosikit ovat täynnä (%d): poista ensin tähti
+
+%s starred (%d of %d)
+%s tähditetty (%d / %d)
+
+%s unstarred
+%s ei tähditetty
+
+FILM
+FILMI
+
+PROCESS
+PROSESSI
+
+EXP
+KUV
+
+FAVORITES
+SUOSIKIT
+
+RECENT
+VIIMEISIMMÄT
+
+Film
+Filmi
+
+Shelf
+Hylly
+
+Exposures
+Kuvat
+
+Rewind & load
+Kelaa & lataa
+
+Finish & load
+Lopeta & lataa
+
+Load
+Lataa
+
+Star
+Tähti
+
+Sample
+Esimerkki
+
+%d of %d frames on %s are still unexposed. They will be lost.
+%d / %d kuvaa rullalla %s on valottamatta. Ne menetetään.
+
+Rewind and load
+Kelaa ja lataa
+
+Finish and load
+Lopeta ja lataa
+
+Keep shooting
+Jatka kuvaamista
+
+Loaded
+Ladattu
+
+%s  ·  %d exposures
+%s  ·  %d kuvaa
+
+%s  END OF ROLL
+%s  RULLA LOPPU
+
+HOLD
+PIDÄ
+
+M-Film's own cine look, cool shadows
+M-Filmin oma elokuvalook, viileät varjot
+
+Fine grain, natural skin tones
+Hieno rae, luonnolliset ihonsävyt
+
+Low light portraits, warm grain
+Muotokuvat hämärässä, lämmin rae
+
+Natural colour, soft contrast
+Luonnolliset värit, pehmeä kontrasti
+
+Vivid colour for portraits
+Eloisat värit muotokuviin
+
+Neutral skin, quiet colour
+Neutraali iho, hillityt värit
+
+More colour, same skin tones
+Enemmän väriä, samat ihonsävyt
+
+Ultra colour, punchy everyday
+Ultraväri, iskevä arkifilmi
+
+Bright consumer colour
+Kirkkaat kuluttajavärit
+
+Everyday colour, more speed
+Arjen värit, enemmän nopeutta
+
+Crisp colour, cool and clean
+Raikkaat värit, viileät ja puhtaat
+
+Airy pastels, fourth colour layer
+Ilmavat pastellit, neljäs värikerros
+
+Night portraits, soft palette
+Yön muotokuvat, pehmeä paletti
+
+Natural colour, fine grain
+Luonnolliset värit, hieno rae
+
+Clean daylight colour
+Puhtaat päivänvalovärit
+
+Fuji greens, everyday snaps
+Fujin vihreät, arjen kuvat
+
+Indoor speed, Fuji colour
+Sisänopeutta, Fujin värit
+
+Night snaps, bold grain
+Yökuvat, rohkea rae
+
+Fast all-rounder, cool shadows
+Nopea yleisfilmi, viileät varjot
+
+Warm reds, holiday colour
+Lämpimät punaiset, lomavärit
+
+Saturated, punchy Agfa colour
+Kylläiset, iskevät Agfa-värit
+
+Shot through the back: red-orange
+Kuvattu takaa: punaoranssi
+
+Rich colour, softer than the 50
+Täyteläiset värit, pehmeämpi kuin 50
+
+Neutral slide, balanced colour
+Neutraali dia, tasapainoiset värit
+
+Fast slide, clean colour
+Nopea dia, puhtaat värit
+
+Fast slide, finer grain
+Nopea dia, hienompi rae
+
+Soft slide film for skin
+Pehmeä diafilmi iholle
+
+Bright consumer slide
+Kirkas kuluttajadia
+
+Legendary fine grain, deep reds
+Legendaarisen hieno rae, syvät punaiset
+
+Magazine colour of the 70s
+70-luvun aikakauslehtivärit
+
+Faster Kodachrome, warm grain
+Nopeampi Kodachrome, lämmin rae
+
+Warm, gentle Ektachrome
+Lämmin, lempeä Ektachrome
+
+Very saturated Ektachrome
+Erittäin kylläinen Ektachrome
+
+Everyday Kodak slide
+Arjen Kodak-dia
+
+Fast Kodak slide, more grain
+Nopea Kodak-dia, enemmän raetta
+
+Extra saturated Kodak slide
+Erityisen kylläinen Kodak-dia
+
+Cool, crisp Agfa slide
+Viileä, raikas Agfa-dia
+
+Slide in C-41: wild contrast
+Dia C-41:ssä: villi kontrasti
+
+Cross-processed, yellow highlights
+Ristikehitetty, keltaiset valot
+
+Cross-process blues and yellows
+Ristikehitys, siniset ja keltaiset
+
+Ultra fine grain, smooth tones
+Erittäin hieno rae, pehmeät sävyt
+
+Sharp, modern B&W
+Terävä, moderni mv
+
+Push-ready, grainy nights
+Valmis pushiin, rakeiset yöt
+
+Chromogenic B&W, smooth grain
+Kromogeeninen mv, pehmeä rae
+
+Infrared impression, white leaves
+Infrapunavaikutelma, valkoiset lehdet
+
+Fine, sharp modern B&W
+Hieno, terävä moderni mv
+
+Smooth grain at 400
+Pehmeä rae ISO 400:lla
+
+Pushes into the dark
+Pushautuu pimeään
+
+Classic medium speed B&W
+Klassinen keskinopea mv
+
+Slow, super fine grain
+Hidas, superhieno rae
+
+Fast classic Ilford
+Nopea klassinen Ilford
+
+C-41 B&W, smooth tones
+C-41-mv, pehmeät sävyt
+
+Fine grain, deep blacks
+Hieno rae, syvät mustat
+
+Fast and contrasty B&W
+Nopea ja kontrastinen mv
+
+Very fine, slow Agfa B&W
+Erittäin hieno, hidas Agfa-mv
+
+Classic Agfa B&W
+Klassinen Agfa-mv
+
+Extended red, dark skies
+Laajennettu puna, tummat taivaat
+
+Soft tonal B&W
+Pehmeäsävyinen mv
+
+Orthochromatic: reds go dark
+Ortokromaattinen: punainen tummuu
+
+Infrared impression, bright leaves
+Infrapunavaikutelma, vaaleat lehdet
+
+Portra 800 shot at 1600, pushed a stop
+Portra 800 kuvattuna 1600:lla, push yksi aukko
+
+Portra 800 at 3200, pushed two stops
+Portra 800 3200:lla, push kaksi aukkoa
+
+Warm everyday Kodak, bright colour
+Lämmin arjen Kodak, kirkkaat värit
+
+Fuji's cheap and cheerful daylight film
+Fujin edullinen ja iloinen päivänvalofilmi
+
+Fuji all-rounder, cool greens
+Fujin yleisfilmi, viileät vihreät
+
+Clean modern slide, neutral colour
+Puhdas moderni dia, neutraalit värit
+
+Cine daylight, finest grain
+Elokuvan päivänvalo, hienoin rae
+
+Cine tungsten, night goes blue
+Elokuvan keinovalo, yö sinertää
+
+Cine daylight, soft movie colour
+Elokuvan päivänvalo, pehmeät värit
+
+Cine night film, tungsten blue
+Elokuvan yöfilmi, keinovalon sini
+
+Kodak's new cine daylight stock
+Kodakin uusi päivänvalo-elokuvafilmi

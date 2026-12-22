@@ -1,0 +1,1361 @@
+# M-Film Canon in Korean: each text of the film OS as its sources have it (the English), and under it
+# the translation. tools/i18n/pack.py builds the camera's file from this; tools/i18n/README.md says how.
+
+under a minute
+1분 미만
+
+about %d min
+약 %d분
+
+about %d h %02d min
+약 %d시간 %02d분
+
+Jan
+1월
+
+Feb
+2월
+
+Mar
+3월
+
+Apr
+4월
+
+May
+5월
+
+Jun
+6월
+
+Jul
+7월
+
+Aug
+8월
+
+Sep
+9월
+
+Oct
+10월
+
+Nov
+11월
+
+Dec
+12월
+
+D MMM YYYY
+YYYY. M. D.
+
+DARKROOM
+암실
+
+Darkroom
+암실
+
+No rolls yet — finish one, rewind it, and it waits here.
+아직 롤이 없습니다 — 다 찍고 되감으면 여기서 기다립니다.
+
+No rolls yet — finish one, and it waits here.
+아직 롤이 없습니다 — 다 찍으면 여기서 기다립니다.
+
+%d roll to develop · %d frames · %s
+현상할 롤 %d개 · %d컷 · %s
+
+%d rolls to develop · %d frames · %s
+현상할 롤 %d개 · %d컷 · %s
+
+Everything is developed · %d roll of prints
+모두 현상됨 · 사진 롤 %d개
+
+Everything is developed · %d rolls of prints
+모두 현상됨 · 사진 롤 %d개
+
+Faster: Darkrooms on a computer
+더 빠르게: 컴퓨터의 Darkrooms
+
+Faster: Darkrooms on a computer · mfilm.app
+더 빠르게: 컴퓨터의 Darkrooms · mfilm.app
+
+Develop %d
+%d개 현상
+
+Develop all
+모두 현상
+
+Unmark
+선택 해제
+
+Mark
+선택
+
+Rewind roll
+롤 되감기
+
+Finish roll
+롤 마치기
+
+Prints
+사진
+
+Delete
+삭제
+
+Develop again
+다시 현상
+
+Back
+뒤로
+
+Roll %03d rewound
+롤 %03d 되감음
+
+Roll %03d finished
+롤 %03d 마침
+
+Clearing its prints…
+사진 지우는 중…
+
+Deleting…
+삭제 중…
+
+No frames shot on it yet
+아직 찍은 컷이 없습니다
+
+Still in the camera — rewind it first (SET)
+아직 카메라 안에 있습니다 — 먼저 되감으세요 (SET)
+
+Still in the camera — finish it first (SET)
+아직 카메라 안에 있습니다 — 먼저 마치세요 (SET)
+
+Nothing to develop
+현상할 것이 없습니다
+
+No rolls yet
+아직 롤이 없습니다
+
+Its prints could not all be cleared
+일부 사진을 지우지 못했습니다
+
+Not all of it could be deleted
+일부를 삭제하지 못했습니다
+
+Deleted
+삭제됨
+
+Roll %03d · %d frame · %s
+롤 %03d · %d컷 · %s
+
+Roll %03d · %d frames · %s
+롤 %03d · %d컷 · %s
+
+IN CAMERA
+카메라 안
+
+DEVELOPED
+현상 완료
+
+%d OF %d DEVELOPED
+%d / %d 현상됨
+
+TO DEVELOP
+현상 대기
+
+Small
+소
+
+Medium
+중
+
+Large
+대
+
+Develop roll %03d again?
+롤 %03d 다시 현상할까요?
+
+New prints of its %d frame, as set now, dated · %s · %s
+%d컷을 지금 설정으로 새로 인화, 날짜 포함 · %s · %s
+
+New prints of its %d frames, as set now, dated · %s · %s
+%d컷을 지금 설정으로 새로 인화, 날짜 포함 · %s · %s
+
+New prints of its %d frame, as set now · %s · %s
+%d컷을 지금 설정으로 새로 인화 · %s · %s
+
+New prints of its %d frames, as set now · %s · %s
+%d컷을 지금 설정으로 새로 인화 · %s · %s
+
+Size: %s
+크기: %s
+
+Cancel
+취소
+
+Rewind roll %03d?
+롤 %03d 되감을까요?
+
+Finish roll %03d?
+롤 %03d 마칠까요?
+
+%d frame stays unexposed. It then waits here to be developed.
+%d컷이 노출되지 않은 채 남습니다. 롤은 여기서 현상을 기다립니다.
+
+%d frames stay unexposed. It then waits here to be developed.
+%d컷이 노출되지 않은 채 남습니다. 롤은 여기서 현상을 기다립니다.
+
+It then waits here to be developed.
+롤은 여기서 현상을 기다립니다.
+
+Rewind
+되감기
+
+Finish
+마치기
+
+the screen's 720 × 480
+화면 크기 720 × 480
+
+a third of the sensor each way, zoom
+센서 각 변의 1/3, 확대 가능
+
+half the sensor each way, more zoom
+센서 각 변의 1/2, 더 확대
+
+The battery is low. Develop?
+배터리가 부족합니다. 현상할까요?
+
+Continuous AF is on: the lens may hunt. Turn it off or set the lens to MF.
+연속 AF가 켜져 있어 렌즈가 초점을 계속 찾을 수 있습니다. 끄거나 렌즈를 MF로 두세요.
+
+Develop %d roll?
+롤 %d개를 현상할까요?
+
+Develop %d rolls?
+롤 %d개를 현상할까요?
+
+%d frame · %s: %s · %s
+%d컷 · %s: %s · %s
+
+%d frames · %s: %s · %s
+%d컷 · %s: %s · %s
+
+Develop
+현상
+
+Delete its prints?
+사진을 삭제할까요?
+
+Delete roll %03d?
+롤 %03d 삭제할까요?
+
+Delete all of roll %03d?
+롤 %03d 전체를 삭제할까요?
+
+Its %d frame, prints and log. They can't come back.
+%d컷, 사진, 기록. 되돌릴 수 없습니다.
+
+Its %d frames, prints and log. They can't come back.
+%d컷, 사진, 기록. 되돌릴 수 없습니다.
+
+Prints only keeps the RAW files and the log.
+사진만: RAW 파일과 기록은 남습니다.
+
+Its JPEGs in DCIM go too.
+DCIM의 JPEG도 지워집니다.
+
+Prints only
+사진만
+
+Whole roll
+롤 전체
+
+Keep
+유지
+
+Not enough memory for the darkroom.
+암실에 쓸 메모리가 부족합니다.
+
+Shot rolls appear here once they are rewound.
+다 찍은 롤은 되감으면 여기에 나타납니다.
+
+Shot rolls appear here once they are finished.
+다 찍은 롤은 마치면 여기에 나타납니다.
+
+%s has left the shelf — the RAWs are still on the card
+%s: 선반에 없습니다 — RAW는 카드에 남아 있습니다
+
+%s was shot as JPEG — set Image quality to RAW
+%s: JPEG로 촬영됨 — 화질을 RAW로 설정하세요
+
+%d frames were shot as JPEG — set Image quality to RAW
+%d컷이 JPEG로 촬영됨 — 화질을 RAW로 설정하세요
+
+%s isn't on the card — was it deleted?
+%s: 카드에 없습니다 — 삭제했나요?
+
+No RAW file — shoot with Image quality RAW
+RAW 파일 없음 — 화질 RAW로 촬영하세요
+
+Not enough memory
+메모리 부족
+
+Frame %d: %s
+%d번 컷: %s
+
+Not enough memory to develop
+현상할 메모리가 부족합니다
+
+Not enough memory for medium prints: small
+중간 사진에 메모리 부족: 소
+
+Not enough memory for large prints: medium
+큰 사진에 메모리 부족: 중
+
+Not enough memory for large prints: small
+큰 사진에 메모리 부족: 소
+
+Mixing the chemistry
+약품 섞는 중
+
+Exposing the paper
+인화지 노광 중
+
+Developer
+현상액
+
+Fixer · wash
+정착 · 수세
+
+Enlarging
+확대 중
+
+%d to go · %s
+%d 남음 · %s
+
+DONE
+완료
+
+%d roll
+롤 %d개
+
+%d rolls
+롤 %d개
+
+%d print
+사진 %d장
+
+%d prints
+사진 %d장
+
+%d frame could not be developed
+%d컷을 현상하지 못했습니다
+
+%d frames could not be developed
+%d컷을 현상하지 못했습니다
+
+ROLL %03d
+롤 %03d
+
+Frame %d of %d
+컷 %d/%d
+
+SMALL
+소
+
+MEDIUM
+중
+
+LARGE
+대
+
+See the prints
+사진 보기
+
+Stop
+중지
+
+Any button: screen back
+아무 버튼: 화면 켜기
+
+Dim the screen
+화면 어둡게
+
+Keep the camera on
+카메라 켜 두기
+
+Stop developing?
+현상을 멈출까요?
+
+The prints made so far are kept; the rest wait in the darkroom.
+만든 사진은 남고, 나머지는 암실에서 기다립니다.
+
+Keep going
+계속
+
+PRINTS
+사진
+
+No prints yet
+아직 사진이 없습니다
+
+Develop a roll in the darkroom and its prints show here.
+암실에서 롤을 현상하면 여기에 사진이 나타납니다.
+
+DEVELOPED SMALL: NO ZOOM
+소로 현상됨: 확대 불가
+
+Frame %d was not developed
+%d번 컷은 현상되지 않았습니다
+
+No contact sheet
+밀착 인화 없음
+
+Develop the roll again to make it
+만들려면 롤을 다시 현상하세요
+
+%s was shot as JPEG: set Image quality to RAW
+%s JPEG 촬영: 화질을 RAW로 설정하세요
+
+%s isn't on the card
+%s: 카드에 없습니다
+
+No RAW file was logged for it
+기록된 RAW 파일이 없습니다
+
+%s · frame %d of %d
+%s · %d / %d컷
+
+SET SHEET   %s HIDE
+SET 밀착   %s 숨기기
+
+ARROWS MOVE   SET OUT
+화살표 이동   SET 나가기
+
+SET OPEN   WHEEL ROLLS
+SET 열기   다이얼 롤
+
+WHEEL ZOOM   SET SHEET
+다이얼 확대   SET 밀착
+
+can't read the file
+파일을 읽을 수 없습니다
+
+not a CR2 file
+CR2 파일이 아닙니다
+
+no RAW in this file
+이 파일에 RAW가 없습니다
+
+can't read the RAW
+RAW를 읽을 수 없습니다
+
+sRAW / mRAW: shoot full RAW
+sRAW / mRAW: 일반 RAW로 촬영하세요
+
+can't open the RAW file
+RAW 파일을 열 수 없습니다
+
+no colour table for this film on the card
+카드에 이 필름의 색상표가 없습니다
+
+can't write the print
+사진을 저장할 수 없습니다
+
+Soft warm skin, gentle highlights
+부드럽고 따뜻한 피부, 은은한 하이라이트
+
+Tungsten cine film, night goes blue
+텅스텐 시네 필름, 밤이 푸르게
+
+Punchy colour, ultra fine grain
+강렬한 색, 초미립자
+
+Golden hour, all day long
+하루 종일 골든아워
+
+Green shadows, everyday snaps
+녹색 그림자, 일상 스냅
+
+Vivid slide film, hard contrast
+선명한 슬라이드, 강한 콘트라스트
+
+Classic B&W, forgiving latitude
+클래식 흑백, 넉넉한 관용도
+
+Gritty contrast, street classic
+거친 콘트라스트, 거리 사진의 고전
+
+COLOUR
+컬러
+
+SLIDE
+슬라이드
+
+B&W
+흑백
+
+CINE
+시네
+
+This camera's M·FILM has no darkroom of its own,
+이 카메라의 M·FILM에는 암실이 없습니다.
+
+to leave the camera the memory it needs.
+카메라에 필요한 메모리를 남기기 위해서입니다.
+
+Your rolls are on the card, every frame in RAW:
+롤은 카드에 있고, 모든 컷이 RAW입니다.
+
+develop them with Darkrooms on a computer.
+컴퓨터의 Darkrooms로 현상하세요.
+
+No film
+필름 없음
+
+Load a roll to start shooting
+롤을 장전하고 촬영을 시작하세요
+
+%d shot · %d left
+%d컷 촬영 · %d컷 남음
+
+End of roll · rewind to load
+롤 끝 · 되감고 새로 장전
+
+End of roll · ready to develop
+롤 끝 · 현상 준비됨
+
+HOME
+홈
+
+Select
+선택
+
+Open
+열기
+
+Settings
+설정
+
+Camera
+카메라
+
+Classic
+클래식
+
+Minimal
+미니멀
+
+Rangefinder
+레인지파인더
+
+Clean
+클린
+
+Off
+끔
+
+Load film
+필름 장전
+
+Choose a stock and start shooting
+필름을 골라 촬영을 시작하세요
+
+%s · %d of %d
+%s · %d / %d
+
+%d left · the last frames · rewind the roll
+%d 남음 · 마지막 컷 · 되감기
+
+%d left · the last frames · finish the roll
+%d 남음 · 마지막 컷 · 롤 마치기
+
+Rewind roll %03d
+롤 %03d 되감기
+
+Develop roll %03d
+롤 %03d 현상
+
+%s · all %d frames shot
+%s · %d컷 모두 촬영
+
+Load a new film
+새 필름 장전
+
+Change film
+필름 교체
+
+This roll waits in the darkroom
+이 롤은 암실에서 기다립니다
+
+Rewinds this roll first
+먼저 이 롤을 되감습니다
+
+Finishes this roll first
+먼저 이 롤을 마칩니다
+
+Develop your rolls · your prints
+롤 현상 · 내 사진
+
+%s viewfinder · %s prints · %s
+%s 뷰파인더 · 사진 %s · %s
+
+Realistic
+리얼
+
+Basic
+기본
+
+Dial in Av
+Av에서 다이얼
+
+Up / Down
+위 / 아래
+
+Menu only
+메뉴에서만
+
+When no film
+필름 없을 때
+
+Always
+항상
+
+Free
+자유
+
+Locked
+고정
+
+Auto
+자동
+
+Normal
+보통
+
+Upside down
+상하 반전
+
+Mirrored
+좌우 반전
+
+Viewfinder
+뷰파인더
+
+What shows over LiveView while you shoot.
+촬영 중 라이브뷰 위에 보이는 것.
+
+Exposure simulation
+노출 시뮬레이션
+
+On: LiveView shows the exposure you'll get. Off: bright, to focus a manual lens.
+켬: 찍힐 밝기로 표시. 끔: 밝게, 수동 초점용.
+
+Print size
+사진 크기
+
+How big the darkroom develops. Bigger prints zoom in further and take longer.
+암실이 현상하는 크기. 클수록 더 확대되고 오래 걸립니다.
+
+Date stamp
+날짜 표시
+
+The day it was shot in the corner of each print, like a compact's data back.
+각 사진 구석에 촬영 날짜. 콤팩트 카메라의 데이트백처럼.
+
+Film mode
+필름 모드
+
+Basic: a finished roll goes straight to the darkroom. Realistic: rewind it first.
+기본: 다 찍은 롤은 바로 암실로. 리얼: 먼저 되감기.
+
+Film ISO
+필름 ISO
+
+Locked: the ISO stays at the film's while a roll is in. Free: turn it as you like.
+고정: 롤이 있는 동안 ISO는 필름 그대로. 자유: 마음대로.
+
+Flash
+플래시
+
+On: a flash that is raised, or on the hot shoe, fires. Off: it never does.
+켬: 올린 플래시나 핫슈의 플래시가 발광. 끔: 발광 안 함.
+
+Manual lens
+수동 렌즈
+
+The aperture of an adapted lens, which the camera can't read.
+카메라가 읽지 못하는 어댑터 렌즈의 조리개.
+
+Advanced
+고급
+
+LEDs, wind lever, start up, screen colour, the debug log.
+LED, 와인딩 레버, 시작, 화면 색, 디버그 기록.
+
+Canon menu
+Canon 메뉴
+
+Leave and open the camera's own menu (format card, RAW...).
+나가서 카메라 자체 메뉴를 엽니다 (카드 포맷, RAW...).
+
+About
+정보
+
+M·FILM by HNGSeries · Barlow typeface by Jeremy Tribby (SIL OFL)
+M·FILM by HNGSeries · Barlow 서체 by Jeremy Tribby (SIL OFL)
+
+Support M·FILM
+M·FILM 후원
+
+Scan the code with your phone to buy the developer a coffee.
+휴대폰으로 코드를 스캔해 개발자에게 커피를 사 주세요.
+
+Language
+언어
+
+Auto: the language of the camera's own menu, where M·FILM has it.
+자동: 카메라 메뉴 언어 (M·FILM에 있으면).
+
+Lens
+렌즈
+
+Adapted manual lenses report no aperture: set it here.
+어댑터 수동 렌즈는 조리개를 알리지 않습니다: 여기서 설정.
+
+Aperture
+조리개
+
+The f-stop on the lens ring. Shown in the HUD, logged for the lab.
+렌즈 링의 조리개 값. HUD에 표시되고 랩용으로 기록됩니다.
+
+Widest aperture
+최대 개방
+
+Your manual lens' widest f-stop: the ring stops there.
+수동 렌즈의 최대 개방 값: 링이 거기서 멈춥니다.
+
+Aperture control
+조리개 조작
+
+How to turn the aperture ring in LiveView.
+라이브뷰에서 조리개 링을 돌리는 방법.
+
+LEDs on half-press
+반셔터에 LED
+
+Like a real SLR: the readout lights while metering, and when you turn a dial.
+진짜 SLR처럼: 측광할 때와 다이얼을 돌릴 때 표시가 켜집니다.
+
+Focusing screen
+포커싱 스크린
+
+A split-image circle, or the rangefinder's patch (decoration only).
+스플릿 이미지 원, 또는 RF 이중상 (장식일 뿐).
+
+Wind lever
+와인딩 레버
+
+After each frame the viewfinder asks for SET, to wind on.
+매 컷 후 뷰파인더가 감기 위해 SET을 요청합니다.
+
+Battery in the viewfinder
+뷰파인더에 배터리
+
+A small battery beside the readout.
+표시 옆의 작은 배터리.
+
+Start screen
+시작 화면
+
+The film shelf when the camera turns on.
+카메라를 켤 때의 필름 선반.
+
+Boot animation
+시작 애니메이션
+
+The aperture opening on the name at power on.
+켤 때 이름 위에서 열리는 조리개.
+
+Page fade
+페이지 페이드
+
+A short fade between the shelf, the darkroom and the prints. Off: they change at once.
+선반, 암실, 사진 사이의 짧은 페이드. 끔: 바로 바뀝니다.
+
+Hide Canon's graphics
+Canon 그래픽 숨기기
+
+Canon's exposure scale and icons stay off the viewfinder. Its focus frame goes too.
+Canon의 노출 눈금과 아이콘을 숨깁니다. 초점 프레임도.
+
+Screen colour
+화면 색상
+
+Match these colours to what you see around you.
+주변에 보이는 것에 맞게 색을 맞추세요.
+
+Screen orientation
+화면 방향
+
+Auto follows the hinge. Set one if the screen shows the wrong way round.
+자동은 힌지를 따릅니다. 뒤집혀 보이면 직접 설정.
+
+PLAY shows prints only
+PLAY는 사진만 표시
+
+Canon's playback would show frames the darkroom hasn't developed.
+Canon 재생은 암실이 아직 현상하지 않은 컷도 보여 줍니다.
+
+Re-apply film settings
+필름 설정 다시 적용
+
+After changing picture style, white balance or ISO by hand.
+픽처 스타일, 화이트 밸런스, ISO를 직접 바꾼 뒤에.
+
+Debug log
+디버그 기록
+
+Writes ML/FILMROLL.LOG for troubleshooting.
+문제 해결용 ML/FILMROLL.LOG를 씁니다.
+
+Conversion
+변환
+
+How colours are sent to the screen. Canon's way suits the EOS M.
+색을 화면에 보내는 방식. Canon 방식이 EOS M에 맞습니다.
+
+Colour
+색
+
+Less or more saturated.
+채도를 낮게 / 높게.
+
+Warmth
+색온도
+
+Towards blue or towards amber, white included.
+파랑 쪽 / 호박색 쪽, 흰색 포함.
+
+Brightness
+밝기
+
+Deeper or lighter mid tones; black and white stay.
+중간 톤을 어둡게 / 밝게. 검정과 흰색은 그대로.
+
+Reset
+초기화
+
+Back to the colours as designed.
+설계된 색으로 돌아갑니다.
+
+The viewfinder, the prints, the film mode
+뷰파인더, 사진, 필름 모드
+
+Aperture for adapted lenses
+어댑터 렌즈의 조리개
+
+The details, and what you set once
+세부 사항과 한 번 정하는 것
+
+Live: the whole film OS changes as you go
+라이브: 전체가 바로 바뀝니다
+
+SETTINGS
+설정
+
+Change
+변경
+
+Toggle
+전환
+
+Adjust
+조정
+
+Screen colour as designed
+설계된 화면 색
+
+Film settings go in when you return to the camera
+필름 설정은 카메라로 돌아가면 적용
+
+No film loaded
+필름 없음
+
+An SLR finder: LEDs and a needle
+SLR 파인더: LED와 바늘
+
+A small readout in the corner
+구석의 작은 표시
+
+Bright frame lines and a needle
+브라이트 프레임과 바늘
+
+The count after a shot, no more
+촬영 후 카운터만
+
+Canon's own screen only
+Canon 화면만
+
+LiveView bright, to focus by
+밝은 라이브뷰, 초점용
+
+Nothing over the picture
+화면 위에 아무것도 없음
+
+LEDs light on half-press
+반셔터에 LED 켜짐
+
+LEDs always lit
+LED 항상 켜짐
+
+LIVEVIEW PREVIEW
+라이브뷰 미리보기
+
+720 × 480, the screen's
+화면 크기 720 × 480
+
+A third of the sensor each way
+센서 각 변의 1/3
+
+Half the sensor each way
+센서 각 변의 1/2
+
+The quickest. No zoom.
+가장 빠름. 확대 없음.
+
+About 2 MP from 18. Zooms in.
+18MP 중 약 2MP. 확대 가능.
+
+About 4.5 MP from 18. Slowest.
+18MP 중 약 4.5MP. 가장 느림.
+
+PRINT SIZE
+사진 크기
+
+The day, on every print
+모든 사진에 날짜
+
+No date on the prints
+사진에 날짜 없음
+
+DATE STAMP
+날짜 표시
+
+Rewind the roll, as on a film
+필름 카메라처럼 롤을
+
+Shoot the roll, develop it.
+롤을 다 찍고 현상.
+
+camera, before it is developed.
+되감은 뒤 현상합니다.
+
+Nothing to rewind.
+되감기 없음.
+
+FILM MODE
+필름 모드
+
+LOCKED
+고정
+
+FREE
+자유
+
+A film has one speed: turn
+필름 감도는 하나: 다이얼을
+
+Loading a roll sets the film's ISO;
+장전하면 필름 ISO로 설정;
+
+the dial and it comes back.
+돌려도 다시 돌아옵니다.
+
+the dial changes it after that.
+그 뒤 다이얼로 바뀝니다.
+
+FILM ISO
+필름 ISO
+
+WIDEST THE LENS OPENS
+렌즈 최대 개방
+
+SET ON THE RING
+링에서 설정
+
+APERTURE
+조리개
+
+TEST CHART
+테스트 차트
+
+Thank you
+감사합니다
+
+for shooting film with M·FILM
+M·FILM으로 필름을 찍어 주셔서
+
+SUPPORT
+후원
+
+ABOUT
+정보
+
+Film OS for the %s
+%s용 필름 OS
+
+VERSION %s · %s
+버전 %s · %s
+
+Manual
+수동
+
+Scan the code
+코드 스캔
+
+ROLL
+롤
+
+FRAMES
+컷
+
+NO ROLL
+롤 없음
+
+The camera is empty
+카메라가 비어 있습니다
+
+Load a roll from the film shelf.
+필름 선반에서 롤을 장전하세요.
+
+%s · ISO %d · %d exposures
+%s · ISO %d · %d컷
+
+Loaded %s
+장전 %s
+
+LAST FRAMES
+마지막 컷
+
+Nothing shot yet — the roll is fresh.
+아직 찍은 것이 없습니다 — 새 롤입니다.
+
+Rewinding…
+되감는 중…
+
+%d frames stay unexposed. Develop it now, or load a new roll first.
+%d컷이 노출되지 않은 채 남습니다. 지금 현상하거나 먼저 새 롤을 장전하세요.
+
+Roll %03d is finished
+롤 %03d 촬영 완료
+
+Rewind it, then develop it now or load a new roll first.
+되감은 뒤, 지금 현상하거나 먼저 새 롤을 장전하세요.
+
+Develop it now, or load a new roll first.
+지금 현상하거나 먼저 새 롤을 장전하세요.
+
+Develop now
+지금 현상
+
+New roll
+새 롤
+
+Not now
+나중에
+
+No sample for this film
+이 필름의 샘플이 없습니다
+
+SAMPLE
+샘플
+
+SET LOAD   PLAY BACK
+SET 장전   PLAY 뒤로
+
+Favorites are full (%d): unstar one first
+즐겨찾기가 가득 찼습니다 (%d): 먼저 하나를 해제하세요
+
+%s starred (%d of %d)
+%s 즐겨찾기 추가 (%d/%d)
+
+%s unstarred
+%s 즐겨찾기 해제
+
+FILM
+필름
+
+PROCESS
+현상 방식
+
+EXP
+컷 수
+
+FAVORITES
+즐겨찾기
+
+RECENT
+최근
+
+Film
+필름
+
+Shelf
+선반
+
+Exposures
+컷 수
+
+Rewind & load
+되감고 장전
+
+Finish & load
+마치고 장전
+
+Load
+장전
+
+Star
+별표
+
+Sample
+샘플
+
+%d of %d frames on %s are still unexposed. They will be lost.
+%d / %d컷 (%s)이 아직 노출되지 않았습니다. 사라집니다.
+
+Rewind and load
+되감고 장전
+
+Finish and load
+마치고 장전
+
+Keep shooting
+계속 촬영
+
+Loaded
+장전됨
+
+%s  ·  %d exposures
+%s  ·  %d컷
+
+%s  END OF ROLL
+%s  롤 끝
+
+HOLD
+길게 누르기
+
+M-Film's own cine look, cool shadows
+M-Film만의 시네 룩, 차가운 그림자
+
+Fine grain, natural skin tones
+고운 입자, 자연스러운 피부 톤
+
+Low light portraits, warm grain
+저조도 인물, 따뜻한 그레인
+
+Natural colour, soft contrast
+자연스러운 색, 부드러운 콘트라스트
+
+Vivid colour for portraits
+인물을 위한 선명한 색
+
+Neutral skin, quiet colour
+중립적인 피부, 차분한 색
+
+More colour, same skin tones
+색은 더 진하게, 피부 톤은 그대로
+
+Ultra colour, punchy everyday
+울트라 컬러, 강렬한 일상
+
+Bright consumer colour
+밝은 보급형 컬러
+
+Everyday colour, more speed
+일상 컬러, 더 높은 감도
+
+Crisp colour, cool and clean
+또렷한 색, 차갑고 깨끗하게
+
+Airy pastels, fourth colour layer
+산뜻한 파스텔, 네 번째 감색층
+
+Night portraits, soft palette
+밤 인물, 부드러운 색조
+
+Natural colour, fine grain
+자연스러운 색, 고운 입자
+
+Clean daylight colour
+깨끗한 데이라이트 컬러
+
+Fuji greens, everyday snaps
+Fuji의 녹색, 일상 스냅
+
+Indoor speed, Fuji colour
+실내용 감도, Fuji 컬러
+
+Night snaps, bold grain
+밤 스냅, 굵은 그레인
+
+Fast all-rounder, cool shadows
+고감도 만능, 차가운 그림자
+
+Warm reds, holiday colour
+따뜻한 빨강, 휴일의 색
+
+Saturated, punchy Agfa colour
+진하고 강렬한 Agfa 컬러
+
+Shot through the back: red-orange
+뒷면으로 노광: 붉은 주황
+
+Rich colour, softer than the 50
+풍부한 색, 50보다 부드럽게
+
+Neutral slide, balanced colour
+중립적인 슬라이드, 균형 잡힌 색
+
+Fast slide, clean colour
+고감도 슬라이드, 깨끗한 색
+
+Fast slide, finer grain
+고감도 슬라이드, 더 고운 입자
+
+Soft slide film for skin
+피부를 위한 부드러운 슬라이드
+
+Bright consumer slide
+밝은 보급형 슬라이드
+
+Legendary fine grain, deep reds
+전설적인 고운 입자, 깊은 빨강
+
+Magazine colour of the 70s
+70년대 잡지의 색
+
+Faster Kodachrome, warm grain
+더 빠른 Kodachrome, 따뜻한 그레인
+
+Warm, gentle Ektachrome
+따뜻하고 부드러운 Ektachrome
+
+Very saturated Ektachrome
+채도가 매우 높은 Ektachrome
+
+Everyday Kodak slide
+일상용 Kodak 슬라이드
+
+Fast Kodak slide, more grain
+고감도 Kodak 슬라이드, 그레인 더 많음
+
+Extra saturated Kodak slide
+채도를 더 높인 Kodak 슬라이드
+
+Cool, crisp Agfa slide
+차갑고 또렷한 Agfa 슬라이드
+
+Slide in C-41: wild contrast
+슬라이드를 C-41로: 거친 콘트라스트
+
+Cross-processed, yellow highlights
+크로스 현상, 노란 하이라이트
+
+Cross-process blues and yellows
+크로스 현상의 파랑과 노랑
+
+Ultra fine grain, smooth tones
+초미립자, 매끄러운 톤
+
+Sharp, modern B&W
+선명하고 현대적인 흑백
+
+Push-ready, grainy nights
+증감에 강함, 거친 입자의 밤
+
+Chromogenic B&W, smooth grain
+발색 흑백, 매끄러운 그레인
+
+Infrared impression, white leaves
+적외선 느낌, 하얀 잎
+
+Fine, sharp modern B&W
+곱고 선명한 현대 흑백
+
+Smooth grain at 400
+400에서 매끄러운 그레인
+
+Pushes into the dark
+어둠 속까지 증감
+
+Classic medium speed B&W
+클래식 중감도 흑백
+
+Slow, super fine grain
+저감도, 초미립자
+
+Fast classic Ilford
+고감도 클래식 Ilford
+
+C-41 B&W, smooth tones
+C-41 흑백, 매끄러운 톤
+
+Fine grain, deep blacks
+고운 입자, 깊은 검정
+
+Fast and contrasty B&W
+고감도 고콘트라스트 흑백
+
+Very fine, slow Agfa B&W
+매우 고운 저감도 Agfa 흑백
+
+Classic Agfa B&W
+클래식 Agfa 흑백
+
+Extended red, dark skies
+확장된 적색 감도, 어두운 하늘
+
+Soft tonal B&W
+부드러운 톤의 흑백
+
+Orthochromatic: reds go dark
+오르토크로매틱: 빨강이 어둡게
+
+Infrared impression, bright leaves
+적외선 느낌, 밝은 잎
+
+Portra 800 shot at 1600, pushed a stop
+Portra 800을 1600으로 촬영, 1스톱 증감
+
+Portra 800 at 3200, pushed two stops
+Portra 800을 3200으로, 2스톱 증감
+
+Warm everyday Kodak, bright colour
+따뜻한 일상 Kodak, 밝은 색
+
+Fuji's cheap and cheerful daylight film
+Fuji의 저렴하고 경쾌한 데이라이트 필름
+
+Fuji all-rounder, cool greens
+Fuji 만능 필름, 차가운 녹색
+
+Clean modern slide, neutral colour
+깨끗한 현대 슬라이드, 중립적인 색
+
+Cine daylight, finest grain
+시네 데이라이트, 가장 고운 입자
+
+Cine tungsten, night goes blue
+시네 텅스텐, 밤이 푸르게
+
+Cine daylight, soft movie colour
+시네 데이라이트, 부드러운 영화 색
+
+Cine night film, tungsten blue
+시네 야간 필름, 텅스텐 블루
+
+Kodak's new cine daylight stock
+Kodak의 새 시네 데이라이트 필름

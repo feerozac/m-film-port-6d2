@@ -1,0 +1,7 @@
+# the Prints page on a card whose newest rolls have no contact sheet and no print of frame 1
+# (cardtest.sh, #270): it opens on the newest's first print; MENU, its sheet that isn't there; the
+# wheel, the next roll, on its first print too
+open prints
+1400 menu
+2200 wr
+3200 end

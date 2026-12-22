@@ -1,0 +1,11 @@
+# the roll in the camera rewound from the Darkroom page (cardtest.sh): roll 006 is in the camera, 4 of 12
+# shot. SET on it asks, MENU leaves it in the camera; SET and SET again rewinds it, once, and it waits
+# to be developed with the others
+roll 0 4 12 6
+open darkroom
+1500 down
+1900 set
+2700 menu
+3500 set
+4300 set
+6000 end

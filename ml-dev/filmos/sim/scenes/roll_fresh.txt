@@ -1,0 +1,6 @@
+# home -> the roll's page with nothing shot on it yet
+roll 1 0 36
+open home
+1000 set
+2600 menu
+3400 end

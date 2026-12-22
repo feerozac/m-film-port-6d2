@@ -1,0 +1,1361 @@
+# M-Film Canon in Turkish: each text of the film OS as its sources have it (the English), and under it
+# the translation. tools/i18n/pack.py builds the camera's file from this; tools/i18n/README.md says how.
+
+under a minute
+bir dakikadan az
+
+about %d min
+yaklaşık %d dk
+
+about %d h %02d min
+yaklaşık %d sa %02d dk
+
+Jan
+Oca
+
+Feb
+Şub
+
+Mar
+Mar
+
+Apr
+Nis
+
+May
+May
+
+Jun
+Haz
+
+Jul
+Tem
+
+Aug
+Ağu
+
+Sep
+Eyl
+
+Oct
+Eki
+
+Nov
+Kas
+
+Dec
+Ara
+
+D MMM YYYY
+D MMM YYYY
+
+DARKROOM
+KARANLIK ODA
+
+Darkroom
+Karanlık oda
+
+No rolls yet — finish one, rewind it, and it waits here.
+Henüz rulo yok — birini bitirip geri sarın, burada bekler.
+
+No rolls yet — finish one, and it waits here.
+Henüz rulo yok — birini bitirin, burada bekler.
+
+%d roll to develop · %d frames · %s
+Banyo edilecek %d rulo · %d kare · %s
+
+%d rolls to develop · %d frames · %s
+Banyo edilecek %d rulo · %d kare · %s
+
+Everything is developed · %d roll of prints
+Hepsi banyo edildi · %d rulo baskı
+
+Everything is developed · %d rolls of prints
+Hepsi banyo edildi · %d rulo baskı
+
+Faster: Darkrooms on a computer
+Daha hızlı: bilgisayarda Darkrooms
+
+Faster: Darkrooms on a computer · mfilm.app
+Daha hızlı: bilgisayarda Darkrooms · mfilm.app
+
+Develop %d
+%d banyo et
+
+Develop all
+Hepsini banyo et
+
+Unmark
+İşareti kaldır
+
+Mark
+İşaretle
+
+Rewind roll
+Ruloyu geri sar
+
+Finish roll
+Ruloyu bitir
+
+Prints
+Baskılar
+
+Delete
+Sil
+
+Develop again
+Yeniden banyo et
+
+Back
+Geri
+
+Roll %03d rewound
+Rulo %03d geri sarıldı
+
+Roll %03d finished
+Rulo %03d bitirildi
+
+Clearing its prints…
+Baskıları siliniyor…
+
+Deleting…
+Siliniyor…
+
+No frames shot on it yet
+Henüz hiç kare çekilmedi
+
+Still in the camera — rewind it first (SET)
+Hâlâ makinede — önce geri sarın (SET)
+
+Still in the camera — finish it first (SET)
+Hâlâ makinede — önce bitirin (SET)
+
+Nothing to develop
+Banyo edilecek bir şey yok
+
+No rolls yet
+Henüz rulo yok
+
+Its prints could not all be cleared
+Baskılarının hepsi silinemedi
+
+Not all of it could be deleted
+Hepsi silinemedi
+
+Deleted
+Silindi
+
+Roll %03d · %d frame · %s
+Rulo %03d · %d kare · %s
+
+Roll %03d · %d frames · %s
+Rulo %03d · %d kare · %s
+
+IN CAMERA
+MAKİNEDE
+
+DEVELOPED
+BANYO EDİLDİ
+
+%d OF %d DEVELOPED
+%d / %d BANYO EDİLDİ
+
+TO DEVELOP
+BANYO BEKLİYOR
+
+Small
+Küçük
+
+Medium
+Orta
+
+Large
+Büyük
+
+Develop roll %03d again?
+Rulo %03d yeniden banyo edilsin mi?
+
+New prints of its %d frame, as set now, dated · %s · %s
+%d karesi için şimdiki ayarlarla, tarihli yeni baskılar · %s · %s
+
+New prints of its %d frames, as set now, dated · %s · %s
+%d karesi için şimdiki ayarlarla, tarihli yeni baskılar · %s · %s
+
+New prints of its %d frame, as set now · %s · %s
+%d karesi için şimdiki ayarlarla yeni baskılar · %s · %s
+
+New prints of its %d frames, as set now · %s · %s
+%d karesi için şimdiki ayarlarla yeni baskılar · %s · %s
+
+Size: %s
+Boyut: %s
+
+Cancel
+Vazgeç
+
+Rewind roll %03d?
+Rulo %03d geri sarılsın mı?
+
+Finish roll %03d?
+Rulo %03d bitirilsin mi?
+
+%d frame stays unexposed. It then waits here to be developed.
+%d kare pozlanmadan kalır. Rulo sonra burada banyo edilmeyi bekler.
+
+%d frames stay unexposed. It then waits here to be developed.
+%d kare pozlanmadan kalır. Rulo sonra burada banyo edilmeyi bekler.
+
+It then waits here to be developed.
+Rulo sonra burada banyo edilmeyi bekler.
+
+Rewind
+Geri sar
+
+Finish
+Bitir
+
+the screen's 720 × 480
+ekranın 720 × 480'i
+
+a third of the sensor each way, zoom
+her yönde sensörün üçte biri, zoom
+
+half the sensor each way, more zoom
+her yönde sensörün yarısı, daha çok zoom
+
+The battery is low. Develop?
+Pil zayıf. Banyo edilsin mi?
+
+Continuous AF is on: the lens may hunt. Turn it off or set the lens to MF.
+Sürekli AF açık: objektif odak arayabilir. Kapatın ya da objektifi MF'ye alın.
+
+Develop %d roll?
+%d rulo banyo edilsin mi?
+
+Develop %d rolls?
+%d rulo banyo edilsin mi?
+
+%d frame · %s: %s · %s
+%d kare · %s: %s · %s
+
+%d frames · %s: %s · %s
+%d kare · %s: %s · %s
+
+Develop
+Banyo et
+
+Delete its prints?
+Baskıları silinsin mi?
+
+Delete roll %03d?
+Rulo %03d silinsin mi?
+
+Delete all of roll %03d?
+Rulo %03d tamamen silinsin mi?
+
+Its %d frame, prints and log. They can't come back.
+%d karesi, baskıları ve kaydı. Geri gelmezler.
+
+Its %d frames, prints and log. They can't come back.
+%d karesi, baskıları ve kaydı. Geri gelmezler.
+
+Prints only keeps the RAW files and the log.
+Yalnızca baskılar: RAW dosyaları ve kayıt kalır.
+
+Its JPEGs in DCIM go too.
+DCIM'deki JPEG'leri de gider.
+
+Prints only
+Yalnızca baskılar
+
+Whole roll
+Tüm rulo
+
+Keep
+Kalsın
+
+Not enough memory for the darkroom.
+Karanlık oda için yeterli bellek yok.
+
+Shot rolls appear here once they are rewound.
+Çekilen rulolar geri sarılınca burada görünür.
+
+Shot rolls appear here once they are finished.
+Çekilen rulolar bitirilince burada görünür.
+
+%s has left the shelf — the RAWs are still on the card
+%s raftan kalkmış — RAW'lar hâlâ kartta
+
+%s was shot as JPEG — set Image quality to RAW
+%s JPEG olarak çekilmiş — Görüntü kalitesini RAW yapın
+
+%d frames were shot as JPEG — set Image quality to RAW
+%d kare JPEG olarak çekilmiş — Görüntü kalitesini RAW yapın
+
+%s isn't on the card — was it deleted?
+%s kartta yok — silindi mi?
+
+No RAW file — shoot with Image quality RAW
+RAW dosyası yok — Görüntü kalitesi RAW ile çekin
+
+Not enough memory
+Yeterli bellek yok
+
+Frame %d: %s
+Kare %d: %s
+
+Not enough memory to develop
+Banyo için yeterli bellek yok
+
+Not enough memory for medium prints: small
+Orta baskılar için bellek yetersiz: küçük
+
+Not enough memory for large prints: medium
+Büyük baskılar için bellek yetersiz: orta
+
+Not enough memory for large prints: small
+Büyük baskılar için bellek yetersiz: küçük
+
+Mixing the chemistry
+Kimyasallar karıştırılıyor
+
+Exposing the paper
+Kâğıt pozlanıyor
+
+Developer
+Geliştirici
+
+Fixer · wash
+Tespit · yıkama
+
+Enlarging
+Büyütülüyor
+
+%d to go · %s
+%d kaldı · %s
+
+DONE
+BİTTİ
+
+%d roll
+%d rulo
+
+%d rolls
+%d rulo
+
+%d print
+%d baskı
+
+%d prints
+%d baskı
+
+%d frame could not be developed
+%d kare banyo edilemedi
+
+%d frames could not be developed
+%d kare banyo edilemedi
+
+ROLL %03d
+RULO %03d
+
+Frame %d of %d
+Kare %d / %d
+
+SMALL
+KÜÇÜK
+
+MEDIUM
+ORTA
+
+LARGE
+BÜYÜK
+
+See the prints
+Baskılara bak
+
+Stop
+Durdur
+
+Any button: screen back
+Herhangi bir tuş: ekran açılır
+
+Dim the screen
+Ekranı karart
+
+Keep the camera on
+Makineyi açık tut
+
+Stop developing?
+Banyo durdurulsun mu?
+
+The prints made so far are kept; the rest wait in the darkroom.
+Yapılan baskılar kalır; gerisi karanlık odada bekler.
+
+Keep going
+Devam et
+
+PRINTS
+BASKILAR
+
+No prints yet
+Henüz baskı yok
+
+Develop a roll in the darkroom and its prints show here.
+Karanlık odada bir rulo banyo edin, baskıları burada görünür.
+
+DEVELOPED SMALL: NO ZOOM
+KÜÇÜK BANYO EDİLDİ: ZOOM YOK
+
+Frame %d was not developed
+Kare %d banyo edilmedi
+
+No contact sheet
+Kontak baskı yok
+
+Develop the roll again to make it
+Yapmak için ruloyu yeniden banyo edin
+
+%s was shot as JPEG: set Image quality to RAW
+%s JPEG olarak çekilmiş: Görüntü kalitesini RAW yapın
+
+%s isn't on the card
+%s kartta yok
+
+No RAW file was logged for it
+Bunun için RAW dosyası kaydedilmemiş
+
+%s · frame %d of %d
+%s · kare %d / %d
+
+SET SHEET   %s HIDE
+SET KONTAK   %s GİZLE
+
+ARROWS MOVE   SET OUT
+OKLAR KAYDIR   SET ÇIK
+
+SET OPEN   WHEEL ROLLS
+SET AÇ   TEKER RULOLAR
+
+WHEEL ZOOM   SET SHEET
+TEKER ZOOM   SET KONTAK
+
+can't read the file
+dosya okunamıyor
+
+not a CR2 file
+CR2 dosyası değil
+
+no RAW in this file
+bu dosyada RAW yok
+
+can't read the RAW
+RAW okunamıyor
+
+sRAW / mRAW: shoot full RAW
+sRAW / mRAW: tam RAW çekin
+
+can't open the RAW file
+RAW dosyası açılamıyor
+
+no colour table for this film on the card
+kartta bu filmin renk tablosu yok
+
+can't write the print
+baskı yazılamıyor
+
+Soft warm skin, gentle highlights
+Yumuşak sıcak ten, nazik parlak alanlar
+
+Tungsten cine film, night goes blue
+Tungsten sine filmi, gece maviye döner
+
+Punchy colour, ultra fine grain
+Canlı renk, çok ince gren
+
+Golden hour, all day long
+Gün boyu altın saat
+
+Green shadows, everyday snaps
+Yeşil gölgeler, günlük kareler
+
+Vivid slide film, hard contrast
+Canlı dia filmi, sert kontrast
+
+Classic B&W, forgiving latitude
+Klasik siyah beyaz, hata affeder
+
+Gritty contrast, street classic
+Sert kontrast, sokak klasiği
+
+COLOUR
+RENKLİ
+
+SLIDE
+DİA
+
+B&W
+S/B
+
+CINE
+SİNE
+
+This camera's M·FILM has no darkroom of its own,
+Bu makinedeki M·FILM'in kendi karanlık odası yok;
+
+to leave the camera the memory it needs.
+böylece makineye gereken bellek kalır.
+
+Your rolls are on the card, every frame in RAW:
+Rulolarınız kartta, her kare RAW olarak:
+
+develop them with Darkrooms on a computer.
+bilgisayarda Darkrooms ile banyo edin.
+
+No film
+Film yok
+
+Load a roll to start shooting
+Çekime başlamak için rulo takın
+
+%d shot · %d left
+%d çekildi · %d kaldı
+
+End of roll · rewind to load
+Rulo sonu · takmak için geri sarın
+
+End of roll · ready to develop
+Rulo bitti · banyoya hazır
+
+HOME
+ANA EKRAN
+
+Select
+Seç
+
+Open
+Aç
+
+Settings
+Ayarlar
+
+Camera
+Makine
+
+Classic
+Klasik
+
+Minimal
+Yalın
+
+Rangefinder
+Telemetre
+
+Clean
+Temiz
+
+Off
+Kapalı
+
+Load film
+Film tak
+
+Choose a stock and start shooting
+Bir film seçin ve çekmeye başlayın
+
+%s · %d of %d
+%s · %d / %d
+
+%d left · the last frames · rewind the roll
+%d kaldı · son kareler · geri sarın
+
+%d left · the last frames · finish the roll
+%d kaldı · son kareler · ruloyu bitirin
+
+Rewind roll %03d
+Rulo %03d geri sar
+
+Develop roll %03d
+Rulo %03d banyo et
+
+%s · all %d frames shot
+%s · %d karenin hepsi çekildi
+
+Load a new film
+Yeni film tak
+
+Change film
+Film değiştir
+
+This roll waits in the darkroom
+Bu rulo karanlık odada bekliyor
+
+Rewinds this roll first
+Önce bu ruloyu geri sarar
+
+Finishes this roll first
+Önce bu ruloyu bitirir
+
+Develop your rolls · your prints
+Ruloları banyo edin · baskılarınız
+
+%s viewfinder · %s prints · %s
+%s vizör · %s baskı · %s
+
+Realistic
+Gerçekçi
+
+Basic
+Basit
+
+Dial in Av
+Av'de kadran
+
+Up / Down
+Yukarı / Aşağı
+
+Menu only
+Yalnızca menü
+
+When no film
+Film yokken
+
+Always
+Her zaman
+
+Free
+Serbest
+
+Locked
+Kilitli
+
+Auto
+Otomatik
+
+Normal
+Normal
+
+Upside down
+Baş aşağı
+
+Mirrored
+Aynalı
+
+Viewfinder
+Vizör
+
+What shows over LiveView while you shoot.
+Çekerken LiveView üzerinde görünenler.
+
+Exposure simulation
+Pozlama simülasyonu
+
+On: LiveView shows the exposure you'll get. Off: bright, to focus a manual lens.
+Açık: LiveView alacağınız pozlamayı gösterir. Kapalı: parlak, elle netleme için.
+
+Print size
+Baskı boyutu
+
+How big the darkroom develops. Bigger prints zoom in further and take longer.
+Karanlık odanın baskı boyutu. Büyük baskılar daha çok yakınlaşır, daha uzun sürer.
+
+Date stamp
+Tarih damgası
+
+The day it was shot in the corner of each print, like a compact's data back.
+Her baskının köşesinde çekildiği gün; kompakt makinelerin tarih arkalığı gibi.
+
+Film mode
+Film modu
+
+Basic: a finished roll goes straight to the darkroom. Realistic: rewind it first.
+Basit: biten rulo doğrudan karanlık odaya gider. Gerçekçi: önce geri sarın.
+
+Film ISO
+Film ISO
+
+Locked: the ISO stays at the film's while a roll is in. Free: turn it as you like.
+Kilitli: rulo takılıyken ISO filminkinde kalır. Serbest: dilediğiniz gibi çevirin.
+
+Flash
+Flaş
+
+On: a flash that is raised, or on the hot shoe, fires. Off: it never does.
+Açık: kaldırılmış ya da kızaktaki flaş patlar. Kapalı: hiç patlamaz.
+
+Manual lens
+Manuel objektif
+
+The aperture of an adapted lens, which the camera can't read.
+Makinenin okuyamadığı, adaptörlü objektifin diyaframı.
+
+Advanced
+Gelişmiş
+
+LEDs, wind lever, start up, screen colour, the debug log.
+LED'ler, film kolu, açılış, ekran rengi, hata kaydı.
+
+Canon menu
+Canon menüsü
+
+Leave and open the camera's own menu (format card, RAW...).
+Çıkıp makinenin kendi menüsünü açar (kart biçimlendirme, RAW...).
+
+About
+Hakkında
+
+M·FILM by HNGSeries · Barlow typeface by Jeremy Tribby (SIL OFL)
+M·FILM: HNGSeries · Barlow yazı tipi: Jeremy Tribby (SIL OFL)
+
+Support M·FILM
+M·FILM'e destek olun
+
+Scan the code with your phone to buy the developer a coffee.
+Geliştiriciye bir kahve ısmarlamak için kodu telefonunuzla tarayın.
+
+Language
+Dil
+
+Auto: the language of the camera's own menu, where M·FILM has it.
+Otomatik: makinenin kendi menü dili, M·FILM'de varsa.
+
+Lens
+Objektif
+
+Adapted manual lenses report no aperture: set it here.
+Adaptörlü manuel objektifler diyafram bildirmez: buradan ayarlayın.
+
+Aperture
+Diyafram
+
+The f-stop on the lens ring. Shown in the HUD, logged for the lab.
+Objektif bileziğindeki f değeri. HUD'da görünür, laboratuvar için kaydedilir.
+
+Widest aperture
+En açık diyafram
+
+Your manual lens' widest f-stop: the ring stops there.
+Manuel objektifinizin en açık f değeri: bilezik orada durur.
+
+Aperture control
+Diyafram kontrolü
+
+How to turn the aperture ring in LiveView.
+LiveView'da diyafram bileziğinin nasıl çevrileceği.
+
+LEDs on half-press
+Yarım basışta LED'ler
+
+Like a real SLR: the readout lights while metering, and when you turn a dial.
+Gerçek bir SLR gibi: gösterge ölçüm sırasında ve kadranı çevirince yanar.
+
+Focusing screen
+Netleme ekranı
+
+A split-image circle, or the rangefinder's patch (decoration only).
+Bölünmüş görüntü dairesi ya da telemetre lekesi (yalnızca süs).
+
+Wind lever
+Film kolu
+
+After each frame the viewfinder asks for SET, to wind on.
+Her kareden sonra vizör, filmi sarmak için SET ister.
+
+Battery in the viewfinder
+Vizörde pil
+
+A small battery beside the readout.
+Göstergenin yanında küçük bir pil.
+
+Start screen
+Başlangıç ekranı
+
+The film shelf when the camera turns on.
+Makine açılınca film rafı.
+
+Boot animation
+Açılış animasyonu
+
+The aperture opening on the name at power on.
+Açılışta adın üzerinde açılan diyafram.
+
+Page fade
+Sayfa geçişi
+
+A short fade between the shelf, the darkroom and the prints. Off: they change at once.
+Raf, karanlık oda ve baskılar arasında kısa bir geçiş. Kapalı: anında değişir.
+
+Hide Canon's graphics
+Canon grafiklerini gizle
+
+Canon's exposure scale and icons stay off the viewfinder. Its focus frame goes too.
+Canon'un pozlama ölçeği ve simgeleri vizörde görünmez. Netleme çerçevesi de.
+
+Screen colour
+Ekran rengi
+
+Match these colours to what you see around you.
+Bu renkleri çevrenizde gördüğünüze göre ayarlayın.
+
+Screen orientation
+Ekran yönü
+
+Auto follows the hinge. Set one if the screen shows the wrong way round.
+Otomatik menteşeyi izler. Ekran ters görünüyorsa birini seçin.
+
+PLAY shows prints only
+PLAY yalnızca baskıları gösterir
+
+Canon's playback would show frames the darkroom hasn't developed.
+Canon'un oynatması, karanlık odanın banyo etmediği kareleri gösterirdi.
+
+Re-apply film settings
+Film ayarlarını yeniden uygula
+
+After changing picture style, white balance or ISO by hand.
+Resim stilini, beyaz ayarını ya da ISO'yu elle değiştirdikten sonra.
+
+Debug log
+Hata kaydı
+
+Writes ML/FILMROLL.LOG for troubleshooting.
+Sorun giderme için ML/FILMROLL.LOG yazar.
+
+Conversion
+Dönüşüm
+
+How colours are sent to the screen. Canon's way suits the EOS M.
+Renklerin ekrana nasıl gönderildiği. Canon'un yolu EOS M'e uygundur.
+
+Colour
+Renk
+
+Less or more saturated.
+Daha az ya da daha çok doygun.
+
+Warmth
+Sıcaklık
+
+Towards blue or towards amber, white included.
+Maviye ya da kehribara doğru, beyaz dahil.
+
+Brightness
+Parlaklık
+
+Deeper or lighter mid tones; black and white stay.
+Daha koyu ya da açık orta tonlar; siyah ve beyaz kalır.
+
+Reset
+Sıfırla
+
+Back to the colours as designed.
+Tasarlandığı renklere döner.
+
+The viewfinder, the prints, the film mode
+Vizör, baskılar, film modu
+
+Aperture for adapted lenses
+Adaptörlü objektifler için diyafram
+
+The details, and what you set once
+Ayrıntılar ve bir kez ayarladıklarınız
+
+Live: the whole film OS changes as you go
+Canlı: tüm film sistemi anında değişir
+
+SETTINGS
+AYARLAR
+
+Change
+Değiştir
+
+Toggle
+Aç/Kapat
+
+Adjust
+Ayarla
+
+Screen colour as designed
+Tasarlandığı gibi ekran rengi
+
+Film settings go in when you return to the camera
+Film ayarları makineye dönünce uygulanır
+
+No film loaded
+Film takılı değil
+
+An SLR finder: LEDs and a needle
+SLR vizörü: LED'ler ve ibre
+
+A small readout in the corner
+Köşede küçük bir gösterge
+
+Bright frame lines and a needle
+Parlak çerçeve çizgileri, ibre
+
+The count after a shot, no more
+Çekimden sonra yalnızca sayaç
+
+Canon's own screen only
+Yalnızca Canon'un ekranı
+
+LiveView bright, to focus by
+Parlak LiveView, netleme için
+
+Nothing over the picture
+Görüntünün üstü boş
+
+LEDs light on half-press
+Yarım basışta LED'ler yanar
+
+LEDs always lit
+LED'ler hep yanar
+
+LIVEVIEW PREVIEW
+LIVEVIEW ÖNİZLEME
+
+720 × 480, the screen's
+ekranın 720 × 480'i
+
+A third of the sensor each way
+Her yönde sensörün üçte biri
+
+Half the sensor each way
+Her yönde sensörün yarısı
+
+The quickest. No zoom.
+En hızlısı. Zoom yok.
+
+About 2 MP from 18. Zooms in.
+18'den yakl. 2 MP. Zoom var.
+
+About 4.5 MP from 18. Slowest.
+18'den yakl. 4,5 MP. En yavaş.
+
+PRINT SIZE
+BASKI BOYUTU
+
+The day, on every print
+Her baskıda çekim günü
+
+No date on the prints
+Baskılarda tarih yok
+
+DATE STAMP
+TARİH DAMGASI
+
+Rewind the roll, as on a film
+Filmli makinedeki gibi ruloyu
+
+Shoot the roll, develop it.
+Ruloyu çekin, banyo edin.
+
+camera, before it is developed.
+geri sarın, sonra banyo edin.
+
+Nothing to rewind.
+Geri sarma yok.
+
+FILM MODE
+FİLM MODU
+
+LOCKED
+KİLİTLİ
+
+FREE
+SERBEST
+
+A film has one speed: turn
+Filmin tek hızı vardır: kadranı
+
+Loading a roll sets the film's ISO;
+Rulo takmak film ISO'sunu kurar;
+
+the dial and it comes back.
+çevirin, geri gelir.
+
+the dial changes it after that.
+sonra kadran onu değiştirir.
+
+FILM ISO
+FİLM ISO
+
+WIDEST THE LENS OPENS
+OBJEKTİFİN EN AÇIK DEĞERİ
+
+SET ON THE RING
+BİLEZİKTE AYARLI
+
+APERTURE
+DİYAFRAM
+
+TEST CHART
+TEST KARTI
+
+Thank you
+Teşekkürler
+
+for shooting film with M·FILM
+M·FILM ile film çektiğiniz için
+
+SUPPORT
+DESTEK
+
+ABOUT
+HAKKINDA
+
+Film OS for the %s
+%s için film sistemi
+
+VERSION %s · %s
+SÜRÜM %s · %s
+
+Manual
+Manuel
+
+Scan the code
+Kodu tarayın
+
+ROLL
+RULO
+
+FRAMES
+KARE
+
+NO ROLL
+RULO YOK
+
+The camera is empty
+Makine boş
+
+Load a roll from the film shelf.
+Film rafından bir rulo takın.
+
+%s · ISO %d · %d exposures
+%s · ISO %d · %d poz
+
+Loaded %s
+%s takıldı
+
+LAST FRAMES
+SON KARELER
+
+Nothing shot yet — the roll is fresh.
+Henüz çekim yok — rulo taze.
+
+Rewinding…
+Geri sarılıyor…
+
+%d frames stay unexposed. Develop it now, or load a new roll first.
+%d kare pozlanmadan kalır. Şimdi banyo edin ya da önce yeni rulo takın.
+
+Roll %03d is finished
+Rulo %03d bitti
+
+Rewind it, then develop it now or load a new roll first.
+Geri sarın; sonra şimdi banyo edin ya da önce yeni rulo takın.
+
+Develop it now, or load a new roll first.
+Şimdi banyo edin ya da önce yeni rulo takın.
+
+Develop now
+Şimdi banyo et
+
+New roll
+Yeni rulo
+
+Not now
+Şimdi değil
+
+No sample for this film
+Bu film için örnek yok
+
+SAMPLE
+ÖRNEK
+
+SET LOAD   PLAY BACK
+SET TAK   PLAY GERİ
+
+Favorites are full (%d): unstar one first
+Favoriler dolu (%d): önce birini çıkarın
+
+%s starred (%d of %d)
+%s favorilere eklendi (%d / %d)
+
+%s unstarred
+%s favorilerden çıkarıldı
+
+FILM
+FİLM
+
+PROCESS
+İŞLEM
+
+EXP
+POZ
+
+FAVORITES
+FAVORİLER
+
+RECENT
+SON KULLANILAN
+
+Film
+Film
+
+Shelf
+Raf
+
+Exposures
+Pozlar
+
+Rewind & load
+Sar ve tak
+
+Finish & load
+Bitir ve tak
+
+Load
+Tak
+
+Star
+Yıldız
+
+Sample
+Örnek
+
+%d of %d frames on %s are still unexposed. They will be lost.
+%d / %d kare pozlanmadı (%s). Bunlar kaybolacak.
+
+Rewind and load
+Geri sar ve tak
+
+Finish and load
+Bitir ve tak
+
+Keep shooting
+Çekmeye devam
+
+Loaded
+Takıldı
+
+%s  ·  %d exposures
+%s  ·  %d poz
+
+%s  END OF ROLL
+%s  RULO BİTTİ
+
+HOLD
+BASILI TUT
+
+M-Film's own cine look, cool shadows
+M-Film'in kendi sine görünümü, soğuk gölgeler
+
+Fine grain, natural skin tones
+İnce gren, doğal ten tonları
+
+Low light portraits, warm grain
+Az ışıkta portre, sıcak gren
+
+Natural colour, soft contrast
+Doğal renk, yumuşak kontrast
+
+Vivid colour for portraits
+Portreler için canlı renk
+
+Neutral skin, quiet colour
+Nötr ten, sakin renk
+
+More colour, same skin tones
+Daha çok renk, aynı ten tonları
+
+Ultra colour, punchy everyday
+Ultra renk, her gün canlı
+
+Bright consumer colour
+Parlak amatör renk
+
+Everyday colour, more speed
+Günlük renk, daha yüksek hız
+
+Crisp colour, cool and clean
+Net renk, serin ve temiz
+
+Airy pastels, fourth colour layer
+Hafif pasteller, dördüncü renk katmanı
+
+Night portraits, soft palette
+Gece portreleri, yumuşak palet
+
+Natural colour, fine grain
+Doğal renk, ince gren
+
+Clean daylight colour
+Temiz gün ışığı rengi
+
+Fuji greens, everyday snaps
+Fuji yeşilleri, günlük kareler
+
+Indoor speed, Fuji colour
+İç mekân hızı, Fuji rengi
+
+Night snaps, bold grain
+Gece kareleri, iri gren
+
+Fast all-rounder, cool shadows
+Hızlı ve çok yönlü, soğuk gölgeler
+
+Warm reds, holiday colour
+Sıcak kırmızılar, tatil rengi
+
+Saturated, punchy Agfa colour
+Doygun, canlı Agfa rengi
+
+Shot through the back: red-orange
+Arkasından pozlanmış: kırmızı-turuncu
+
+Rich colour, softer than the 50
+Zengin renk, 50'den daha yumuşak
+
+Neutral slide, balanced colour
+Nötr dia, dengeli renk
+
+Fast slide, clean colour
+Hızlı dia, temiz renk
+
+Fast slide, finer grain
+Hızlı dia, daha ince gren
+
+Soft slide film for skin
+Ten için yumuşak dia filmi
+
+Bright consumer slide
+Parlak amatör dia
+
+Legendary fine grain, deep reds
+Efsanevi ince gren, derin kırmızılar
+
+Magazine colour of the 70s
+70'lerin dergi rengi
+
+Faster Kodachrome, warm grain
+Daha hızlı Kodachrome, sıcak gren
+
+Warm, gentle Ektachrome
+Sıcak, yumuşak Ektachrome
+
+Very saturated Ektachrome
+Çok doygun Ektachrome
+
+Everyday Kodak slide
+Günlük Kodak dia
+
+Fast Kodak slide, more grain
+Hızlı Kodak dia, daha çok gren
+
+Extra saturated Kodak slide
+Ekstra doygun Kodak dia
+
+Cool, crisp Agfa slide
+Serin, net Agfa dia
+
+Slide in C-41: wild contrast
+C-41'de dia: çılgın kontrast
+
+Cross-processed, yellow highlights
+Çapraz banyo, sarı parlak alanlar
+
+Cross-process blues and yellows
+Çapraz banyonun mavileri ve sarıları
+
+Ultra fine grain, smooth tones
+Çok ince gren, pürüzsüz tonlar
+
+Sharp, modern B&W
+Keskin, modern siyah beyaz
+
+Push-ready, grainy nights
+İtmeye hazır, grenli geceler
+
+Chromogenic B&W, smooth grain
+Kromojenik siyah beyaz, pürüzsüz gren
+
+Infrared impression, white leaves
+Kızılötesi izlenimi, beyaz yapraklar
+
+Fine, sharp modern B&W
+İnce, keskin modern siyah beyaz
+
+Smooth grain at 400
+400'de pürüzsüz gren
+
+Pushes into the dark
+Karanlığa kadar itilir
+
+Classic medium speed B&W
+Klasik orta hızlı siyah beyaz
+
+Slow, super fine grain
+Yavaş, süper ince gren
+
+Fast classic Ilford
+Hızlı klasik Ilford
+
+C-41 B&W, smooth tones
+C-41 siyah beyaz, pürüzsüz tonlar
+
+Fine grain, deep blacks
+İnce gren, derin siyahlar
+
+Fast and contrasty B&W
+Hızlı ve kontrastlı siyah beyaz
+
+Very fine, slow Agfa B&W
+Çok ince, yavaş Agfa siyah beyaz
+
+Classic Agfa B&W
+Klasik Agfa siyah beyaz
+
+Extended red, dark skies
+Genişletilmiş kırmızı, koyu gökler
+
+Soft tonal B&W
+Yumuşak tonlu siyah beyaz
+
+Orthochromatic: reds go dark
+Ortokromatik: kırmızılar koyulaşır
+
+Infrared impression, bright leaves
+Kızılötesi izlenimi, parlak yapraklar
+
+Portra 800 shot at 1600, pushed a stop
+Portra 800, 1600'de çekilip bir stop itilmiş
+
+Portra 800 at 3200, pushed two stops
+Portra 800, 3200'de, iki stop itilmiş
+
+Warm everyday Kodak, bright colour
+Sıcak günlük Kodak, parlak renk
+
+Fuji's cheap and cheerful daylight film
+Fuji'nin ucuz ve neşeli gün ışığı filmi
+
+Fuji all-rounder, cool greens
+Çok yönlü Fuji, serin yeşiller
+
+Clean modern slide, neutral colour
+Temiz modern dia, nötr renk
+
+Cine daylight, finest grain
+Sine gün ışığı, en ince gren
+
+Cine tungsten, night goes blue
+Sine tungsten, gece maviye döner
+
+Cine daylight, soft movie colour
+Sine gün ışığı, yumuşak film rengi
+
+Cine night film, tungsten blue
+Sine gece filmi, tungsten mavisi
+
+Kodak's new cine daylight stock
+Kodak'ın yeni sine gün ışığı filmi

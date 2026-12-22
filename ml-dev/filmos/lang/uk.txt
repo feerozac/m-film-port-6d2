@@ -1,0 +1,1361 @@
+# M-Film Canon in Ukrainian: each text of the film OS as its sources have it (the English), and under it
+# the translation. tools/i18n/pack.py builds the camera's file from this; tools/i18n/README.md says how.
+
+under a minute
+менше хвилини
+
+about %d min
+близько %d хв
+
+about %d h %02d min
+близько %d год %02d хв
+
+Jan
+січ
+
+Feb
+лют
+
+Mar
+бер
+
+Apr
+кві
+
+May
+тра
+
+Jun
+чер
+
+Jul
+лип
+
+Aug
+сер
+
+Sep
+вер
+
+Oct
+жов
+
+Nov
+лис
+
+Dec
+гру
+
+D MMM YYYY
+D MMM YYYY
+
+DARKROOM
+ЛАБОРАТОРІЯ
+
+Darkroom
+Лабораторія
+
+No rolls yet — finish one, rewind it, and it waits here.
+Плівок поки немає — дознімайте одну, перемотайте, і вона чекатиме тут.
+
+No rolls yet — finish one, and it waits here.
+Плівок поки немає — дознімайте одну, і вона чекатиме тут.
+
+%d roll to develop · %d frames · %s
+До проявлення: %d плівка · кадрів: %d · %s
+
+%d rolls to develop · %d frames · %s
+Плівок до проявлення: %d · кадрів: %d · %s
+
+Everything is developed · %d roll of prints
+Усе проявлено · %d плівка з відбитками
+
+Everything is developed · %d rolls of prints
+Усе проявлено · плівок з відбитками: %d
+
+Faster: Darkrooms on a computer
+Швидше: Darkrooms на комп'ютері
+
+Faster: Darkrooms on a computer · mfilm.app
+Швидше: Darkrooms на комп'ютері · mfilm.app
+
+Develop %d
+Проявити %d
+
+Develop all
+Проявити всі
+
+Unmark
+Зняти позначку
+
+Mark
+Позначити
+
+Rewind roll
+Перемотати плівку
+
+Finish roll
+Завершити плівку
+
+Prints
+Відбитки
+
+Delete
+Видалити
+
+Develop again
+Проявити знову
+
+Back
+Назад
+
+Roll %03d rewound
+Плівку %03d перемотано
+
+Roll %03d finished
+Плівку %03d завершено
+
+Clearing its prints…
+Видалення відбитків…
+
+Deleting…
+Видалення…
+
+No frames shot on it yet
+На ній ще немає кадрів
+
+Still in the camera — rewind it first (SET)
+Ще в камері — спершу перемотайте (SET)
+
+Still in the camera — finish it first (SET)
+Ще в камері — спершу завершіть (SET)
+
+Nothing to develop
+Нічого проявляти
+
+No rolls yet
+Плівок поки немає
+
+Its prints could not all be cleared
+Не всі відбитки вдалося видалити
+
+Not all of it could be deleted
+Не все вдалося видалити
+
+Deleted
+Видалено
+
+Roll %03d · %d frame · %s
+Плівка %03d · %d кадр · %s
+
+Roll %03d · %d frames · %s
+Плівка %03d · кадрів: %d · %s
+
+IN CAMERA
+У КАМЕРІ
+
+DEVELOPED
+ПРОЯВЛЕНО
+
+%d OF %d DEVELOPED
+ПРОЯВЛЕНО %d З %d
+
+TO DEVELOP
+ДО ПРОЯВЛЕННЯ
+
+Small
+Малий
+
+Medium
+Середній
+
+Large
+Великий
+
+Develop roll %03d again?
+Проявити плівку %03d знову?
+
+New prints of its %d frame, as set now, dated · %s · %s
+Новий відбиток %d кадру, з поточними налаштуваннями, з датою · %s · %s
+
+New prints of its %d frames, as set now, dated · %s · %s
+Нові відбитки (кадрів: %d), з поточними налаштуваннями, з датою · %s · %s
+
+New prints of its %d frame, as set now · %s · %s
+Новий відбиток %d кадру, з поточними налаштуваннями · %s · %s
+
+New prints of its %d frames, as set now · %s · %s
+Нові відбитки (кадрів: %d), з поточними налаштуваннями · %s · %s
+
+Size: %s
+Розмір: %s
+
+Cancel
+Скасувати
+
+Rewind roll %03d?
+Перемотати плівку %03d?
+
+Finish roll %03d?
+Завершити плівку %03d?
+
+%d frame stays unexposed. It then waits here to be developed.
+%d кадр залишиться неекспонованим. Плівка чекатиме тут проявлення.
+
+%d frames stay unexposed. It then waits here to be developed.
+Неекспонованих кадрів: %d. Плівка чекатиме тут проявлення.
+
+It then waits here to be developed.
+Плівка чекатиме тут проявлення.
+
+Rewind
+Перемотати
+
+Finish
+Завершити
+
+the screen's 720 × 480
+720 × 480, як екран
+
+a third of the sensor each way, zoom
+третина сенсора з кожного боку, зум
+
+half the sensor each way, more zoom
+половина сенсора з кожного боку, більший зум
+
+The battery is low. Develop?
+Батарея розряджена. Проявити?
+
+Continuous AF is on: the lens may hunt. Turn it off or set the lens to MF.
+Безперервний AF увімк.: об'єктив шукає фокус. Вимкніть або ввімкніть MF.
+
+Develop %d roll?
+Проявити %d плівку?
+
+Develop %d rolls?
+Проявити плівки (%d)?
+
+%d frame · %s: %s · %s
+%d кадр · %s: %s · %s
+
+%d frames · %s: %s · %s
+Кадрів: %d · %s: %s · %s
+
+Develop
+Проявити
+
+Delete its prints?
+Видалити її відбитки?
+
+Delete roll %03d?
+Видалити плівку %03d?
+
+Delete all of roll %03d?
+Видалити плівку %03d повністю?
+
+Its %d frame, prints and log. They can't come back.
+Її %d кадр, відбитки й журнал. Повернути їх не можна.
+
+Its %d frames, prints and log. They can't come back.
+Її кадри (%d), відбитки й журнал. Повернути їх не можна.
+
+Prints only keeps the RAW files and the log.
+Лише відбитки: файли RAW і журнал залишаться.
+
+Its JPEGs in DCIM go too.
+Її JPEG у DCIM теж зникнуть.
+
+Prints only
+Лише відбитки
+
+Whole roll
+Усю плівку
+
+Keep
+Залишити
+
+Not enough memory for the darkroom.
+Бракує пам'яті для лабораторії.
+
+Shot rolls appear here once they are rewound.
+Відзняті плівки з'являться тут після перемотування.
+
+Shot rolls appear here once they are finished.
+Відзняті плівки з'являться тут після завершення.
+
+%s has left the shelf — the RAWs are still on the card
+%s більше немає на полиці — файли RAW лишилися на карті
+
+%s was shot as JPEG — set Image quality to RAW
+%s знято в JPEG — встановіть якість зображення RAW
+
+%d frames were shot as JPEG — set Image quality to RAW
+Кадрів, знятих у JPEG: %d — встановіть якість зображення RAW
+
+%s isn't on the card — was it deleted?
+%s немає на карті — файл видалено?
+
+No RAW file — shoot with Image quality RAW
+Немає файлу RAW — знімайте з якістю зображення RAW
+
+Not enough memory
+Бракує пам'яті
+
+Frame %d: %s
+Кадр %d: %s
+
+Not enough memory to develop
+Бракує пам'яті для проявлення
+
+Not enough memory for medium prints: small
+Бракує пам'яті для середніх відбитків: малі
+
+Not enough memory for large prints: medium
+Бракує пам'яті для великих відбитків: середні
+
+Not enough memory for large prints: small
+Бракує пам'яті для великих відбитків: малі
+
+Mixing the chemistry
+Змішування хімії
+
+Exposing the paper
+Експонування паперу
+
+Developer
+Проявник
+
+Fixer · wash
+Фіксаж · промивання
+
+Enlarging
+Збільшення
+
+%d to go · %s
+лишилося %d · %s
+
+DONE
+ГОТОВО
+
+%d roll
+%d плівка
+
+%d rolls
+Плівок: %d
+
+%d print
+%d відбиток
+
+%d prints
+Відбитків: %d
+
+%d frame could not be developed
+%d кадр не вдалося проявити
+
+%d frames could not be developed
+Не проявлено кадрів: %d
+
+ROLL %03d
+ПЛІВКА %03d
+
+Frame %d of %d
+Кадр %d з %d
+
+SMALL
+МАЛИЙ
+
+MEDIUM
+СЕРЕДНІЙ
+
+LARGE
+ВЕЛИКИЙ
+
+See the prints
+Переглянути відбитки
+
+Stop
+Стоп
+
+Any button: screen back
+Будь-яка кнопка: увімкнути екран
+
+Dim the screen
+Притушити екран
+
+Keep the camera on
+Не вимикати камеру
+
+Stop developing?
+Зупинити проявлення?
+
+The prints made so far are kept; the rest wait in the darkroom.
+Готові відбитки збережуться; решта чекатиме в лабораторії.
+
+Keep going
+Продовжити
+
+PRINTS
+ВІДБИТКИ
+
+No prints yet
+Відбитків поки немає
+
+Develop a roll in the darkroom and its prints show here.
+Проявіть плівку в лабораторії, і її відбитки з'являться тут.
+
+DEVELOPED SMALL: NO ZOOM
+ПРОЯВЛЕНО МАЛИМ: БЕЗ ЗУМУ
+
+Frame %d was not developed
+Кадр %d не проявлено
+
+No contact sheet
+Немає контактного аркуша
+
+Develop the roll again to make it
+Проявіть плівку знову, щоб його створити
+
+%s was shot as JPEG: set Image quality to RAW
+%s знято в JPEG: встановіть якість зображення RAW
+
+%s isn't on the card
+%s немає на карті
+
+No RAW file was logged for it
+Для нього не записано файл RAW
+
+%s · frame %d of %d
+%s · кадр %d з %d
+
+SET SHEET   %s HIDE
+SET АРКУШ   %s СХОВАТИ
+
+ARROWS MOVE   SET OUT
+СТРІЛКИ РУХ   SET НАЗАД
+
+SET OPEN   WHEEL ROLLS
+SET ВІДКРИТИ   ДИСК ПЛІВКИ
+
+WHEEL ZOOM   SET SHEET
+ДИСК ЗУМ   SET АРКУШ
+
+can't read the file
+не вдається прочитати файл
+
+not a CR2 file
+це не файл CR2
+
+no RAW in this file
+у файлі немає RAW
+
+can't read the RAW
+не вдається прочитати RAW
+
+sRAW / mRAW: shoot full RAW
+sRAW / mRAW: знімайте в повному RAW
+
+can't open the RAW file
+не вдається відкрити файл RAW
+
+no colour table for this film on the card
+на карті немає таблиці кольору для цієї плівки
+
+can't write the print
+не вдається записати відбиток
+
+Soft warm skin, gentle highlights
+Ніжна тепла шкіра, м'які світла
+
+Tungsten cine film, night goes blue
+Кіноплівка для ламп, ніч синіє
+
+Punchy colour, ultra fine grain
+Соковиті кольори, наддрібне зерно
+
+Golden hour, all day long
+Золота година цілий день
+
+Green shadows, everyday snaps
+Зелені тіні, щоденні знімки
+
+Vivid slide film, hard contrast
+Яскрава слайдова плівка, жорсткий контраст
+
+Classic B&W, forgiving latitude
+Класична ч/б, пробачає помилки
+
+Gritty contrast, street classic
+Різкий контраст, вулична класика
+
+COLOUR
+КОЛЬОРОВІ
+
+SLIDE
+СЛАЙД
+
+B&W
+Ч/Б
+
+CINE
+КІНО
+
+This camera's M·FILM has no darkroom of its own,
+У M·FILM на цій камері немає власної лабораторії,
+
+to leave the camera the memory it needs.
+щоб камері лишилася потрібна їй пам'ять.
+
+Your rolls are on the card, every frame in RAW:
+Ваші плівки на карті, кожен кадр у RAW:
+
+develop them with Darkrooms on a computer.
+проявіть їх у Darkrooms на комп'ютері.
+
+No film
+Без плівки
+
+Load a roll to start shooting
+Зарядіть плівку, щоб знімати
+
+%d shot · %d left
+знято %d · лишилося %d
+
+End of roll · rewind to load
+Кінець плівки · перемотайте її
+
+End of roll · ready to develop
+Кінець плівки · можна проявляти
+
+HOME
+ДІМ
+
+Select
+Вибрати
+
+Open
+Відкрити
+
+Settings
+Налаштування
+
+Camera
+Камера
+
+Classic
+Класика
+
+Minimal
+Мінімал
+
+Rangefinder
+Далекомір
+
+Clean
+Чистий
+
+Off
+Вимк.
+
+Load film
+Зарядити плівку
+
+Choose a stock and start shooting
+Виберіть плівку і знімайте
+
+%s · %d of %d
+%s · %d з %d
+
+%d left · the last frames · rewind the roll
+ще %d · останні кадри · перемотати
+
+%d left · the last frames · finish the roll
+ще %d · останні кадри · завершити
+
+Rewind roll %03d
+Перемотати плівку %03d
+
+Develop roll %03d
+Проявити плівку %03d
+
+%s · all %d frames shot
+%s · відзнято всі %d
+
+Load a new film
+Зарядити нову плівку
+
+Change film
+Змінити плівку
+
+This roll waits in the darkroom
+Ця плівка чекає в лабораторії
+
+Rewinds this roll first
+Спершу перемотає цю плівку
+
+Finishes this roll first
+Спершу завершить цю плівку
+
+Develop your rolls · your prints
+Проявлення плівок · ваші відбитки
+
+%s viewfinder · %s prints · %s
+%s · відбитки %s · %s
+
+Realistic
+Реалістичний
+
+Basic
+Простий
+
+Dial in Av
+Диск в Av
+
+Up / Down
+Вгору / Вниз
+
+Menu only
+Лише меню
+
+When no film
+Коли немає плівки
+
+Always
+Завжди
+
+Free
+Вільно
+
+Locked
+Закріплено
+
+Auto
+Авто
+
+Normal
+Звичайно
+
+Upside down
+Догори дриґом
+
+Mirrored
+Дзеркально
+
+Viewfinder
+Видошукач
+
+What shows over LiveView while you shoot.
+Що показано поверх LiveView під час зйомки.
+
+Exposure simulation
+Симуляція експозиції
+
+On: LiveView shows the exposure you'll get. Off: bright, to focus a manual lens.
+Увімк.: LiveView показує майбутню експозицію. Вимк.: яскраво, для ручного фокусу.
+
+Print size
+Розмір відбитків
+
+How big the darkroom develops. Bigger prints zoom in further and take longer.
+Розмір відбитків лабораторії. Більші сильніше збільшуються і робляться довше.
+
+Date stamp
+Дата на знімку
+
+The day it was shot in the corner of each print, like a compact's data back.
+День зйомки в куті кожного відбитка, як у компакта з датувальною кришкою.
+
+Film mode
+Режим плівки
+
+Basic: a finished roll goes straight to the darkroom. Realistic: rewind it first.
+Простий: відзнята плівка одразу йде в лабораторію. Реалістичний: спершу перемотка.
+
+Film ISO
+ISO плівки
+
+Locked: the ISO stays at the film's while a roll is in. Free: turn it as you like.
+Закріплено: ISO як у плівки, доки вона заряджена. Вільно: змінюйте як завгодно.
+
+Flash
+Спалах
+
+On: a flash that is raised, or on the hot shoe, fires. Off: it never does.
+Увімк.: піднятий спалах або спалах на башмаку спрацьовує. Вимк.: ніколи.
+
+Manual lens
+Ручний об'єктив
+
+The aperture of an adapted lens, which the camera can't read.
+Діафрагма об'єктива через адаптер, яку камера не бачить.
+
+Advanced
+Додатково
+
+LEDs, wind lever, start up, screen colour, the debug log.
+Світлодіоди, важіль взводу, запуск, колір екрана, журнал налагодження.
+
+Canon menu
+Меню Canon
+
+Leave and open the camera's own menu (format card, RAW...).
+Вийти й відкрити власне меню камери (форматування карти, RAW...).
+
+About
+Про програму
+
+M·FILM by HNGSeries · Barlow typeface by Jeremy Tribby (SIL OFL)
+M·FILM від HNGSeries · шрифт Barlow, Jeremy Tribby (SIL OFL)
+
+Support M·FILM
+Підтримати M·FILM
+
+Scan the code with your phone to buy the developer a coffee.
+Відскануйте код телефоном, щоб пригостити розробника кавою.
+
+Language
+Мова
+
+Auto: the language of the camera's own menu, where M·FILM has it.
+Авто: мова меню камери, якщо вона є в M·FILM.
+
+Lens
+Об'єктив
+
+Adapted manual lenses report no aperture: set it here.
+Ручні об'єктиви через адаптер не повідомляють діафрагму: задайте її тут.
+
+Aperture
+Діафрагма
+
+The f-stop on the lens ring. Shown in the HUD, logged for the lab.
+Число f на кільці об'єктива. Видно в HUD, записується для лабораторії.
+
+Widest aperture
+Найбільша діафрагма
+
+Your manual lens' widest f-stop: the ring stops there.
+Найбільше відкриття вашого ручного об'єктива: кільце зупиняється на ньому.
+
+Aperture control
+Керування діафрагмою
+
+How to turn the aperture ring in LiveView.
+Як змінювати діафрагму в LiveView.
+
+LEDs on half-press
+Світлодіоди при напівнатисканні
+
+Like a real SLR: the readout lights while metering, and when you turn a dial.
+Як у справжньої дзеркалки: індикація світиться під час заміру й коли крутите диск.
+
+Focusing screen
+Фокусувальний екран
+
+A split-image circle, or the rangefinder's patch (decoration only).
+Клиновий далекомір або пляма далекоміра (лише прикраса).
+
+Wind lever
+Важіль взводу
+
+After each frame the viewfinder asks for SET, to wind on.
+Після кожного кадру видошукач просить SET, щоб взвести.
+
+Battery in the viewfinder
+Батарея у видошукачі
+
+A small battery beside the readout.
+Маленька батарея поруч з індикацією.
+
+Start screen
+Стартовий екран
+
+The film shelf when the camera turns on.
+Полиця з плівками при ввімкненні камери.
+
+Boot animation
+Анімація запуску
+
+The aperture opening on the name at power on.
+Діафрагма, що відкривається на назві при ввімкненні.
+
+Page fade
+Плавна зміна сторінок
+
+A short fade between the shelf, the darkroom and the prints. Off: they change at once.
+Короткий перехід між полицею, лабораторією та відбитками. Вимк.: одразу.
+
+Hide Canon's graphics
+Сховати графіку Canon
+
+Canon's exposure scale and icons stay off the viewfinder. Its focus frame goes too.
+Шкала експозиції та значки Canon не видно у видошукачі. Рамку фокуса теж.
+
+Screen colour
+Колір екрана
+
+Match these colours to what you see around you.
+Підберіть ці кольори під те, що бачите довкола.
+
+Screen orientation
+Орієнтація екрана
+
+Auto follows the hinge. Set one if the screen shows the wrong way round.
+Авто стежить за шарніром. Задайте вручну, якщо екран перевернуто.
+
+PLAY shows prints only
+PLAY показує лише відбитки
+
+Canon's playback would show frames the darkroom hasn't developed.
+Перегляд Canon показав би кадри, які лабораторія ще не проявила.
+
+Re-apply film settings
+Застосувати налаштування плівки знову
+
+After changing picture style, white balance or ISO by hand.
+Після ручної зміни стилю зображення, балансу білого чи ISO.
+
+Debug log
+Журнал налагодження
+
+Writes ML/FILMROLL.LOG for troubleshooting.
+Пише ML/FILMROLL.LOG для пошуку несправностей.
+
+Conversion
+Перетворення
+
+How colours are sent to the screen. Canon's way suits the EOS M.
+Як кольори передаються на екран. Спосіб Canon пасує EOS M.
+
+Colour
+Колір
+
+Less or more saturated.
+Менш або більш насичений.
+
+Warmth
+Теплота
+
+Towards blue or towards amber, white included.
+До синього чи до бурштинового, разом з білим.
+
+Brightness
+Яскравість
+
+Deeper or lighter mid tones; black and white stay.
+Темніші чи світліші середні тони; чорний і білий лишаються.
+
+Reset
+Скинути
+
+Back to the colours as designed.
+Повернути задумані кольори.
+
+The viewfinder, the prints, the film mode
+Видошукач, відбитки, режим плівки
+
+Aperture for adapted lenses
+Діафрагма для об'єктивів через адаптер
+
+The details, and what you set once
+Деталі й те, що задають один раз
+
+Live: the whole film OS changes as you go
+Наживо: уся система змінюється одразу
+
+SETTINGS
+НАЛАШТУВАННЯ
+
+Change
+Змінити
+
+Toggle
+Перемкнути
+
+Adjust
+Змінити
+
+Screen colour as designed
+Колір екрана як задумано
+
+Film settings go in when you return to the camera
+Налаштування плівки застосуються після повернення до камери
+
+No film loaded
+Плівку не заряджено
+
+An SLR finder: LEDs and a needle
+Як у SLR: діоди і стрілка
+
+A small readout in the corner
+Мала індикація в куті
+
+Bright frame lines and a needle
+Яскраві рамки і стрілка
+
+The count after a shot, no more
+Лише лічильник після кадру
+
+Canon's own screen only
+Лише екран Canon
+
+LiveView bright, to focus by
+Яскравий LiveView, для фокуса
+
+Nothing over the picture
+Нічого поверх кадру
+
+LEDs light on half-press
+Діоди при напівнатисканні
+
+LEDs always lit
+Діоди світять завжди
+
+LIVEVIEW PREVIEW
+ПЕРЕГЛЯД LIVEVIEW
+
+720 × 480, the screen's
+720 × 480, як екран
+
+A third of the sensor each way
+Третина сенсора з боку
+
+Half the sensor each way
+Половина сенсора з боку
+
+The quickest. No zoom.
+Найшвидше. Без зуму.
+
+About 2 MP from 18. Zooms in.
+Близько 2 Мп з 18. Із зумом.
+
+About 4.5 MP from 18. Slowest.
+Близько 4,5 Мп з 18. Повільно.
+
+PRINT SIZE
+РОЗМІР ВІДБИТКІВ
+
+The day, on every print
+Дата на кожному відбитку
+
+No date on the prints
+Відбитки без дати
+
+DATE STAMP
+ДАТА НА ЗНІМКУ
+
+Rewind the roll, as on a film
+Перемотайте плівку, як у
+
+Shoot the roll, develop it.
+Відзніміть плівку і проявіть.
+
+camera, before it is developed.
+плівковій камері, і проявіть.
+
+Nothing to rewind.
+Перемотувати не треба.
+
+FILM MODE
+РЕЖИМ ПЛІВКИ
+
+LOCKED
+ЗАКРІПЛЕНО
+
+FREE
+ВІЛЬНО
+
+A film has one speed: turn
+У плівки одне ISO: поверніть
+
+Loading a roll sets the film's ISO;
+Зарядка плівки задає її ISO;
+
+the dial and it comes back.
+диск, і воно повернеться.
+
+the dial changes it after that.
+потім його змінює диск.
+
+FILM ISO
+ISO ПЛІВКИ
+
+WIDEST THE LENS OPENS
+НАЙБІЛЬША ДІАФРАГМА
+
+SET ON THE RING
+ЗАДАНО НА КІЛЬЦІ
+
+APERTURE
+ДІАФРАГМА
+
+TEST CHART
+ТЕСТОВА ТАБЛИЦЯ
+
+Thank you
+Дякуємо
+
+for shooting film with M·FILM
+що знімаєте на плівку з M·FILM
+
+SUPPORT
+ПІДТРИМКА
+
+ABOUT
+ПРО ПРОГРАМУ
+
+Film OS for the %s
+Плівкова ОС для %s
+
+VERSION %s · %s
+ВЕРСІЯ %s · %s
+
+Manual
+Вручну
+
+Scan the code
+Відскануйте код
+
+ROLL
+ПЛІВКА
+
+FRAMES
+КАДРИ
+
+NO ROLL
+НЕМАЄ ПЛІВКИ
+
+The camera is empty
+Камера порожня
+
+Load a roll from the film shelf.
+Зарядіть плівку з полиці.
+
+%s · ISO %d · %d exposures
+%s · ISO %d · кадрів: %d
+
+Loaded %s
+Заряджено %s
+
+LAST FRAMES
+ОСТАННІ КАДРИ
+
+Nothing shot yet — the roll is fresh.
+Ще нічого не знято — плівка свіжа.
+
+Rewinding…
+Перемотування…
+
+%d frames stay unexposed. Develop it now, or load a new roll first.
+Неекспонованих кадрів: %d. Проявіть зараз або спершу зарядіть нову плівку.
+
+Roll %03d is finished
+Плівку %03d завершено
+
+Rewind it, then develop it now or load a new roll first.
+Перемотайте її, тоді проявіть зараз або спершу зарядіть нову.
+
+Develop it now, or load a new roll first.
+Проявіть зараз або спершу зарядіть нову плівку.
+
+Develop now
+Проявити зараз
+
+New roll
+Нова плівка
+
+Not now
+Не зараз
+
+No sample for this film
+Немає зразка для цієї плівки
+
+SAMPLE
+ЗРАЗОК
+
+SET LOAD   PLAY BACK
+SET ЗАРЯДИТИ   PLAY НАЗАД
+
+Favorites are full (%d): unstar one first
+Обране заповнене (%d): спершу зніміть одну зірку
+
+%s starred (%d of %d)
+%s із зіркою (%d з %d)
+
+%s unstarred
+%s без зірки
+
+FILM
+ПЛІВКА
+
+PROCESS
+ПРОЦЕС
+
+EXP
+КАДР
+
+FAVORITES
+ОБРАНЕ
+
+RECENT
+НЕЩОДАВНІ
+
+Film
+Плівка
+
+Shelf
+Полиця
+
+Exposures
+Кадри
+
+Rewind & load
+Перем. і нова
+
+Finish & load
+Кінець і нова
+
+Load
+Зарядити
+
+Star
+Зірка
+
+Sample
+Зразок
+
+%d of %d frames on %s are still unexposed. They will be lost.
+%d з %d кадрів на %s ще не експоновані. Вони пропадуть.
+
+Rewind and load
+Перемотати й зарядити
+
+Finish and load
+Завершити й зарядити
+
+Keep shooting
+Знімати далі
+
+Loaded
+Заряджено
+
+%s  ·  %d exposures
+%s  ·  кадрів: %d
+
+%s  END OF ROLL
+%s  КІНЕЦЬ ПЛІВКИ
+
+HOLD
+ТРИМАЙТЕ
+
+M-Film's own cine look, cool shadows
+Власний кіновигляд M-Film, холодні тіні
+
+Fine grain, natural skin tones
+Дрібне зерно, природна шкіра
+
+Low light portraits, warm grain
+Портрети при слабкому світлі, тепле зерно
+
+Natural colour, soft contrast
+Природні кольори, м'який контраст
+
+Vivid colour for portraits
+Яскраві кольори для портретів
+
+Neutral skin, quiet colour
+Нейтральна шкіра, спокійні кольори
+
+More colour, same skin tones
+Більше кольору, та сама шкіра
+
+Ultra colour, punchy everyday
+Ультракольори, соковита щоденна
+
+Bright consumer colour
+Яскраві споживчі кольори
+
+Everyday colour, more speed
+Щоденні кольори, більша швидкість
+
+Crisp colour, cool and clean
+Чіткі кольори, холодні й чисті
+
+Airy pastels, fourth colour layer
+Повітряні пастелі, четвертий шар кольору
+
+Night portraits, soft palette
+Нічні портрети, м'яка палітра
+
+Natural colour, fine grain
+Природні кольори, дрібне зерно
+
+Clean daylight colour
+Чисті денні кольори
+
+Fuji greens, everyday snaps
+Зелені Fuji, щоденні знімки
+
+Indoor speed, Fuji colour
+Швидкість для приміщень, кольори Fuji
+
+Night snaps, bold grain
+Нічні знімки, сміливе зерно
+
+Fast all-rounder, cool shadows
+Швидка універсальна, холодні тіні
+
+Warm reds, holiday colour
+Теплі червоні, кольори відпустки
+
+Saturated, punchy Agfa colour
+Насичені, соковиті кольори Agfa
+
+Shot through the back: red-orange
+Знято крізь основу: червоно-помаранчевий
+
+Rich colour, softer than the 50
+Багаті кольори, м'якша за 50
+
+Neutral slide, balanced colour
+Нейтральний слайд, збалансовані кольори
+
+Fast slide, clean colour
+Швидкий слайд, чисті кольори
+
+Fast slide, finer grain
+Швидкий слайд, дрібніше зерно
+
+Soft slide film for skin
+М'яка слайдова плівка для шкіри
+
+Bright consumer slide
+Яскравий споживчий слайд
+
+Legendary fine grain, deep reds
+Легендарне дрібне зерно, глибокі червоні
+
+Magazine colour of the 70s
+Журнальні кольори 70-х
+
+Faster Kodachrome, warm grain
+Швидший Kodachrome, тепле зерно
+
+Warm, gentle Ektachrome
+Теплий, м'який Ektachrome
+
+Very saturated Ektachrome
+Дуже насичений Ektachrome
+
+Everyday Kodak slide
+Щоденний слайд Kodak
+
+Fast Kodak slide, more grain
+Швидкий слайд Kodak, більше зерна
+
+Extra saturated Kodak slide
+Особливо насичений слайд Kodak
+
+Cool, crisp Agfa slide
+Холодний, чіткий слайд Agfa
+
+Slide in C-41: wild contrast
+Слайд у C-41: шалений контраст
+
+Cross-processed, yellow highlights
+Крос-процес, жовті світла
+
+Cross-process blues and yellows
+Крос-процес: сині й жовті
+
+Ultra fine grain, smooth tones
+Наддрібне зерно, плавні тони
+
+Sharp, modern B&W
+Різка, сучасна ч/б
+
+Push-ready, grainy nights
+Готова до пушу, зернисті ночі
+
+Chromogenic B&W, smooth grain
+Хромогенна ч/б, плавне зерно
+
+Infrared impression, white leaves
+Інфрачервоний ефект, біле листя
+
+Fine, sharp modern B&W
+Дрібна, різка сучасна ч/б
+
+Smooth grain at 400
+Плавне зерно на 400
+
+Pushes into the dark
+Пушиться в темряву
+
+Classic medium speed B&W
+Класична ч/б середньої чутливості
+
+Slow, super fine grain
+Повільна, наддрібне зерно
+
+Fast classic Ilford
+Швидкий класичний Ilford
+
+C-41 B&W, smooth tones
+Ч/б C-41, плавні тони
+
+Fine grain, deep blacks
+Дрібне зерно, глибокий чорний
+
+Fast and contrasty B&W
+Швидка й контрастна ч/б
+
+Very fine, slow Agfa B&W
+Дуже дрібна, повільна ч/б Agfa
+
+Classic Agfa B&W
+Класична ч/б Agfa
+
+Extended red, dark skies
+Розширений червоний, темне небо
+
+Soft tonal B&W
+М'яка тональна ч/б
+
+Orthochromatic: reds go dark
+Ортохроматична: червоне темніє
+
+Infrared impression, bright leaves
+Інфрачервоний ефект, світле листя
+
+Portra 800 shot at 1600, pushed a stop
+Portra 800 на 1600, пуш на ступінь
+
+Portra 800 at 3200, pushed two stops
+Portra 800 на 3200, пуш на два ступені
+
+Warm everyday Kodak, bright colour
+Тепла щоденна Kodak, яскраві кольори
+
+Fuji's cheap and cheerful daylight film
+Дешева й весела денна плівка Fuji
+
+Fuji all-rounder, cool greens
+Універсальна Fuji, холодні зелені
+
+Clean modern slide, neutral colour
+Чистий сучасний слайд, нейтральні кольори
+
+Cine daylight, finest grain
+Кіно денне, найдрібніше зерно
+
+Cine tungsten, night goes blue
+Кіно для ламп, ніч синіє
+
+Cine daylight, soft movie colour
+Кіно денне, м'які кінокольори
+
+Cine night film, tungsten blue
+Нічна кіноплівка, синє світло ламп
+
+Kodak's new cine daylight stock
+Нова денна кіноплівка Kodak

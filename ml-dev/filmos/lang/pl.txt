@@ -1,0 +1,1361 @@
+# M-Film Canon in Polish: each text of the film OS as its sources have it (the English), and under it
+# the translation. tools/i18n/pack.py builds the camera's file from this; tools/i18n/README.md says how.
+
+under a minute
+mniej niż minuta
+
+about %d min
+około %d min
+
+about %d h %02d min
+około %d h %02d min
+
+Jan
+sty
+
+Feb
+lut
+
+Mar
+mar
+
+Apr
+kwi
+
+May
+maj
+
+Jun
+cze
+
+Jul
+lip
+
+Aug
+sie
+
+Sep
+wrz
+
+Oct
+paź
+
+Nov
+lis
+
+Dec
+gru
+
+D MMM YYYY
+D MMM YYYY
+
+DARKROOM
+CIEMNIA
+
+Darkroom
+Ciemnia
+
+No rolls yet — finish one, rewind it, and it waits here.
+Nie ma jeszcze rolek — skończ jedną, zwiń ją, a poczeka tutaj.
+
+No rolls yet — finish one, and it waits here.
+Nie ma jeszcze rolek — skończ jedną, a poczeka tutaj.
+
+%d roll to develop · %d frames · %s
+Do wywołania: %d rolka · klatek: %d · %s
+
+%d rolls to develop · %d frames · %s
+Rolek do wywołania: %d · klatek: %d · %s
+
+Everything is developed · %d roll of prints
+Wszystko wywołane · %d rolka z odbitkami
+
+Everything is developed · %d rolls of prints
+Wszystko wywołane · rolek z odbitkami: %d
+
+Faster: Darkrooms on a computer
+Szybciej: Darkrooms na komputerze
+
+Faster: Darkrooms on a computer · mfilm.app
+Szybciej: Darkrooms na komputerze · mfilm.app
+
+Develop %d
+Wywołaj %d
+
+Develop all
+Wywołaj wszystko
+
+Unmark
+Odznacz
+
+Mark
+Zaznacz
+
+Rewind roll
+Zwiń rolkę
+
+Finish roll
+Zakończ rolkę
+
+Prints
+Odbitki
+
+Delete
+Usuń
+
+Develop again
+Wywołaj ponownie
+
+Back
+Wstecz
+
+Roll %03d rewound
+Rolka %03d zwinięta
+
+Roll %03d finished
+Rolka %03d zakończona
+
+Clearing its prints…
+Usuwanie odbitek…
+
+Deleting…
+Usuwanie…
+
+No frames shot on it yet
+Nie ma na niej jeszcze zdjęć
+
+Still in the camera — rewind it first (SET)
+Nadal w aparacie — najpierw ją zwiń (SET)
+
+Still in the camera — finish it first (SET)
+Nadal w aparacie — najpierw ją zakończ (SET)
+
+Nothing to develop
+Nie ma nic do wywołania
+
+No rolls yet
+Nie ma jeszcze rolek
+
+Its prints could not all be cleared
+Nie udało się usunąć wszystkich odbitek
+
+Not all of it could be deleted
+Nie udało się usunąć wszystkiego
+
+Deleted
+Usunięto
+
+Roll %03d · %d frame · %s
+Rolka %03d · %d klatka · %s
+
+Roll %03d · %d frames · %s
+Rolka %03d · klatek: %d · %s
+
+IN CAMERA
+W APARACIE
+
+DEVELOPED
+WYWOŁANA
+
+%d OF %d DEVELOPED
+WYWOŁANO %d Z %d
+
+TO DEVELOP
+DO WYWOŁANIA
+
+Small
+Mały
+
+Medium
+Średni
+
+Large
+Duży
+
+Develop roll %03d again?
+Wywołać rolkę %03d ponownie?
+
+New prints of its %d frame, as set now, dated · %s · %s
+Nowa odbitka %d klatki, według obecnych ustawień, z datą · %s · %s
+
+New prints of its %d frames, as set now, dated · %s · %s
+Nowe odbitki (klatek: %d), według obecnych ustawień, z datą · %s · %s
+
+New prints of its %d frame, as set now · %s · %s
+Nowa odbitka %d klatki, według obecnych ustawień · %s · %s
+
+New prints of its %d frames, as set now · %s · %s
+Nowe odbitki (klatek: %d), według obecnych ustawień · %s · %s
+
+Size: %s
+Rozmiar: %s
+
+Cancel
+Anuluj
+
+Rewind roll %03d?
+Zwinąć rolkę %03d?
+
+Finish roll %03d?
+Zakończyć rolkę %03d?
+
+%d frame stays unexposed. It then waits here to be developed.
+%d klatka zostanie nienaświetlona. Rolka poczeka tutaj na wywołanie.
+
+%d frames stay unexposed. It then waits here to be developed.
+Nienaświetlonych klatek: %d. Rolka poczeka tutaj na wywołanie.
+
+It then waits here to be developed.
+Rolka poczeka tutaj na wywołanie.
+
+Rewind
+Zwiń
+
+Finish
+Zakończ
+
+the screen's 720 × 480
+720 × 480, jak ekran
+
+a third of the sensor each way, zoom
+jedna trzecia matrycy w każdą stronę, zoom
+
+half the sensor each way, more zoom
+połowa matrycy w każdą stronę, większy zoom
+
+The battery is low. Develop?
+Akumulator jest słaby. Wywołać?
+
+Continuous AF is on: the lens may hunt. Turn it off or set the lens to MF.
+Ciągły AF włączony: obiektyw może szukać ostrości. Wyłącz go lub ustaw MF.
+
+Develop %d roll?
+Wywołać %d rolkę?
+
+Develop %d rolls?
+Wywołać rolki (%d)?
+
+%d frame · %s: %s · %s
+%d klatka · %s: %s · %s
+
+%d frames · %s: %s · %s
+Klatek: %d · %s: %s · %s
+
+Develop
+Wywołaj
+
+Delete its prints?
+Usunąć jej odbitki?
+
+Delete roll %03d?
+Usunąć rolkę %03d?
+
+Delete all of roll %03d?
+Usunąć całą rolkę %03d?
+
+Its %d frame, prints and log. They can't come back.
+Jej %d klatka, odbitki i dziennik. Nie da się ich odzyskać.
+
+Its %d frames, prints and log. They can't come back.
+Jej klatki (%d), odbitki i dziennik. Nie da się ich odzyskać.
+
+Prints only keeps the RAW files and the log.
+Tylko odbitki: pliki RAW i dziennik zostają.
+
+Its JPEGs in DCIM go too.
+Jej pliki JPEG w DCIM też znikną.
+
+Prints only
+Tylko odbitki
+
+Whole roll
+Cała rolka
+
+Keep
+Zachowaj
+
+Not enough memory for the darkroom.
+Za mało pamięci na ciemnię.
+
+Shot rolls appear here once they are rewound.
+Naświetlone rolki pojawią się tutaj po zwinięciu.
+
+Shot rolls appear here once they are finished.
+Naświetlone rolki pojawią się tutaj po zakończeniu.
+
+%s has left the shelf — the RAWs are still on the card
+%s nie ma już na półce — pliki RAW nadal są na karcie
+
+%s was shot as JPEG — set Image quality to RAW
+%s zrobiono jako JPEG — ustaw Jakość obrazu na RAW
+
+%d frames were shot as JPEG — set Image quality to RAW
+Klatek zrobionych jako JPEG: %d — ustaw Jakość obrazu na RAW
+
+%s isn't on the card — was it deleted?
+%s nie ma na karcie — czy został usunięty?
+
+No RAW file — shoot with Image quality RAW
+Brak pliku RAW — fotografuj z Jakością obrazu RAW
+
+Not enough memory
+Za mało pamięci
+
+Frame %d: %s
+Klatka %d: %s
+
+Not enough memory to develop
+Za mało pamięci na wywołanie
+
+Not enough memory for medium prints: small
+Za mało pamięci na średnie odbitki: małe
+
+Not enough memory for large prints: medium
+Za mało pamięci na duże odbitki: średnie
+
+Not enough memory for large prints: small
+Za mało pamięci na duże odbitki: małe
+
+Mixing the chemistry
+Mieszanie chemii
+
+Exposing the paper
+Naświetlanie papieru
+
+Developer
+Wywoływacz
+
+Fixer · wash
+Utrwalacz · płukanie
+
+Enlarging
+Powiększanie
+
+%d to go · %s
+zostało %d · %s
+
+DONE
+GOTOWE
+
+%d roll
+%d rolka
+
+%d rolls
+Rolek: %d
+
+%d print
+%d odbitka
+
+%d prints
+Odbitki: %d
+
+%d frame could not be developed
+%d klatki nie udało się wywołać
+
+%d frames could not be developed
+Niewywołanych klatek: %d
+
+ROLL %03d
+ROLKA %03d
+
+Frame %d of %d
+Klatka %d z %d
+
+SMALL
+MAŁY
+
+MEDIUM
+ŚREDNI
+
+LARGE
+DUŻY
+
+See the prints
+Zobacz odbitki
+
+Stop
+Stop
+
+Any button: screen back
+Dowolny przycisk: ekran wraca
+
+Dim the screen
+Przyciemnij ekran
+
+Keep the camera on
+Nie wyłączaj aparatu
+
+Stop developing?
+Przerwać wywoływanie?
+
+The prints made so far are kept; the rest wait in the darkroom.
+Gotowe odbitki zostają; reszta czeka w ciemni.
+
+Keep going
+Kontynuuj
+
+PRINTS
+ODBITKI
+
+No prints yet
+Nie ma jeszcze odbitek
+
+Develop a roll in the darkroom and its prints show here.
+Wywołaj rolkę w ciemni, a jej odbitki pojawią się tutaj.
+
+DEVELOPED SMALL: NO ZOOM
+WYWOŁANO MAŁE: BEZ ZOOMU
+
+Frame %d was not developed
+Klatka %d nie została wywołana
+
+No contact sheet
+Brak stykówki
+
+Develop the roll again to make it
+Wywołaj rolkę ponownie, aby ją zrobić
+
+%s was shot as JPEG: set Image quality to RAW
+%s zrobiono jako JPEG: ustaw Jakość obrazu na RAW
+
+%s isn't on the card
+%s nie ma na karcie
+
+No RAW file was logged for it
+Nie zapisano dla niej pliku RAW
+
+%s · frame %d of %d
+%s · klatka %d z %d
+
+SET SHEET   %s HIDE
+SET STYKÓWKA   %s UKRYJ
+
+ARROWS MOVE   SET OUT
+STRZAŁKI PRZESUŃ   SET WYJDŹ
+
+SET OPEN   WHEEL ROLLS
+SET OTWÓRZ   KÓŁKO ROLKI
+
+WHEEL ZOOM   SET SHEET
+KÓŁKO ZOOM   SET STYKÓWKA
+
+can't read the file
+nie można odczytać pliku
+
+not a CR2 file
+to nie jest plik CR2
+
+no RAW in this file
+brak RAW w tym pliku
+
+can't read the RAW
+nie można odczytać RAW
+
+sRAW / mRAW: shoot full RAW
+sRAW / mRAW: fotografuj w pełnym RAW
+
+can't open the RAW file
+nie można otworzyć pliku RAW
+
+no colour table for this film on the card
+brak tablicy kolorów tego filmu na karcie
+
+can't write the print
+nie można zapisać odbitki
+
+Soft warm skin, gentle highlights
+Miękka, ciepła skóra, łagodne światła
+
+Tungsten cine film, night goes blue
+Film kinowy do światła żarowego, noc robi się niebieska
+
+Punchy colour, ultra fine grain
+Wyrazisty kolor, ultradrobne ziarno
+
+Golden hour, all day long
+Złota godzina przez cały dzień
+
+Green shadows, everyday snaps
+Zielone cienie, codzienne pstryki
+
+Vivid slide film, hard contrast
+Żywy slajd, twardy kontrast
+
+Classic B&W, forgiving latitude
+Klasyczny cz-b, wybacza błędy
+
+Gritty contrast, street classic
+Szorstki kontrast, klasyk ulicy
+
+COLOUR
+KOLOR
+
+SLIDE
+SLAJD
+
+B&W
+CZ-B
+
+CINE
+KINO
+
+This camera's M·FILM has no darkroom of its own,
+M·FILM w tym aparacie nie ma własnej ciemni,
+
+to leave the camera the memory it needs.
+aby zostawić aparatowi potrzebną mu pamięć.
+
+Your rolls are on the card, every frame in RAW:
+Twoje rolki są na karcie, każda klatka w RAW:
+
+develop them with Darkrooms on a computer.
+wywołaj je w Darkrooms na komputerze.
+
+No film
+Brak filmu
+
+Load a roll to start shooting
+Załaduj rolkę, by fotografować
+
+%d shot · %d left
+Zrobiono %d · zostało %d
+
+End of roll · rewind to load
+Koniec rolki · zwiń, aby załadować
+
+End of roll · ready to develop
+Koniec rolki · gotowa do wywołania
+
+HOME
+START
+
+Select
+Wybierz
+
+Open
+Otwórz
+
+Settings
+Ustawienia
+
+Camera
+Aparat
+
+Classic
+Klasyczny
+
+Minimal
+Minimalny
+
+Rangefinder
+Dalmierz
+
+Clean
+Czysty
+
+Off
+Wył.
+
+Load film
+Załaduj film
+
+Choose a stock and start shooting
+Wybierz film i zacznij fotografować
+
+%s · %d of %d
+%s · %d z %d
+
+%d left · the last frames · rewind the roll
+zostało %d · ostatnie klatki · zwiń rolkę
+
+%d left · the last frames · finish the roll
+zostało %d · ostatnie klatki · zakończ
+
+Rewind roll %03d
+Zwiń rolkę %03d
+
+Develop roll %03d
+Wywołaj rolkę %03d
+
+%s · all %d frames shot
+%s · naświetlono wszystkie %d
+
+Load a new film
+Załaduj nowy film
+
+Change film
+Zmień film
+
+This roll waits in the darkroom
+Ta rolka czeka w ciemni
+
+Rewinds this roll first
+Najpierw zwija tę rolkę
+
+Finishes this roll first
+Najpierw kończy tę rolkę
+
+Develop your rolls · your prints
+Wywołaj rolki · twoje odbitki
+
+%s viewfinder · %s prints · %s
+%s · odbitki %s · %s
+
+Realistic
+Realistyczny
+
+Basic
+Prosty
+
+Dial in Av
+Pokrętło w Av
+
+Up / Down
+Góra / Dół
+
+Menu only
+Tylko menu
+
+When no film
+Gdy brak filmu
+
+Always
+Zawsze
+
+Free
+Dowolne
+
+Locked
+Zablokowane
+
+Auto
+Auto
+
+Normal
+Normalnie
+
+Upside down
+Do góry nogami
+
+Mirrored
+Odbicie lustrzane
+
+Viewfinder
+Wizjer
+
+What shows over LiveView while you shoot.
+Co widać na LiveView podczas fotografowania.
+
+Exposure simulation
+Symulacja ekspozycji
+
+On: LiveView shows the exposure you'll get. Off: bright, to focus a manual lens.
+Wł.: LiveView pokazuje przyszłą ekspozycję. Wył.: jasno, do ręcznego ostrzenia.
+
+Print size
+Rozmiar odbitki
+
+How big the darkroom develops. Bigger prints zoom in further and take longer.
+Jak duże odbitki robi ciemnia. Większe pozwalają bardziej powiększać i trwają dłużej.
+
+Date stamp
+Datownik
+
+The day it was shot in the corner of each print, like a compact's data back.
+Dzień zdjęcia w rogu każdej odbitki, jak z datownika kompaktu.
+
+Film mode
+Tryb filmu
+
+Basic: a finished roll goes straight to the darkroom. Realistic: rewind it first.
+Prosty: skończona rolka trafia od razu do ciemni. Realistyczny: najpierw ją zwiń.
+
+Film ISO
+ISO filmu
+
+Locked: the ISO stays at the film's while a roll is in. Free: turn it as you like.
+Zablokowane: ISO zostaje takie jak filmu, póki jest rolka. Dowolne: zmieniaj jak chcesz.
+
+Flash
+Lampa błyskowa
+
+On: a flash that is raised, or on the hot shoe, fires. Off: it never does.
+Wł.: podniesiona lampa albo lampa na sankach błyska. Wył.: nigdy.
+
+Manual lens
+Obiektyw manualny
+
+The aperture of an adapted lens, which the camera can't read.
+Przysłona obiektywu z adapterem, której aparat nie odczyta.
+
+Advanced
+Zaawansowane
+
+LEDs, wind lever, start up, screen colour, the debug log.
+Diody, dźwignia naciągu, start, kolor ekranu, dziennik debugowania.
+
+Canon menu
+Menu Canona
+
+Leave and open the camera's own menu (format card, RAW...).
+Wyjdź i otwórz menu aparatu (formatowanie karty, RAW...).
+
+About
+O aplikacji
+
+M·FILM by HNGSeries · Barlow typeface by Jeremy Tribby (SIL OFL)
+M·FILM od HNGSeries · krój Barlow, autor Jeremy Tribby (SIL OFL)
+
+Support M·FILM
+Wesprzyj M·FILM
+
+Scan the code with your phone to buy the developer a coffee.
+Zeskanuj kod telefonem, aby postawić twórcy kawę.
+
+Language
+Język
+
+Auto: the language of the camera's own menu, where M·FILM has it.
+Auto: język menu aparatu, jeśli M·FILM go ma.
+
+Lens
+Obiektyw
+
+Adapted manual lenses report no aperture: set it here.
+Manualne obiektywy z adapterem nie podają przysłony: ustaw ją tutaj.
+
+Aperture
+Przysłona
+
+The f-stop on the lens ring. Shown in the HUD, logged for the lab.
+Przysłona z pierścienia obiektywu. Widoczna w HUD, zapisywana dla labu.
+
+Widest aperture
+Największy otwór
+
+Your manual lens' widest f-stop: the ring stops there.
+Najmniejsza wartość f twojego obiektywu: pierścień tam się kończy.
+
+Aperture control
+Sterowanie przysłoną
+
+How to turn the aperture ring in LiveView.
+Jak obracać pierścień przysłony w LiveView.
+
+LEDs on half-press
+Diody przy półwciśnięciu
+
+Like a real SLR: the readout lights while metering, and when you turn a dial.
+Jak w prawdziwej lustrzance: wskazania świecą podczas pomiaru i gdy kręcisz pokrętłem.
+
+Focusing screen
+Matówka
+
+A split-image circle, or the rangefinder's patch (decoration only).
+Klin dalmierzowy albo plamka dalmierza (tylko ozdoba).
+
+Wind lever
+Dźwignia naciągu
+
+After each frame the viewfinder asks for SET, to wind on.
+Po każdej klatce wizjer prosi o SET, aby przewinąć film.
+
+Battery in the viewfinder
+Akumulator w wizjerze
+
+A small battery beside the readout.
+Mały akumulator obok wskazań.
+
+Start screen
+Ekran startowy
+
+The film shelf when the camera turns on.
+Półka z filmami po włączeniu aparatu.
+
+Boot animation
+Animacja startowa
+
+The aperture opening on the name at power on.
+Przysłona otwierająca się na nazwie po włączeniu.
+
+Page fade
+Przenikanie stron
+
+A short fade between the shelf, the darkroom and the prints. Off: they change at once.
+Krótkie przenikanie między półką, ciemnią i odbitkami. Wył.: zmieniają się od razu.
+
+Hide Canon's graphics
+Ukryj grafikę Canona
+
+Canon's exposure scale and icons stay off the viewfinder. Its focus frame goes too.
+Skala ekspozycji i ikony Canona znikają z wizjera. Ramka ostrości też.
+
+Screen colour
+Kolory ekranu
+
+Match these colours to what you see around you.
+Dopasuj te kolory do tego, co widzisz wokół.
+
+Screen orientation
+Orientacja ekranu
+
+Auto follows the hinge. Set one if the screen shows the wrong way round.
+Auto podąża za zawiasem. Ustaw ręcznie, jeśli ekran jest odwrócony.
+
+PLAY shows prints only
+PLAY pokazuje tylko odbitki
+
+Canon's playback would show frames the darkroom hasn't developed.
+Odtwarzanie Canona pokazałoby klatki, których ciemnia jeszcze nie wywołała.
+
+Re-apply film settings
+Zastosuj ustawienia filmu ponownie
+
+After changing picture style, white balance or ISO by hand.
+Po ręcznej zmianie stylu obrazu, balansu bieli lub ISO.
+
+Debug log
+Dziennik debugowania
+
+Writes ML/FILMROLL.LOG for troubleshooting.
+Zapisuje ML/FILMROLL.LOG do diagnozowania problemów.
+
+Conversion
+Konwersja
+
+How colours are sent to the screen. Canon's way suits the EOS M.
+Jak kolory trafiają na ekran. Sposób Canona pasuje do EOS M.
+
+Colour
+Kolor
+
+Less or more saturated.
+Mniej lub bardziej nasycony.
+
+Warmth
+Ciepło
+
+Towards blue or towards amber, white included.
+W stronę niebieskiego lub bursztynu, razem z bielą.
+
+Brightness
+Jasność
+
+Deeper or lighter mid tones; black and white stay.
+Ciemniejsze lub jaśniejsze tony średnie; czerń i biel zostają.
+
+Reset
+Resetuj
+
+Back to the colours as designed.
+Powrót do kolorów z projektu.
+
+The viewfinder, the prints, the film mode
+Wizjer, odbitki, tryb filmu
+
+Aperture for adapted lenses
+Przysłona obiektywów z adapterem
+
+The details, and what you set once
+Szczegóły i to, co ustawia się raz
+
+Live: the whole film OS changes as you go
+Na żywo: cały system zmienia się od razu
+
+SETTINGS
+USTAWIENIA
+
+Change
+Zmień
+
+Toggle
+Przełącz
+
+Adjust
+Zmień
+
+Screen colour as designed
+Kolor ekranu jak w projekcie
+
+Film settings go in when you return to the camera
+Ustawienia filmu wejdą po powrocie do aparatu
+
+No film loaded
+Nie załadowano filmu
+
+An SLR finder: LEDs and a needle
+Wizjer lustrzanki: diody i igła
+
+A small readout in the corner
+Małe wskazania w rogu
+
+Bright frame lines and a needle
+Jasne ramki i igła
+
+The count after a shot, no more
+Tylko licznik po zdjęciu
+
+Canon's own screen only
+Tylko ekran Canona
+
+LiveView bright, to focus by
+Jasny LiveView, do ostrzenia
+
+Nothing over the picture
+Nic na obrazie
+
+LEDs light on half-press
+Diody przy półwciśnięciu
+
+LEDs always lit
+Diody zawsze świecą
+
+LIVEVIEW PREVIEW
+PODGLĄD LIVEVIEW
+
+720 × 480, the screen's
+720 × 480, jak ekran
+
+A third of the sensor each way
+Jedna trzecia matrycy na bok
+
+Half the sensor each way
+Połowa matrycy na bok
+
+The quickest. No zoom.
+Najszybciej. Bez zoomu.
+
+About 2 MP from 18. Zooms in.
+Ok. 2 MP z 18. Z zoomem.
+
+About 4.5 MP from 18. Slowest.
+Ok. 4,5 MP z 18. Najwolniej.
+
+PRINT SIZE
+ROZMIAR ODBITKI
+
+The day, on every print
+Dzień, na każdej odbitce
+
+No date on the prints
+Odbitki bez daty
+
+DATE STAMP
+DATOWNIK
+
+Rewind the roll, as on a film
+Zwiń rolkę jak w aparacie
+
+Shoot the roll, develop it.
+Wypstrykaj rolkę i wywołaj.
+
+camera, before it is developed.
+na film, potem ją wywołaj.
+
+Nothing to rewind.
+Nie trzeba zwijać.
+
+FILM MODE
+TRYB FILMU
+
+LOCKED
+ZABLOKOWANE
+
+FREE
+DOWOLNE
+
+A film has one speed: turn
+Film ma jedną czułość: obróć
+
+Loading a roll sets the film's ISO;
+Załadowanie ustawia ISO filmu;
+
+the dial and it comes back.
+pokrętło, a ona wróci.
+
+the dial changes it after that.
+potem zmienia je pokrętło.
+
+FILM ISO
+ISO FILMU
+
+WIDEST THE LENS OPENS
+NAJWIĘKSZY OTWÓR
+
+SET ON THE RING
+USTAWIONA NA PIERŚCIENIU
+
+APERTURE
+PRZYSŁONA
+
+TEST CHART
+TABLICA TESTOWA
+
+Thank you
+Dziękuję
+
+for shooting film with M·FILM
+za fotografowanie z M·FILM
+
+SUPPORT
+WSPARCIE
+
+ABOUT
+O APLIKACJI
+
+Film OS for the %s
+System filmowy dla %s
+
+VERSION %s · %s
+WERSJA %s · %s
+
+Manual
+Ręcznie
+
+Scan the code
+Zeskanuj kod
+
+ROLL
+ROLKA
+
+FRAMES
+KLATKI
+
+NO ROLL
+BRAK ROLKI
+
+The camera is empty
+Aparat jest pusty
+
+Load a roll from the film shelf.
+Załaduj rolkę z półki z filmami.
+
+%s · ISO %d · %d exposures
+%s · ISO %d · klatek: %d
+
+Loaded %s
+Załadowano %s
+
+LAST FRAMES
+OSTATNIE KLATKI
+
+Nothing shot yet — the roll is fresh.
+Nic jeszcze nie naświetlono — rolka jest świeża.
+
+Rewinding…
+Zwijanie…
+
+%d frames stay unexposed. Develop it now, or load a new roll first.
+Nienaświetlonych klatek: %d. Wywołaj ją teraz albo najpierw załaduj nową rolkę.
+
+Roll %03d is finished
+Rolka %03d jest skończona
+
+Rewind it, then develop it now or load a new roll first.
+Zwiń ją, potem wywołaj teraz albo najpierw załaduj nową rolkę.
+
+Develop it now, or load a new roll first.
+Wywołaj ją teraz albo najpierw załaduj nową rolkę.
+
+Develop now
+Wywołaj teraz
+
+New roll
+Nowa rolka
+
+Not now
+Nie teraz
+
+No sample for this film
+Brak przykładu dla tego filmu
+
+SAMPLE
+PRZYKŁAD
+
+SET LOAD   PLAY BACK
+SET ZAŁADUJ   PLAY WSTECZ
+
+Favorites are full (%d): unstar one first
+Ulubione są pełne (%d): najpierw usuń jeden
+
+%s starred (%d of %d)
+%s w ulubionych (%d z %d)
+
+%s unstarred
+%s usunięty z ulubionych
+
+FILM
+FILM
+
+PROCESS
+PROCES
+
+EXP
+KLATKI
+
+FAVORITES
+ULUBIONE
+
+RECENT
+OSTATNIE
+
+Film
+Film
+
+Shelf
+Półka
+
+Exposures
+Klatki
+
+Rewind & load
+Zwiń i załaduj
+
+Finish & load
+Koniec i załaduj
+
+Load
+Załaduj
+
+Star
+Gwiazda
+
+Sample
+Przykład
+
+%d of %d frames on %s are still unexposed. They will be lost.
+%d z %d klatek na %s jest nienaświetlonych. Przepadną.
+
+Rewind and load
+Zwiń i załaduj
+
+Finish and load
+Zakończ i załaduj
+
+Keep shooting
+Fotografuj dalej
+
+Loaded
+Załadowano
+
+%s  ·  %d exposures
+%s  ·  klatek: %d
+
+%s  END OF ROLL
+%s  KONIEC ROLKI
+
+HOLD
+PRZYTRZYMAJ
+
+M-Film's own cine look, cool shadows
+Własny kinowy look M-Film, chłodne cienie
+
+Fine grain, natural skin tones
+Drobne ziarno, naturalne odcienie skóry
+
+Low light portraits, warm grain
+Portrety przy słabym świetle, ciepłe ziarno
+
+Natural colour, soft contrast
+Naturalny kolor, miękki kontrast
+
+Vivid colour for portraits
+Żywy kolor do portretów
+
+Neutral skin, quiet colour
+Neutralna skóra, spokojny kolor
+
+More colour, same skin tones
+Więcej koloru, te same odcienie skóry
+
+Ultra colour, punchy everyday
+Ultra kolor, wyrazisty na co dzień
+
+Bright consumer colour
+Jasny kolor amatorski
+
+Everyday colour, more speed
+Kolor na co dzień, większa czułość
+
+Crisp colour, cool and clean
+Rześki kolor, chłodny i czysty
+
+Airy pastels, fourth colour layer
+Zwiewne pastele, czwarta warstwa barwna
+
+Night portraits, soft palette
+Nocne portrety, miękka paleta
+
+Natural colour, fine grain
+Naturalny kolor, drobne ziarno
+
+Clean daylight colour
+Czysty kolor światła dziennego
+
+Fuji greens, everyday snaps
+Zielenie Fuji, codzienne pstryki
+
+Indoor speed, Fuji colour
+Czuły do wnętrz, kolor Fuji
+
+Night snaps, bold grain
+Nocne pstryki, mocne ziarno
+
+Fast all-rounder, cool shadows
+Szybki i uniwersalny, chłodne cienie
+
+Warm reds, holiday colour
+Ciepłe czerwienie, wakacyjny kolor
+
+Saturated, punchy Agfa colour
+Nasycony, wyrazisty kolor Agfa
+
+Shot through the back: red-orange
+Naświetlony od tyłu: czerwono-pomarańczowy
+
+Rich colour, softer than the 50
+Bogaty kolor, łagodniejszy niż 50
+
+Neutral slide, balanced colour
+Neutralny slajd, wyważony kolor
+
+Fast slide, clean colour
+Szybki slajd, czysty kolor
+
+Fast slide, finer grain
+Szybki slajd, drobniejsze ziarno
+
+Soft slide film for skin
+Miękki slajd do skóry
+
+Bright consumer slide
+Jasny slajd amatorski
+
+Legendary fine grain, deep reds
+Legendarne drobne ziarno, głębokie czerwienie
+
+Magazine colour of the 70s
+Kolor magazynów z lat 70.
+
+Faster Kodachrome, warm grain
+Szybszy Kodachrome, ciepłe ziarno
+
+Warm, gentle Ektachrome
+Ciepły, łagodny Ektachrome
+
+Very saturated Ektachrome
+Bardzo nasycony Ektachrome
+
+Everyday Kodak slide
+Slajd Kodak na co dzień
+
+Fast Kodak slide, more grain
+Szybki slajd Kodak, więcej ziarna
+
+Extra saturated Kodak slide
+Ekstra nasycony slajd Kodak
+
+Cool, crisp Agfa slide
+Chłodny, rześki slajd Agfa
+
+Slide in C-41: wild contrast
+Slajd w C-41: dziki kontrast
+
+Cross-processed, yellow highlights
+Cross-proces, żółte światła
+
+Cross-process blues and yellows
+Błękity i żółcie cross-procesu
+
+Ultra fine grain, smooth tones
+Ultradrobne ziarno, gładkie tony
+
+Sharp, modern B&W
+Ostry, nowoczesny cz-b
+
+Push-ready, grainy nights
+Gotowy do forsowania, ziarniste noce
+
+Chromogenic B&W, smooth grain
+Chromogenny cz-b, gładkie ziarno
+
+Infrared impression, white leaves
+Jak podczerwień, białe liście
+
+Fine, sharp modern B&W
+Drobny, ostry nowoczesny cz-b
+
+Smooth grain at 400
+Gładkie ziarno przy 400
+
+Pushes into the dark
+Forsuje się aż w ciemność
+
+Classic medium speed B&W
+Klasyczny cz-b średniej czułości
+
+Slow, super fine grain
+Niska czułość, superdrobne ziarno
+
+Fast classic Ilford
+Szybki klasyk Ilforda
+
+C-41 B&W, smooth tones
+Cz-b w C-41, gładkie tony
+
+Fine grain, deep blacks
+Drobne ziarno, głęboka czerń
+
+Fast and contrasty B&W
+Szybki i kontrastowy cz-b
+
+Very fine, slow Agfa B&W
+Bardzo drobny, niskoczuły cz-b Agfa
+
+Classic Agfa B&W
+Klasyczny cz-b Agfa
+
+Extended red, dark skies
+Rozszerzona czerwień, ciemne niebo
+
+Soft tonal B&W
+Cz-b o miękkich tonach
+
+Orthochromatic: reds go dark
+Ortochromatyczny: czerwienie ciemnieją
+
+Infrared impression, bright leaves
+Jak podczerwień, jasne liście
+
+Portra 800 shot at 1600, pushed a stop
+Portra 800 naświetlona jak 1600, forsowana o 1 EV
+
+Portra 800 at 3200, pushed two stops
+Portra 800 jak 3200, forsowana o 2 EV
+
+Warm everyday Kodak, bright colour
+Ciepły Kodak na co dzień, jasny kolor
+
+Fuji's cheap and cheerful daylight film
+Tani i pogodny film dzienny Fuji
+
+Fuji all-rounder, cool greens
+Uniwersalny Fuji, chłodne zielenie
+
+Clean modern slide, neutral colour
+Czysty nowoczesny slajd, neutralny kolor
+
+Cine daylight, finest grain
+Kinowy dzienny, najdrobniejsze ziarno
+
+Cine tungsten, night goes blue
+Kinowy żarowy, noc robi się niebieska
+
+Cine daylight, soft movie colour
+Kinowy dzienny, miękki filmowy kolor
+
+Cine night film, tungsten blue
+Kinowy film nocny, żarowy błękit
+
+Kodak's new cine daylight stock
+Nowy kinowy film dzienny Kodaka

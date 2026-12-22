@@ -1,0 +1,5 @@
+# the same, then a category switch: the next shelf's canisters drop in from above (#183)
+noroll
+open shelf
+2000 down
+3400 end

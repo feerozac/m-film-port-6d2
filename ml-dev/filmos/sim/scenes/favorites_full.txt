@@ -1,0 +1,8 @@
+# FOS_FAV=0x05040302 FOS_FAV2=0x06: five starred; a sixth is refused
+noroll
+open shelf
+900 down
+1500 wr
+1700 wr
+2200 home
+3400 end

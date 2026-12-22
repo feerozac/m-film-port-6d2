@@ -1,0 +1,14 @@
+# A roll loaded outside the film OS while it runs: the shelf's entrance reads the camera's roll, and not
+# the copy the film OS took when it opened (cardtest: "a roll loaded outside the shelf is the one that
+# loads").  The film OS opens with film 2 in the camera, the shelf is left and the camera is given film 5
+# at 1200 ms while the home screen is up, and the shelf is opened again at 1500: SET must load film 5.
+roll 2 12 36
+open home
+500 down
+600 set
+1100 menu
+1200 roll 5 0 36
+1500 set
+1900 set
+2200 set
+4200 end

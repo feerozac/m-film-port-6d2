@@ -1,0 +1,1361 @@
+# M-Film Canon in Arabic: each text of the film OS as its sources have it (the English), and under it
+# the translation. tools/i18n/pack.py builds the camera's file from this; tools/i18n/README.md says how.
+
+under a minute
+أقل من دقيقة
+
+about %d min
+نحو %d دقيقة
+
+about %d h %02d min
+نحو %d س %02d د
+
+Jan
+يناير
+
+Feb
+فبراير
+
+Mar
+مارس
+
+Apr
+أبريل
+
+May
+مايو
+
+Jun
+يونيو
+
+Jul
+يوليو
+
+Aug
+أغسطس
+
+Sep
+سبتمبر
+
+Oct
+أكتوبر
+
+Nov
+نوفمبر
+
+Dec
+ديسمبر
+
+D MMM YYYY
+D MMM YYYY
+
+DARKROOM
+الغرفة المظلمة
+
+Darkroom
+الغرفة المظلمة
+
+No rolls yet — finish one, rewind it, and it waits here.
+لا لفات بعد — أكمل لفة وأرجعها، وستنتظر هنا.
+
+No rolls yet — finish one, and it waits here.
+لا لفات بعد — أكمل لفة، وستنتظر هنا.
+
+%d roll to develop · %d frames · %s
+لفات للتحميض: %d · لقطات: %d · %s
+
+%d rolls to develop · %d frames · %s
+لفات للتحميض: %d · لقطات: %d · %s
+
+Everything is developed · %d roll of prints
+تم تحميض الكل · لفات مطبوعة: %d
+
+Everything is developed · %d rolls of prints
+تم تحميض الكل · لفات مطبوعة: %d
+
+Faster: Darkrooms on a computer
+أسرع: Darkrooms على الكمبيوتر
+
+Faster: Darkrooms on a computer · mfilm.app
+أسرع: Darkrooms على الكمبيوتر · mfilm.app
+
+Develop %d
+تحميض %d
+
+Develop all
+تحميض الكل
+
+Unmark
+إلغاء التحديد
+
+Mark
+تحديد
+
+Rewind roll
+إرجاع اللفة
+
+Finish roll
+إنهاء اللفة
+
+Prints
+المطبوعات
+
+Delete
+حذف
+
+Develop again
+تحميض مجددا
+
+Back
+رجوع
+
+Roll %03d rewound
+تم إرجاع اللفة %03d
+
+Roll %03d finished
+تم إنهاء اللفة %03d
+
+Clearing its prints…
+جار مسح المطبوعات…
+
+Deleting…
+جار الحذف…
+
+No frames shot on it yet
+لا لقطات عليها بعد
+
+Still in the camera — rewind it first (SET)
+ما زالت في الكاميرا — أرجعها أولا (SET)
+
+Still in the camera — finish it first (SET)
+ما زالت في الكاميرا — أنهها أولا (SET)
+
+Nothing to develop
+لا شيء للتحميض
+
+No rolls yet
+لا لفات بعد
+
+Its prints could not all be cleared
+تعذر مسح كل المطبوعات
+
+Not all of it could be deleted
+تعذر حذف كل شيء
+
+Deleted
+تم الحذف
+
+Roll %03d · %d frame · %s
+اللفة %03d · لقطات: %d · %s
+
+Roll %03d · %d frames · %s
+اللفة %03d · لقطات: %d · %s
+
+IN CAMERA
+في الكاميرا
+
+DEVELOPED
+محمضة
+
+%d OF %d DEVELOPED
+حمض %d من %d
+
+TO DEVELOP
+للتحميض
+
+Small
+صغير
+
+Medium
+متوسط
+
+Large
+كبير
+
+Develop roll %03d again?
+تحميض اللفة %03d مجددا؟
+
+New prints of its %d frame, as set now, dated · %s · %s
+مطبوعات جديدة للقطات (%d) بالإعدادات الحالية، مع التاريخ · %s · %s
+
+New prints of its %d frames, as set now, dated · %s · %s
+مطبوعات جديدة للقطات (%d) بالإعدادات الحالية، مع التاريخ · %s · %s
+
+New prints of its %d frame, as set now · %s · %s
+مطبوعات جديدة للقطات (%d) بالإعدادات الحالية · %s · %s
+
+New prints of its %d frames, as set now · %s · %s
+مطبوعات جديدة للقطات (%d) بالإعدادات الحالية · %s · %s
+
+Size: %s
+الحجم: %s
+
+Cancel
+إلغاء
+
+Rewind roll %03d?
+إرجاع اللفة %03d؟
+
+Finish roll %03d?
+إنهاء اللفة %03d؟
+
+%d frame stays unexposed. It then waits here to be developed.
+لقطات تبقى بلا تعريض: %d. ثم تنتظر اللفة هنا للتحميض.
+
+%d frames stay unexposed. It then waits here to be developed.
+لقطات تبقى بلا تعريض: %d. ثم تنتظر اللفة هنا للتحميض.
+
+It then waits here to be developed.
+ثم تنتظر اللفة هنا للتحميض.
+
+Rewind
+إرجاع
+
+Finish
+إنهاء
+
+the screen's 720 × 480
+720 × 480 بحجم الشاشة
+
+a third of the sensor each way, zoom
+ثلث المستشعر في كل اتجاه، تكبير
+
+half the sensor each way, more zoom
+نصف المستشعر في كل اتجاه، تكبير أكثر
+
+The battery is low. Develop?
+البطارية ضعيفة. تحميض؟
+
+Continuous AF is on: the lens may hunt. Turn it off or set the lens to MF.
+التركيز التلقائي المستمر مفعل: قد تبحث العدسة عن التركيز. أوقفه أو اضبط العدسة على MF.
+
+Develop %d roll?
+تحميض لفات: %d؟
+
+Develop %d rolls?
+تحميض لفات: %d؟
+
+%d frame · %s: %s · %s
+لقطات: %d · %s: %s · %s
+
+%d frames · %s: %s · %s
+لقطات: %d · %s: %s · %s
+
+Develop
+تحميض
+
+Delete its prints?
+حذف مطبوعاتها؟
+
+Delete roll %03d?
+حذف اللفة %03d؟
+
+Delete all of roll %03d?
+حذف اللفة %03d كلها؟
+
+Its %d frame, prints and log. They can't come back.
+لقطاتها (%d) ومطبوعاتها وسجلها. لا يمكن استعادتها.
+
+Its %d frames, prints and log. They can't come back.
+لقطاتها (%d) ومطبوعاتها وسجلها. لا يمكن استعادتها.
+
+Prints only keeps the RAW files and the log.
+المطبوعات فقط تبقي ملفات RAW والسجل.
+
+Its JPEGs in DCIM go too.
+ستحذف ملفات JPEG في DCIM أيضا.
+
+Prints only
+المطبوعات فقط
+
+Whole roll
+اللفة كلها
+
+Keep
+إبقاء
+
+Not enough memory for the darkroom.
+لا تكفي الذاكرة للغرفة المظلمة.
+
+Shot rolls appear here once they are rewound.
+تظهر اللفات المصورة هنا بعد إرجاعها.
+
+Shot rolls appear here once they are finished.
+تظهر اللفات المصورة هنا بعد إنهائها.
+
+%s has left the shelf — the RAWs are still on the card
+%s لم يعد على الرف — ملفات RAW ما زالت على البطاقة
+
+%s was shot as JPEG — set Image quality to RAW
+%s صور بصيغة JPEG — اضبط جودة الصورة على RAW
+
+%d frames were shot as JPEG — set Image quality to RAW
+لقطات صورت بصيغة JPEG: %d — اضبط جودة الصورة على RAW
+
+%s isn't on the card — was it deleted?
+%s ليس على البطاقة — هل حذف؟
+
+No RAW file — shoot with Image quality RAW
+لا ملف RAW — صور بجودة صورة RAW
+
+Not enough memory
+لا تكفي الذاكرة
+
+Frame %d: %s
+اللقطة %d: %s
+
+Not enough memory to develop
+لا تكفي الذاكرة للتحميض
+
+Not enough memory for medium prints: small
+ذاكرة قليلة للمطبوعات المتوسطة: صغيرة
+
+Not enough memory for large prints: medium
+ذاكرة قليلة للمطبوعات الكبيرة: متوسطة
+
+Not enough memory for large prints: small
+ذاكرة قليلة للمطبوعات الكبيرة: صغيرة
+
+Mixing the chemistry
+خلط المواد الكيميائية
+
+Exposing the paper
+تعريض الورق
+
+Developer
+المظهر
+
+Fixer · wash
+المثبت · الغسل
+
+Enlarging
+التكبير
+
+%d to go · %s
+متبق %d · %s
+
+DONE
+تم
+
+%d roll
+لفات: %d
+
+%d rolls
+لفات: %d
+
+%d print
+مطبوعات: %d
+
+%d prints
+مطبوعات: %d
+
+%d frame could not be developed
+لقطات تعذر تحميضها: %d
+
+%d frames could not be developed
+لقطات تعذر تحميضها: %d
+
+ROLL %03d
+اللفة %03d
+
+Frame %d of %d
+اللقطة %d من %d
+
+SMALL
+صغير
+
+MEDIUM
+متوسط
+
+LARGE
+كبير
+
+See the prints
+عرض المطبوعات
+
+Stop
+إيقاف
+
+Any button: screen back
+أي زر: تعود الشاشة
+
+Dim the screen
+تعتيم الشاشة
+
+Keep the camera on
+إبقاء الكاميرا مشغلة
+
+Stop developing?
+إيقاف التحميض؟
+
+The prints made so far are kept; the rest wait in the darkroom.
+المطبوعات الجاهزة تبقى؛ والباقي ينتظر في الغرفة المظلمة.
+
+Keep going
+متابعة
+
+PRINTS
+المطبوعات
+
+No prints yet
+لا مطبوعات بعد
+
+Develop a roll in the darkroom and its prints show here.
+حمض لفة في الغرفة المظلمة وستظهر مطبوعاتها هنا.
+
+DEVELOPED SMALL: NO ZOOM
+حمضت صغيرة: بلا تكبير
+
+Frame %d was not developed
+اللقطة %d لم تحمض
+
+No contact sheet
+لا ورقة تلامس
+
+Develop the roll again to make it
+حمض اللفة مجددا لصنعها
+
+%s was shot as JPEG: set Image quality to RAW
+%s صور بصيغة JPEG: اضبط جودة الصورة على RAW
+
+%s isn't on the card
+%s ليس على البطاقة
+
+No RAW file was logged for it
+لم يسجل لها ملف RAW
+
+%s · frame %d of %d
+%s · اللقطة %d من %d
+
+SET SHEET   %s HIDE
+SET الورقة   %s إخفاء
+
+ARROWS MOVE   SET OUT
+الأسهم تحريك   SET خروج
+
+SET OPEN   WHEEL ROLLS
+SET فتح   القرص اللفات
+
+WHEEL ZOOM   SET SHEET
+القرص تكبير   SET الورقة
+
+can't read the file
+تعذرت قراءة الملف
+
+not a CR2 file
+ليس ملف CR2
+
+no RAW in this file
+لا RAW في هذا الملف
+
+can't read the RAW
+تعذرت قراءة RAW
+
+sRAW / mRAW: shoot full RAW
+sRAW / mRAW: صور بصيغة RAW كاملة
+
+can't open the RAW file
+تعذر فتح ملف RAW
+
+no colour table for this film on the card
+لا جدول ألوان لهذا الفيلم على البطاقة
+
+can't write the print
+تعذرت كتابة المطبوعة
+
+Soft warm skin, gentle highlights
+بشرة ناعمة دافئة، إضاءات لطيفة
+
+Tungsten cine film, night goes blue
+فيلم سينما للتنغستن، الليل يزرق
+
+Punchy colour, ultra fine grain
+ألوان قوية، حبيبات فائقة النعومة
+
+Golden hour, all day long
+الساعة الذهبية طوال اليوم
+
+Green shadows, everyday snaps
+ظلال خضراء، لقطات يومية
+
+Vivid slide film, hard contrast
+فيلم شرائح حي، تباين حاد
+
+Classic B&W, forgiving latitude
+أبيض وأسود كلاسيكي، متسامح
+
+Gritty contrast, street classic
+تباين خشن، كلاسيكي الشارع
+
+COLOUR
+ملون
+
+SLIDE
+شرائح
+
+B&W
+أبيض وأسود
+
+CINE
+سينما
+
+This camera's M·FILM has no darkroom of its own,
+لا غرفة مظلمة خاصة لـ M·FILM على هذه الكاميرا،
+
+to leave the camera the memory it needs.
+كي تبقى للكاميرا الذاكرة التي تحتاجها.
+
+Your rolls are on the card, every frame in RAW:
+لفاتك على البطاقة، كل لقطة بصيغة RAW:
+
+develop them with Darkrooms on a computer.
+حمضها ببرنامج Darkrooms على الكمبيوتر.
+
+No film
+لا فيلم
+
+Load a roll to start shooting
+حمل لفة لتبدأ التصوير
+
+%d shot · %d left
+صور %d · متبق %d
+
+End of roll · rewind to load
+نهاية اللفة · أرجعها للتحميل
+
+End of roll · ready to develop
+نهاية اللفة · جاهزة للتحميض
+
+HOME
+الرئيسية
+
+Select
+اختيار
+
+Open
+فتح
+
+Settings
+الإعدادات
+
+Camera
+الكاميرا
+
+Classic
+كلاسيكي
+
+Minimal
+بسيط
+
+Rangefinder
+محدد المسافة
+
+Clean
+نظيف
+
+Off
+إيقاف
+
+Load film
+تحميل فيلم
+
+Choose a stock and start shooting
+اختر فيلما وابدأ التصوير
+
+%s · %d of %d
+%s · %d من %d
+
+%d left · the last frames · rewind the roll
+متبق %d · آخر اللقطات · أرجع اللفة
+
+%d left · the last frames · finish the roll
+متبق %d · آخر اللقطات · أنه اللفة
+
+Rewind roll %03d
+إرجاع اللفة %03d
+
+Develop roll %03d
+تحميض اللفة %03d
+
+%s · all %d frames shot
+%s · صورت كل اللقطات (%d)
+
+Load a new film
+تحميل فيلم جديد
+
+Change film
+تغيير الفيلم
+
+This roll waits in the darkroom
+هذه اللفة تنتظر في الغرفة المظلمة
+
+Rewinds this roll first
+يرجع هذه اللفة أولا
+
+Finishes this roll first
+ينهي هذه اللفة أولا
+
+Develop your rolls · your prints
+حمض لفاتك · مطبوعاتك
+
+%s viewfinder · %s prints · %s
+المنظار %s · المطبوعات %s · %s
+
+Realistic
+واقعي
+
+Basic
+أساسي
+
+Dial in Av
+القرص في Av
+
+Up / Down
+أعلى / أسفل
+
+Menu only
+القائمة فقط
+
+When no film
+عند غياب الفيلم
+
+Always
+دائما
+
+Free
+حر
+
+Locked
+مقفل
+
+Auto
+تلقائي
+
+Normal
+عادي
+
+Upside down
+مقلوب
+
+Mirrored
+معكوس
+
+Viewfinder
+محدد المنظر
+
+What shows over LiveView while you shoot.
+ما يظهر فوق LiveView أثناء التصوير.
+
+Exposure simulation
+محاكاة التعريض
+
+On: LiveView shows the exposure you'll get. Off: bright, to focus a manual lens.
+تشغيل: يعرض LiveView التعريض النهائي. إيقاف: ساطع، للتركيز اليدوي.
+
+Print size
+حجم المطبوعة
+
+How big the darkroom develops. Bigger prints zoom in further and take longer.
+حجم ما تحمضه الغرفة المظلمة. الأكبر يكبر أكثر ويستغرق وقتا أطول.
+
+Date stamp
+ختم التاريخ
+
+The day it was shot in the corner of each print, like a compact's data back.
+يوم التصوير في زاوية كل مطبوعة، كظهر التاريخ في الكاميرات المدمجة.
+
+Film mode
+وضع الفيلم
+
+Basic: a finished roll goes straight to the darkroom. Realistic: rewind it first.
+أساسي: اللفة المنتهية تذهب مباشرة إلى الغرفة المظلمة. واقعي: أرجعها أولا.
+
+Film ISO
+ISO الفيلم
+
+Locked: the ISO stays at the film's while a roll is in. Free: turn it as you like.
+مقفل: يبقى ISO على قيمة الفيلم ما دامت اللفة فيه. حر: غيره كما تشاء.
+
+Flash
+الفلاش
+
+On: a flash that is raised, or on the hot shoe, fires. Off: it never does.
+تشغيل: يومض الفلاش المرفوع أو المركب على القاعدة. إيقاف: لا يومض أبدا.
+
+Manual lens
+عدسة يدوية
+
+The aperture of an adapted lens, which the camera can't read.
+فتحة عدسة بمحول، لا تستطيع الكاميرا قراءتها.
+
+Advanced
+متقدم
+
+LEDs, wind lever, start up, screen colour, the debug log.
+المصابيح، ذراع اللف، البدء، لون الشاشة، سجل التصحيح.
+
+Canon menu
+قائمة Canon
+
+Leave and open the camera's own menu (format card, RAW...).
+الخروج وفتح قائمة الكاميرا نفسها (تهيئة البطاقة، RAW...).
+
+About
+حول
+
+M·FILM by HNGSeries · Barlow typeface by Jeremy Tribby (SIL OFL)
+M·FILM من HNGSeries · خط Barlow من Jeremy Tribby (SIL OFL)
+
+Support M·FILM
+ادعم M·FILM
+
+Scan the code with your phone to buy the developer a coffee.
+امسح الرمز بهاتفك لتشتري للمطور فنجان قهوة.
+
+Language
+اللغة
+
+Auto: the language of the camera's own menu, where M·FILM has it.
+تلقائي: لغة قائمة الكاميرا، إن كانت في M·FILM.
+
+Lens
+العدسة
+
+Adapted manual lenses report no aperture: set it here.
+العدسات اليدوية بمحول لا تبلغ عن الفتحة: اضبطها هنا.
+
+Aperture
+الفتحة
+
+The f-stop on the lens ring. Shown in the HUD, logged for the lab.
+رقم f على حلقة العدسة. يظهر في HUD ويسجل للمختبر.
+
+Widest aperture
+أوسع فتحة
+
+Your manual lens' widest f-stop: the ring stops there.
+أوسع فتحة لعدستك اليدوية: تتوقف الحلقة عندها.
+
+Aperture control
+التحكم بالفتحة
+
+How to turn the aperture ring in LiveView.
+كيف تدار حلقة الفتحة في LiveView.
+
+LEDs on half-press
+المصابيح عند نصف الضغط
+
+Like a real SLR: the readout lights while metering, and when you turn a dial.
+كما في SLR حقيقية: تضيء القراءة أثناء القياس وعند إدارة قرص.
+
+Focusing screen
+شاشة التركيز
+
+A split-image circle, or the rangefinder's patch (decoration only).
+دائرة صورة مقسومة أو بقعة محدد المسافة (للزينة فقط).
+
+Wind lever
+ذراع اللف
+
+After each frame the viewfinder asks for SET, to wind on.
+بعد كل لقطة يطلب المنظار الضغط على SET للف.
+
+Battery in the viewfinder
+البطارية في المنظار
+
+A small battery beside the readout.
+بطارية صغيرة بجانب القراءة.
+
+Start screen
+شاشة البدء
+
+The film shelf when the camera turns on.
+رف الأفلام عند تشغيل الكاميرا.
+
+Boot animation
+حركة البدء
+
+The aperture opening on the name at power on.
+فتحة العدسة تنفتح على الاسم عند التشغيل.
+
+Page fade
+تلاشي الصفحات
+
+A short fade between the shelf, the darkroom and the prints. Off: they change at once.
+تلاش قصير بين الرف والغرفة المظلمة والمطبوعات. إيقاف: تتغير فورا.
+
+Hide Canon's graphics
+إخفاء رسوم Canon
+
+Canon's exposure scale and icons stay off the viewfinder. Its focus frame goes too.
+يختفي مقياس التعريض ورموز Canon من المنظار. وإطار التركيز أيضا.
+
+Screen colour
+لون الشاشة
+
+Match these colours to what you see around you.
+طابق هذه الألوان مع ما تراه من حولك.
+
+Screen orientation
+اتجاه الشاشة
+
+Auto follows the hinge. Set one if the screen shows the wrong way round.
+التلقائي يتبع المفصل. اختر اتجاها إن ظهرت الشاشة مقلوبة.
+
+PLAY shows prints only
+PLAY يعرض المطبوعات فقط
+
+Canon's playback would show frames the darkroom hasn't developed.
+عرض Canon سيظهر لقطات لم تحمضها الغرفة المظلمة بعد.
+
+Re-apply film settings
+إعادة تطبيق إعدادات الفيلم
+
+After changing picture style, white balance or ISO by hand.
+بعد تغيير نمط الصورة أو توازن الأبيض أو ISO يدويا.
+
+Debug log
+سجل التصحيح
+
+Writes ML/FILMROLL.LOG for troubleshooting.
+يكتب ML/FILMROLL.LOG لاستكشاف الأخطاء.
+
+Conversion
+التحويل
+
+How colours are sent to the screen. Canon's way suits the EOS M.
+كيف ترسل الألوان إلى الشاشة. طريقة Canon تناسب EOS M.
+
+Colour
+اللون
+
+Less or more saturated.
+تشبع أقل أو أكثر.
+
+Warmth
+الدفء
+
+Towards blue or towards amber, white included.
+نحو الأزرق أو نحو الكهرماني، والأبيض معها.
+
+Brightness
+السطوع
+
+Deeper or lighter mid tones; black and white stay.
+درجات وسطى أعمق أو أفتح؛ الأسود والأبيض يبقيان.
+
+Reset
+إعادة ضبط
+
+Back to the colours as designed.
+العودة إلى الألوان كما صممت.
+
+The viewfinder, the prints, the film mode
+المنظار والمطبوعات ووضع الفيلم
+
+Aperture for adapted lenses
+الفتحة للعدسات بمحول
+
+The details, and what you set once
+التفاصيل وما تضبطه مرة واحدة
+
+Live: the whole film OS changes as you go
+مباشر: يتغير النظام كله فورا
+
+SETTINGS
+الإعدادات
+
+Change
+تغيير
+
+Toggle
+تبديل
+
+Adjust
+ضبط
+
+Screen colour as designed
+لون الشاشة كما صمم
+
+Film settings go in when you return to the camera
+تطبق إعدادات الفيلم عند العودة إلى الكاميرا
+
+No film loaded
+لا فيلم محمل
+
+An SLR finder: LEDs and a needle
+منظار SLR: مصابيح وإبرة
+
+A small readout in the corner
+قراءة صغيرة في الزاوية
+
+Bright frame lines and a needle
+إطارات ساطعة وإبرة
+
+The count after a shot, no more
+العداد فقط بعد اللقطة
+
+Canon's own screen only
+شاشة Canon فقط
+
+LiveView bright, to focus by
+LiveView ساطع للتركيز
+
+Nothing over the picture
+لا شيء فوق الصورة
+
+LEDs light on half-press
+المصابيح عند نصف الضغط
+
+LEDs always lit
+المصابيح مضاءة دائما
+
+LIVEVIEW PREVIEW
+معاينة LiveView
+
+720 × 480, the screen's
+720 × 480 بحجم الشاشة
+
+A third of the sensor each way
+ثلث المستشعر في كل اتجاه
+
+Half the sensor each way
+نصف المستشعر في كل اتجاه
+
+The quickest. No zoom.
+الأسرع. بلا تكبير.
+
+About 2 MP from 18. Zooms in.
+نحو 2 MP من 18. مع تكبير.
+
+About 4.5 MP from 18. Slowest.
+نحو 4.5 MP من 18. الأبطأ.
+
+PRINT SIZE
+حجم المطبوعة
+
+The day, on every print
+اليوم على كل مطبوعة
+
+No date on the prints
+لا تاريخ على المطبوعات
+
+DATE STAMP
+ختم التاريخ
+
+Rewind the roll, as on a film
+أرجع اللفة كما في كاميرا
+
+Shoot the roll, develop it.
+صور اللفة ثم حمضها.
+
+camera, before it is developed.
+الفيلم، ثم حمضها.
+
+Nothing to rewind.
+لا حاجة للإرجاع.
+
+FILM MODE
+وضع الفيلم
+
+LOCKED
+مقفل
+
+FREE
+حر
+
+A film has one speed: turn
+للفيلم حساسية واحدة: أدر
+
+Loading a roll sets the film's ISO;
+التحميل يضبط ISO الفيلم؛
+
+the dial and it comes back.
+القرص وستعود.
+
+the dial changes it after that.
+ثم يغيرها القرص.
+
+FILM ISO
+ISO الفيلم
+
+WIDEST THE LENS OPENS
+أوسع فتحة للعدسة
+
+SET ON THE RING
+مضبوطة على الحلقة
+
+APERTURE
+الفتحة
+
+TEST CHART
+لوحة اختبار
+
+Thank you
+شكرا
+
+for shooting film with M·FILM
+لتصويرك الفيلم مع M·FILM
+
+SUPPORT
+الدعم
+
+ABOUT
+حول
+
+Film OS for the %s
+نظام الفيلم لـ %s
+
+VERSION %s · %s
+الإصدار %s · %s
+
+Manual
+يدوي
+
+Scan the code
+امسح الرمز
+
+ROLL
+اللفة
+
+FRAMES
+اللقطات
+
+NO ROLL
+لا لفة
+
+The camera is empty
+الكاميرا فارغة
+
+Load a roll from the film shelf.
+حمل لفة من رف الأفلام.
+
+%s · ISO %d · %d exposures
+%s · ISO %d · لقطات: %d
+
+Loaded %s
+حملت %s
+
+LAST FRAMES
+آخر اللقطات
+
+Nothing shot yet — the roll is fresh.
+لم يصور شيء بعد — اللفة جديدة.
+
+Rewinding…
+جار الإرجاع…
+
+%d frames stay unexposed. Develop it now, or load a new roll first.
+لقطات تبقى بلا تعريض: %d. حمضها الآن، أو حمل لفة جديدة أولا.
+
+Roll %03d is finished
+انتهت اللفة %03d
+
+Rewind it, then develop it now or load a new roll first.
+أرجعها، ثم حمضها الآن أو حمل لفة جديدة أولا.
+
+Develop it now, or load a new roll first.
+حمضها الآن، أو حمل لفة جديدة أولا.
+
+Develop now
+تحميض الآن
+
+New roll
+لفة جديدة
+
+Not now
+ليس الآن
+
+No sample for this film
+لا مثال لهذا الفيلم
+
+SAMPLE
+مثال
+
+SET LOAD   PLAY BACK
+SET تحميل   PLAY رجوع
+
+Favorites are full (%d): unstar one first
+المفضلة ممتلئة (%d): أزل نجمة أولا
+
+%s starred (%d of %d)
+%s بنجمة (%d من %d)
+
+%s unstarred
+%s بلا نجمة
+
+FILM
+فيلم
+
+PROCESS
+المعالجة
+
+EXP
+لقطات
+
+FAVORITES
+المفضلة
+
+RECENT
+الأخيرة
+
+Film
+فيلم
+
+Shelf
+الرف
+
+Exposures
+اللقطات
+
+Rewind & load
+إرجاع وتحميل
+
+Finish & load
+إنهاء وتحميل
+
+Load
+تحميل
+
+Star
+نجمة
+
+Sample
+مثال
+
+%d of %d frames on %s are still unexposed. They will be lost.
+%d من %d لقطة على %s بلا تعريض بعد. ستضيع.
+
+Rewind and load
+إرجاع وتحميل
+
+Finish and load
+إنهاء وتحميل
+
+Keep shooting
+متابعة التصوير
+
+Loaded
+محملة
+
+%s  ·  %d exposures
+%s  ·  لقطات: %d
+
+%s  END OF ROLL
+%s  نهاية اللفة
+
+HOLD
+اضغط مطولا
+
+M-Film's own cine look, cool shadows
+مظهر M-Film السينمائي، ظلال باردة
+
+Fine grain, natural skin tones
+حبيبات ناعمة، بشرة طبيعية
+
+Low light portraits, warm grain
+بورتريه في ضوء خافت، حبيبات دافئة
+
+Natural colour, soft contrast
+ألوان طبيعية، تباين ناعم
+
+Vivid colour for portraits
+ألوان حية للبورتريه
+
+Neutral skin, quiet colour
+بشرة محايدة، ألوان هادئة
+
+More colour, same skin tones
+ألوان أكثر، البشرة نفسها
+
+Ultra colour, punchy everyday
+ألوان فائقة، قوي لكل يوم
+
+Bright consumer colour
+ألوان استهلاكية زاهية
+
+Everyday colour, more speed
+ألوان يومية، سرعة أكبر
+
+Crisp colour, cool and clean
+ألوان نقية، باردة ونظيفة
+
+Airy pastels, fourth colour layer
+ألوان باستيل خفيفة، طبقة لون رابعة
+
+Night portraits, soft palette
+بورتريه ليلي، لوحة ناعمة
+
+Natural colour, fine grain
+ألوان طبيعية، حبيبات ناعمة
+
+Clean daylight colour
+ألوان نهارية نظيفة
+
+Fuji greens, everyday snaps
+أخضر Fuji، لقطات يومية
+
+Indoor speed, Fuji colour
+سرعة للداخل، ألوان Fuji
+
+Night snaps, bold grain
+لقطات ليلية، حبيبات جريئة
+
+Fast all-rounder, cool shadows
+سريع لكل شيء، ظلال باردة
+
+Warm reds, holiday colour
+أحمر دافئ، ألوان العطلات
+
+Saturated, punchy Agfa colour
+ألوان Agfa مشبعة وقوية
+
+Shot through the back: red-orange
+مصور من الخلف: أحمر برتقالي
+
+Rich colour, softer than the 50
+ألوان غنية، أنعم من 50
+
+Neutral slide, balanced colour
+شرائح محايدة، ألوان متوازنة
+
+Fast slide, clean colour
+شرائح سريعة، ألوان نظيفة
+
+Fast slide, finer grain
+شرائح سريعة، حبيبات أنعم
+
+Soft slide film for skin
+فيلم شرائح ناعم للبشرة
+
+Bright consumer slide
+شرائح استهلاكية زاهية
+
+Legendary fine grain, deep reds
+حبيبات ناعمة أسطورية، أحمر عميق
+
+Magazine colour of the 70s
+ألوان مجلات السبعينيات
+
+Faster Kodachrome, warm grain
+Kodachrome أسرع، حبيبات دافئة
+
+Warm, gentle Ektachrome
+Ektachrome دافئ ولطيف
+
+Very saturated Ektachrome
+Ektachrome مشبع جدا
+
+Everyday Kodak slide
+شرائح Kodak لكل يوم
+
+Fast Kodak slide, more grain
+شرائح Kodak سريعة، حبيبات أكثر
+
+Extra saturated Kodak slide
+شرائح Kodak مشبعة جدا
+
+Cool, crisp Agfa slide
+شرائح Agfa باردة ونقية
+
+Slide in C-41: wild contrast
+شرائح في C-41: تباين جامح
+
+Cross-processed, yellow highlights
+معالجة متقاطعة، إضاءات صفراء
+
+Cross-process blues and yellows
+معالجة متقاطعة: أزرق وأصفر
+
+Ultra fine grain, smooth tones
+حبيبات فائقة النعومة، درجات ناعمة
+
+Sharp, modern B&W
+أبيض وأسود حاد وحديث
+
+Push-ready, grainy nights
+جاهز للدفع، ليال محببة
+
+Chromogenic B&W, smooth grain
+أبيض وأسود كروموجيني، حبيبات ناعمة
+
+Infrared impression, white leaves
+انطباع الأشعة تحت الحمراء، أوراق بيضاء
+
+Fine, sharp modern B&W
+أبيض وأسود حديث، ناعم وحاد
+
+Smooth grain at 400
+حبيبات ناعمة عند 400
+
+Pushes into the dark
+يدفع إلى الظلام
+
+Classic medium speed B&W
+أبيض وأسود كلاسيكي متوسط الحساسية
+
+Slow, super fine grain
+بطيء، حبيبات فائقة النعومة
+
+Fast classic Ilford
+Ilford كلاسيكي سريع
+
+C-41 B&W, smooth tones
+أبيض وأسود C-41، درجات ناعمة
+
+Fine grain, deep blacks
+حبيبات ناعمة، أسود عميق
+
+Fast and contrasty B&W
+أبيض وأسود سريع وعالي التباين
+
+Very fine, slow Agfa B&W
+أبيض وأسود Agfa بطيء وناعم جدا
+
+Classic Agfa B&W
+أبيض وأسود Agfa كلاسيكي
+
+Extended red, dark skies
+أحمر ممتد، سماء داكنة
+
+Soft tonal B&W
+أبيض وأسود بدرجات ناعمة
+
+Orthochromatic: reds go dark
+أورثوكروماتي: الأحمر يغمق
+
+Infrared impression, bright leaves
+انطباع الأشعة تحت الحمراء، أوراق فاتحة
+
+Portra 800 shot at 1600, pushed a stop
+Portra 800 على 1600، دفع درجة واحدة
+
+Portra 800 at 3200, pushed two stops
+Portra 800 على 3200، دفع درجتين
+
+Warm everyday Kodak, bright colour
+Kodak يومي دافئ، ألوان زاهية
+
+Fuji's cheap and cheerful daylight film
+فيلم Fuji النهاري الرخيص والمبهج
+
+Fuji all-rounder, cool greens
+Fuji لكل شيء، أخضر بارد
+
+Clean modern slide, neutral colour
+شرائح حديثة نظيفة، ألوان محايدة
+
+Cine daylight, finest grain
+سينما نهارية، أنعم الحبيبات
+
+Cine tungsten, night goes blue
+سينما تنغستن، الليل يزرق
+
+Cine daylight, soft movie colour
+سينما نهارية، ألوان أفلام ناعمة
+
+Cine night film, tungsten blue
+فيلم سينما ليلي، أزرق التنغستن
+
+Kodak's new cine daylight stock
+فيلم Kodak السينمائي النهاري الجديد

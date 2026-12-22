@@ -1,0 +1,11 @@
+# the Prints page on a card the battery ran out on while developing (cardtest.sh, #266): the newest roll's
+# contact sheet cut short and two of its prints 0 bytes or cut short; it opens on the prints it has
+open prints
+1400 right
+1700 right
+2000 left
+2600 set
+3600 menu
+4400 down
+5000 set
+6000 end

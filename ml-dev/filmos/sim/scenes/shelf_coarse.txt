@@ -1,0 +1,8 @@
+# FOS_QUALITY=0: the canisters as a camera that can't keep up draws them. One film along and back
+# again: coarse while they move, whole once they rest, as they were before the first key (cardtest:
+# the shelf coarse while it moves)
+noroll
+open shelf
+2000 wr
+4000 wl
+6500 end

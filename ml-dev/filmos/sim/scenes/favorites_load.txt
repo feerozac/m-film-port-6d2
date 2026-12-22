@@ -1,0 +1,8 @@
+# FOS_FAV=0x0203: films 2 and 1 starred, in that order, and a roll of film 2 in the camera: the shelf
+# opens on FAVORITES at film 2, the next one along is film 1, and that is what loads
+roll 2 5 36
+open shelf
+900 wr
+1600 set
+2400 set
+4600 end

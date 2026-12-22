@@ -1,0 +1,1361 @@
+# M-Film Canon in Dutch: each text of the film OS as its sources have it (the English), and under it
+# the translation. tools/i18n/pack.py builds the camera's file from this; tools/i18n/README.md says how.
+
+under a minute
+minder dan een minuut
+
+about %d min
+ongeveer %d min
+
+about %d h %02d min
+ongeveer %d u %02d min
+
+Jan
+jan
+
+Feb
+feb
+
+Mar
+mrt
+
+Apr
+apr
+
+May
+mei
+
+Jun
+jun
+
+Jul
+jul
+
+Aug
+aug
+
+Sep
+sep
+
+Oct
+okt
+
+Nov
+nov
+
+Dec
+dec
+
+D MMM YYYY
+D MMM YYYY
+
+DARKROOM
+DONKERE KAMER
+
+Darkroom
+Donkere kamer
+
+No rolls yet — finish one, rewind it, and it waits here.
+Nog geen rolletjes — maak er een vol, spoel het terug en het wacht hier.
+
+No rolls yet — finish one, and it waits here.
+Nog geen rolletjes — maak er een vol en het wacht hier.
+
+%d roll to develop · %d frames · %s
+%d rolletje te ontwikkelen · %d opnamen · %s
+
+%d rolls to develop · %d frames · %s
+%d rolletjes te ontwikkelen · %d opnamen · %s
+
+Everything is developed · %d roll of prints
+Alles is ontwikkeld · %d rolletje met afdrukken
+
+Everything is developed · %d rolls of prints
+Alles is ontwikkeld · %d rolletjes met afdrukken
+
+Faster: Darkrooms on a computer
+Sneller: Darkrooms op een computer
+
+Faster: Darkrooms on a computer · mfilm.app
+Sneller: Darkrooms op een computer · mfilm.app
+
+Develop %d
+%d ontwikkelen
+
+Develop all
+Alles ontwikkelen
+
+Unmark
+Demarkeren
+
+Mark
+Markeren
+
+Rewind roll
+Terugspoelen
+
+Finish roll
+Rolletje afronden
+
+Prints
+Afdrukken
+
+Delete
+Wissen
+
+Develop again
+Opnieuw ontwikkelen
+
+Back
+Terug
+
+Roll %03d rewound
+Rolletje %03d teruggespoeld
+
+Roll %03d finished
+Rolletje %03d afgerond
+
+Clearing its prints…
+Afdrukken worden gewist…
+
+Deleting…
+Wissen…
+
+No frames shot on it yet
+Er staan nog geen opnamen op
+
+Still in the camera — rewind it first (SET)
+Zit nog in de camera — spoel het eerst terug (SET)
+
+Still in the camera — finish it first (SET)
+Zit nog in de camera — rond het eerst af (SET)
+
+Nothing to develop
+Niets te ontwikkelen
+
+No rolls yet
+Nog geen rolletjes
+
+Its prints could not all be cleared
+Niet alle afdrukken konden worden gewist
+
+Not all of it could be deleted
+Niet alles kon worden verwijderd
+
+Deleted
+Gewist
+
+Roll %03d · %d frame · %s
+Rolletje %03d · %d opname · %s
+
+Roll %03d · %d frames · %s
+Rolletje %03d · %d opnamen · %s
+
+IN CAMERA
+IN CAMERA
+
+DEVELOPED
+ONTWIKKELD
+
+%d OF %d DEVELOPED
+%d VAN %d ONTWIKKELD
+
+TO DEVELOP
+TE ONTWIKKELEN
+
+Small
+Klein
+
+Medium
+Middel
+
+Large
+Groot
+
+Develop roll %03d again?
+Rolletje %03d opnieuw ontwikkelen?
+
+New prints of its %d frame, as set now, dated · %s · %s
+Nieuwe afdrukken van %d opname, zoals nu ingesteld, met datum · %s · %s
+
+New prints of its %d frames, as set now, dated · %s · %s
+Nieuwe afdrukken van %d opnamen, zoals nu ingesteld, met datum · %s · %s
+
+New prints of its %d frame, as set now · %s · %s
+Nieuwe afdrukken van %d opname, zoals nu ingesteld · %s · %s
+
+New prints of its %d frames, as set now · %s · %s
+Nieuwe afdrukken van %d opnamen, zoals nu ingesteld · %s · %s
+
+Size: %s
+Formaat: %s
+
+Cancel
+Annuleren
+
+Rewind roll %03d?
+Rolletje %03d terugspoelen?
+
+Finish roll %03d?
+Rolletje %03d afronden?
+
+%d frame stays unexposed. It then waits here to be developed.
+%d opname blijft onbelicht. Het rolletje wacht daarna hier op ontwikkeling.
+
+%d frames stay unexposed. It then waits here to be developed.
+%d opnamen blijven onbelicht. Het rolletje wacht daarna hier op ontwikkeling.
+
+It then waits here to be developed.
+Het rolletje wacht daarna hier op ontwikkeling.
+
+Rewind
+Terugspoelen
+
+Finish
+Afronden
+
+the screen's 720 × 480
+720 × 480 van het scherm
+
+a third of the sensor each way, zoom
+een derde van de sensor per zijde, zoom
+
+half the sensor each way, more zoom
+de halve sensor per zijde, meer zoom
+
+The battery is low. Develop?
+De accu is bijna leeg. Ontwikkelen?
+
+Continuous AF is on: the lens may hunt. Turn it off or set the lens to MF.
+Continue AF staat aan: het objectief kan blijven zoeken. Zet het uit of het objectief op MF.
+
+Develop %d roll?
+%d rolletje ontwikkelen?
+
+Develop %d rolls?
+%d rolletjes ontwikkelen?
+
+%d frame · %s: %s · %s
+%d opname · %s: %s · %s
+
+%d frames · %s: %s · %s
+%d opnamen · %s: %s · %s
+
+Develop
+Ontwikkelen
+
+Delete its prints?
+De afdrukken verwijderen?
+
+Delete roll %03d?
+Rolletje %03d verwijderen?
+
+Delete all of roll %03d?
+Heel rolletje %03d verwijderen?
+
+Its %d frame, prints and log. They can't come back.
+De %d opname, afdrukken en log. Ze komen niet terug.
+
+Its %d frames, prints and log. They can't come back.
+De %d opnamen, afdrukken en log. Ze komen niet terug.
+
+Prints only keeps the RAW files and the log.
+Alleen afdrukken bewaart de RAW-bestanden en de log.
+
+Its JPEGs in DCIM go too.
+De JPEG's in DCIM gaan ook weg.
+
+Prints only
+Alleen afdrukken
+
+Whole roll
+Heel rolletje
+
+Keep
+Bewaren
+
+Not enough memory for the darkroom.
+Te weinig geheugen voor de donkere kamer.
+
+Shot rolls appear here once they are rewound.
+Volle rolletjes verschijnen hier zodra ze zijn teruggespoeld.
+
+Shot rolls appear here once they are finished.
+Volle rolletjes verschijnen hier zodra ze zijn afgerond.
+
+%s has left the shelf — the RAWs are still on the card
+%s staat niet meer op de plank — de RAW's staan nog op de kaart
+
+%s was shot as JPEG — set Image quality to RAW
+%s is als JPEG opgenomen — zet Beeldkwaliteit op RAW
+
+%d frames were shot as JPEG — set Image quality to RAW
+%d opnamen zijn als JPEG opgenomen — zet Beeldkwaliteit op RAW
+
+%s isn't on the card — was it deleted?
+%s staat niet op de kaart — is het verwijderd?
+
+No RAW file — shoot with Image quality RAW
+Geen RAW-bestand — fotografeer met Beeldkwaliteit RAW
+
+Not enough memory
+Te weinig geheugen
+
+Frame %d: %s
+Opname %d: %s
+
+Not enough memory to develop
+Te weinig geheugen om te ontwikkelen
+
+Not enough memory for medium prints: small
+Te weinig geheugen voor middelgrote afdrukken: klein
+
+Not enough memory for large prints: medium
+Te weinig geheugen voor grote afdrukken: middel
+
+Not enough memory for large prints: small
+Te weinig geheugen voor grote afdrukken: klein
+
+Mixing the chemistry
+De chemie wordt gemengd
+
+Exposing the paper
+Papier belichten
+
+Developer
+Ontwikkelaar
+
+Fixer · wash
+Fixeer · spoelen
+
+Enlarging
+Vergroten
+
+%d to go · %s
+nog %d · %s
+
+DONE
+KLAAR
+
+%d roll
+%d rolletje
+
+%d rolls
+%d rolletjes
+
+%d print
+%d afdruk
+
+%d prints
+%d afdrukken
+
+%d frame could not be developed
+%d opname niet ontwikkeld
+
+%d frames could not be developed
+%d opnamen niet ontwikkeld
+
+ROLL %03d
+ROLLETJE %03d
+
+Frame %d of %d
+Opname %d van %d
+
+SMALL
+KLEIN
+
+MEDIUM
+MIDDEL
+
+LARGE
+GROOT
+
+See the prints
+Afdrukken bekijken
+
+Stop
+Stop
+
+Any button: screen back
+Een knop: scherm weer aan
+
+Dim the screen
+Scherm dimmen
+
+Keep the camera on
+Camera aan laten
+
+Stop developing?
+Stoppen met ontwikkelen?
+
+The prints made so far are kept; the rest wait in the darkroom.
+De gemaakte afdrukken blijven; de rest wacht in de donkere kamer.
+
+Keep going
+Doorgaan
+
+PRINTS
+AFDRUKKEN
+
+No prints yet
+Nog geen afdrukken
+
+Develop a roll in the darkroom and its prints show here.
+Ontwikkel een rolletje in de donkere kamer en de afdrukken verschijnen hier.
+
+DEVELOPED SMALL: NO ZOOM
+KLEIN ONTWIKKELD: GEEN ZOOM
+
+Frame %d was not developed
+Opname %d is niet ontwikkeld
+
+No contact sheet
+Geen contactvel
+
+Develop the roll again to make it
+Ontwikkel het rolletje opnieuw om het te maken
+
+%s was shot as JPEG: set Image quality to RAW
+%s is als JPEG opgenomen: zet Beeldkwaliteit op RAW
+
+%s isn't on the card
+%s staat niet op de kaart
+
+No RAW file was logged for it
+Er is geen RAW-bestand voor vastgelegd
+
+%s · frame %d of %d
+%s · opname %d van %d
+
+SET SHEET   %s HIDE
+SET VEL   %s VERBERGEN
+
+ARROWS MOVE   SET OUT
+PIJLEN BEWEGEN   SET TERUG
+
+SET OPEN   WHEEL ROLLS
+SET OPENEN   WIEL ROLLETJES
+
+WHEEL ZOOM   SET SHEET
+WIEL ZOOM   SET VEL
+
+can't read the file
+kan het bestand niet lezen
+
+not a CR2 file
+geen CR2-bestand
+
+no RAW in this file
+geen RAW in dit bestand
+
+can't read the RAW
+kan de RAW niet lezen
+
+sRAW / mRAW: shoot full RAW
+sRAW / mRAW: fotografeer in volledige RAW
+
+can't open the RAW file
+kan het RAW-bestand niet openen
+
+no colour table for this film on the card
+geen kleurtabel voor deze film op de kaart
+
+can't write the print
+kan de afdruk niet opslaan
+
+Soft warm skin, gentle highlights
+Zachte warme huid, milde hooglichten
+
+Tungsten cine film, night goes blue
+Kunstlicht-cinefilm, de nacht wordt blauw
+
+Punchy colour, ultra fine grain
+Pittige kleur, ultrafijne korrel
+
+Golden hour, all day long
+Het gouden uur, de hele dag
+
+Green shadows, everyday snaps
+Groene schaduwen, alledaagse kiekjes
+
+Vivid slide film, hard contrast
+Levendige diafilm, hard contrast
+
+Classic B&W, forgiving latitude
+Klassiek zwart-wit, vergevingsgezind
+
+Gritty contrast, street classic
+Rauw contrast, straatklassieker
+
+COLOUR
+KLEUR
+
+SLIDE
+DIA
+
+B&W
+Z/W
+
+CINE
+CINE
+
+This camera's M·FILM has no darkroom of its own,
+M·FILM op deze camera heeft geen eigen donkere kamer,
+
+to leave the camera the memory it needs.
+zodat de camera het geheugen houdt dat hij nodig heeft.
+
+Your rolls are on the card, every frame in RAW:
+Je rolletjes staan op de kaart, elke opname in RAW:
+
+develop them with Darkrooms on a computer.
+ontwikkel ze met Darkrooms op een computer.
+
+No film
+Geen film
+
+Load a roll to start shooting
+Laad een rolletje om te fotograferen
+
+%d shot · %d left
+%d gemaakt · %d over
+
+End of roll · rewind to load
+Rolletje vol · terugspoelen
+
+End of roll · ready to develop
+Rolletje vol · klaar om te ontwikkelen
+
+HOME
+START
+
+Select
+Kiezen
+
+Open
+Openen
+
+Settings
+Instellingen
+
+Camera
+Camera
+
+Classic
+Klassiek
+
+Minimal
+Minimaal
+
+Rangefinder
+Meetzoeker
+
+Clean
+Leeg
+
+Off
+Uit
+
+Load film
+Film laden
+
+Choose a stock and start shooting
+Kies een film en ga fotograferen
+
+%s · %d of %d
+%s · %d van %d
+
+%d left · the last frames · rewind the roll
+nog %d · laatste opnamen · terugspoelen
+
+%d left · the last frames · finish the roll
+nog %d · laatste opnamen · afronden
+
+Rewind roll %03d
+Rolletje %03d terugspoelen
+
+Develop roll %03d
+Rolletje %03d ontwikkelen
+
+%s · all %d frames shot
+%s · alle %d opnamen gemaakt
+
+Load a new film
+Nieuwe film laden
+
+Change film
+Film wisselen
+
+This roll waits in the darkroom
+Dit rolletje wacht in de donkere kamer
+
+Rewinds this roll first
+Spoelt eerst dit rolletje terug
+
+Finishes this roll first
+Rondt eerst dit rolletje af
+
+Develop your rolls · your prints
+Rolletjes ontwikkelen · je afdrukken
+
+%s viewfinder · %s prints · %s
+%s · afdrukken %s · %s
+
+Realistic
+Realistisch
+
+Basic
+Eenvoudig
+
+Dial in Av
+Wiel in Av
+
+Up / Down
+Omhoog / Omlaag
+
+Menu only
+Alleen menu
+
+When no film
+Zonder film
+
+Always
+Altijd
+
+Free
+Vrij
+
+Locked
+Vast
+
+Auto
+Auto
+
+Normal
+Normaal
+
+Upside down
+Ondersteboven
+
+Mirrored
+Gespiegeld
+
+Viewfinder
+Zoeker
+
+What shows over LiveView while you shoot.
+Wat er over LiveView staat terwijl je fotografeert.
+
+Exposure simulation
+Belichtingssimulatie
+
+On: LiveView shows the exposure you'll get. Off: bright, to focus a manual lens.
+Aan: LiveView toont de echte belichting. Uit: helder, om handmatig scherp te stellen.
+
+Print size
+Afdrukformaat
+
+How big the darkroom develops. Bigger prints zoom in further and take longer.
+Hoe groot de donkere kamer ontwikkelt. Grotere afdrukken zoomen verder in en duren langer.
+
+Date stamp
+Datumstempel
+
+The day it was shot in the corner of each print, like a compact's data back.
+De opnamedag in de hoek van elke afdruk, zoals de datumwand van een compactcamera.
+
+Film mode
+Filmmodus
+
+Basic: a finished roll goes straight to the darkroom. Realistic: rewind it first.
+Eenvoudig: vol rolletje gaat direct naar de donkere kamer. Realistisch: eerst terugspoelen.
+
+Film ISO
+Film-ISO
+
+Locked: the ISO stays at the film's while a roll is in. Free: turn it as you like.
+Vast: de ISO blijft die van de film zolang er een rolletje in zit. Vrij: draai zoals je wilt.
+
+Flash
+Flits
+
+On: a flash that is raised, or on the hot shoe, fires. Off: it never does.
+Aan: een uitgeklapte flitser, of een op de flitsschoen, flitst. Uit: nooit.
+
+Manual lens
+Handmatig objectief
+
+The aperture of an adapted lens, which the camera can't read.
+Het diafragma van een objectief met adapter, dat de camera niet kan uitlezen.
+
+Advanced
+Geavanceerd
+
+LEDs, wind lever, start up, screen colour, the debug log.
+LEDs, transporthendel, opstarten, schermkleur, debuglog.
+
+Canon menu
+Canon-menu
+
+Leave and open the camera's own menu (format card, RAW...).
+Verlaat M·FILM en open het eigen menu van de camera (kaart formatteren, RAW...).
+
+About
+Over
+
+M·FILM by HNGSeries · Barlow typeface by Jeremy Tribby (SIL OFL)
+M·FILM door HNGSeries · lettertype Barlow van Jeremy Tribby (SIL OFL)
+
+Support M·FILM
+Steun M·FILM
+
+Scan the code with your phone to buy the developer a coffee.
+Scan de code met je telefoon om de maker op een koffie te trakteren.
+
+Language
+Taal
+
+Auto: the language of the camera's own menu, where M·FILM has it.
+Auto: de taal van het cameramenu, als M·FILM die heeft.
+
+Lens
+Objectief
+
+Adapted manual lenses report no aperture: set it here.
+Handmatige objectieven met adapter geven geen diafragma door: stel het hier in.
+
+Aperture
+Diafragma
+
+The f-stop on the lens ring. Shown in the HUD, logged for the lab.
+Het f-getal op de objectiefring. Te zien in de HUD, vastgelegd voor het lab.
+
+Widest aperture
+Grootste diafragma
+
+Your manual lens' widest f-stop: the ring stops there.
+Het grootste diafragma van je handmatige objectief: de ring stopt daar.
+
+Aperture control
+Diafragmabediening
+
+How to turn the aperture ring in LiveView.
+Hoe je in LiveView aan de diafragmaring draait.
+
+LEDs on half-press
+LEDs bij half indrukken
+
+Like a real SLR: the readout lights while metering, and when you turn a dial.
+Zoals een echte SLR: de uitlezing licht op tijdens het meten en als je aan een wiel draait.
+
+Focusing screen
+Matglas
+
+A split-image circle, or the rangefinder's patch (decoration only).
+Een deelbeeldcirkel, of het meetzoekervlak (alleen decoratie).
+
+Wind lever
+Transporthendel
+
+After each frame the viewfinder asks for SET, to wind on.
+Na elke opname vraagt de zoeker om SET, om door te draaien.
+
+Battery in the viewfinder
+Accu in de zoeker
+
+A small battery beside the readout.
+Een kleine accu naast de uitlezing.
+
+Start screen
+Startscherm
+
+The film shelf when the camera turns on.
+De filmplank als de camera aangaat.
+
+Boot animation
+Opstartanimatie
+
+The aperture opening on the name at power on.
+Het diafragma opent op de naam bij het aanzetten.
+
+Page fade
+Pagina-overgang
+
+A short fade between the shelf, the darkroom and the prints. Off: they change at once.
+Een korte overgang tussen plank, donkere kamer en afdrukken. Uit: ze wisselen direct.
+
+Hide Canon's graphics
+Canon-symbolen verbergen
+
+Canon's exposure scale and icons stay off the viewfinder. Its focus frame goes too.
+Canons belichtingsschaal en pictogrammen blijven uit de zoeker. Het scherpstelkader ook.
+
+Screen colour
+Schermkleur
+
+Match these colours to what you see around you.
+Stem deze kleuren af op wat je om je heen ziet.
+
+Screen orientation
+Schermoriëntatie
+
+Auto follows the hinge. Set one if the screen shows the wrong way round.
+Auto volgt het scharnier. Kies er een als het scherm verkeerd om staat.
+
+PLAY shows prints only
+PLAY toont alleen afdrukken
+
+Canon's playback would show frames the darkroom hasn't developed.
+Canons weergave zou opnamen tonen die de donkere kamer nog niet heeft ontwikkeld.
+
+Re-apply film settings
+Filminstellingen opnieuw toepassen
+
+After changing picture style, white balance or ISO by hand.
+Na het met de hand wijzigen van beeldstijl, witbalans of ISO.
+
+Debug log
+Debuglog
+
+Writes ML/FILMROLL.LOG for troubleshooting.
+Schrijft ML/FILMROLL.LOG voor probleemoplossing.
+
+Conversion
+Conversie
+
+How colours are sent to the screen. Canon's way suits the EOS M.
+Hoe kleuren naar het scherm gaan. Canons manier past bij de EOS M.
+
+Colour
+Kleur
+
+Less or more saturated.
+Minder of meer verzadigd.
+
+Warmth
+Warmte
+
+Towards blue or towards amber, white included.
+Naar blauw of naar amber, wit inbegrepen.
+
+Brightness
+Helderheid
+
+Deeper or lighter mid tones; black and white stay.
+Diepere of lichtere middentonen; zwart en wit blijven.
+
+Reset
+Herstellen
+
+Back to the colours as designed.
+Terug naar de kleuren zoals ontworpen.
+
+The viewfinder, the prints, the film mode
+De zoeker, de afdrukken, de filmmodus
+
+Aperture for adapted lenses
+Diafragma voor objectieven met adapter
+
+The details, and what you set once
+De details, en wat je één keer instelt
+
+Live: the whole film OS changes as you go
+Live: het hele film-OS verandert mee
+
+SETTINGS
+INSTELLINGEN
+
+Change
+Wijzigen
+
+Toggle
+Wisselen
+
+Adjust
+Aanpassen
+
+Screen colour as designed
+Schermkleur zoals ontworpen
+
+Film settings go in when you return to the camera
+Filminstellingen gaan erin als je terug bent bij de camera
+
+No film loaded
+Geen film geladen
+
+An SLR finder: LEDs and a needle
+SLR-zoeker: LEDs en een naald
+
+A small readout in the corner
+Kleine uitlezing in de hoek
+
+Bright frame lines and a needle
+Kaderlijnen en een naald
+
+The count after a shot, no more
+Alleen de teller na een opname
+
+Canon's own screen only
+Alleen Canons eigen scherm
+
+LiveView bright, to focus by
+LiveView helder, voor scherpte
+
+Nothing over the picture
+Niets over het beeld
+
+LEDs light on half-press
+LEDs bij half indrukken
+
+LEDs always lit
+LEDs altijd aan
+
+LIVEVIEW PREVIEW
+LIVEVIEW-VOORBEELD
+
+720 × 480, the screen's
+720 × 480 van het scherm
+
+A third of the sensor each way
+Een derde van de sensor per zijde
+
+Half the sensor each way
+Halve sensor per zijde
+
+The quickest. No zoom.
+Het snelst. Geen zoom.
+
+About 2 MP from 18. Zooms in.
+Ca. 2 MP uit 18. Met zoom.
+
+About 4.5 MP from 18. Slowest.
+Ca. 4,5 MP uit 18. Traagst.
+
+PRINT SIZE
+AFDRUKFORMAAT
+
+The day, on every print
+De dag, op elke afdruk
+
+No date on the prints
+Geen datum op de afdrukken
+
+DATE STAMP
+DATUMSTEMPEL
+
+Rewind the roll, as on a film
+Spoel het rolletje terug, zoals
+
+Shoot the roll, develop it.
+Rolletje vol, dan ontwikkelen.
+
+camera, before it is developed.
+bij film, en ontwikkel het dan.
+
+Nothing to rewind.
+Niets terug te spoelen.
+
+FILM MODE
+FILMMODUS
+
+LOCKED
+VAST
+
+FREE
+VRIJ
+
+A film has one speed: turn
+Film heeft één gevoeligheid:
+
+Loading a roll sets the film's ISO;
+Laden zet de ISO van de film;
+
+the dial and it comes back.
+draai het wiel, hij komt terug.
+
+the dial changes it after that.
+daarna verandert het wiel die.
+
+FILM ISO
+FILM-ISO
+
+WIDEST THE LENS OPENS
+MAXIMALE OPENING OBJECTIEF
+
+SET ON THE RING
+INGESTELD OP DE RING
+
+APERTURE
+DIAFRAGMA
+
+TEST CHART
+TESTKAART
+
+Thank you
+Bedankt
+
+for shooting film with M·FILM
+voor het fotograferen met M·FILM
+
+SUPPORT
+STEUNEN
+
+ABOUT
+OVER
+
+Film OS for the %s
+Film-OS voor de %s
+
+VERSION %s · %s
+VERSIE %s · %s
+
+Manual
+Handmatig
+
+Scan the code
+Scan de code
+
+ROLL
+ROLLETJE
+
+FRAMES
+OPNAMEN
+
+NO ROLL
+GEEN ROLLETJE
+
+The camera is empty
+De camera is leeg
+
+Load a roll from the film shelf.
+Laad een rolletje van de filmplank.
+
+%s · ISO %d · %d exposures
+%s · ISO %d · %d opnamen
+
+Loaded %s
+%s geladen
+
+LAST FRAMES
+LAATSTE OPNAMEN
+
+Nothing shot yet — the roll is fresh.
+Nog niets opgenomen — het rolletje is vers.
+
+Rewinding…
+Terugspoelen…
+
+%d frames stay unexposed. Develop it now, or load a new roll first.
+%d opnamen blijven onbelicht. Ontwikkel het nu, of laad eerst een nieuw rolletje.
+
+Roll %03d is finished
+Rolletje %03d is vol
+
+Rewind it, then develop it now or load a new roll first.
+Spoel het terug, en ontwikkel het nu of laad eerst een nieuw rolletje.
+
+Develop it now, or load a new roll first.
+Ontwikkel het nu, of laad eerst een nieuw rolletje.
+
+Develop now
+Nu ontwikkelen
+
+New roll
+Nieuw rolletje
+
+Not now
+Niet nu
+
+No sample for this film
+Geen voorbeeld voor deze film
+
+SAMPLE
+VOORBEELD
+
+SET LOAD   PLAY BACK
+SET LADEN   PLAY TERUG
+
+Favorites are full (%d): unstar one first
+Favorieten zijn vol (%d): haal er eerst een weg
+
+%s starred (%d of %d)
+%s is favoriet (%d van %d)
+
+%s unstarred
+%s is geen favoriet meer
+
+FILM
+FILM
+
+PROCESS
+PROCES
+
+EXP
+OPN.
+
+FAVORITES
+FAVORIETEN
+
+RECENT
+RECENT
+
+Film
+Film
+
+Shelf
+Plank
+
+Exposures
+Opnamen
+
+Rewind & load
+Spoel & laad
+
+Finish & load
+Afronden & laden
+
+Load
+Laden
+
+Star
+Ster
+
+Sample
+Voorbeeld
+
+%d of %d frames on %s are still unexposed. They will be lost.
+%d van %d opnamen op %s zijn nog onbelicht. Ze gaan verloren.
+
+Rewind and load
+Terugspoelen en laden
+
+Finish and load
+Afronden en laden
+
+Keep shooting
+Doorfotograferen
+
+Loaded
+Geladen
+
+%s  ·  %d exposures
+%s  ·  %d opnamen
+
+%s  END OF ROLL
+%s  ROLLETJE VOL
+
+HOLD
+HOUD VAST
+
+M-Film's own cine look, cool shadows
+M-Films eigen cinelook, koele schaduwen
+
+Fine grain, natural skin tones
+Fijne korrel, natuurlijke huidtinten
+
+Low light portraits, warm grain
+Portretten bij weinig licht, warme korrel
+
+Natural colour, soft contrast
+Natuurlijke kleur, zacht contrast
+
+Vivid colour for portraits
+Levendige kleur voor portretten
+
+Neutral skin, quiet colour
+Neutrale huid, rustige kleur
+
+More colour, same skin tones
+Meer kleur, dezelfde huidtinten
+
+Ultra colour, punchy everyday
+Ultrakleur, pittig voor elke dag
+
+Bright consumer colour
+Heldere consumentenkleur
+
+Everyday colour, more speed
+Kleur voor elke dag, meer gevoeligheid
+
+Crisp colour, cool and clean
+Frisse kleur, koel en schoon
+
+Airy pastels, fourth colour layer
+Luchtige pastels, vierde kleurlaag
+
+Night portraits, soft palette
+Nachtportretten, zacht palet
+
+Natural colour, fine grain
+Natuurlijke kleur, fijne korrel
+
+Clean daylight colour
+Schone daglichtkleur
+
+Fuji greens, everyday snaps
+Fuji-groen, alledaagse kiekjes
+
+Indoor speed, Fuji colour
+Snel voor binnen, Fuji-kleur
+
+Night snaps, bold grain
+Nachtkiekjes, stevige korrel
+
+Fast all-rounder, cool shadows
+Snelle allrounder, koele schaduwen
+
+Warm reds, holiday colour
+Warm rood, vakantiekleuren
+
+Saturated, punchy Agfa colour
+Verzadigde, pittige Agfa-kleur
+
+Shot through the back: red-orange
+Door de achterkant belicht: roodoranje
+
+Rich colour, softer than the 50
+Rijke kleur, zachter dan de 50
+
+Neutral slide, balanced colour
+Neutrale dia, kleur in balans
+
+Fast slide, clean colour
+Snelle dia, schone kleur
+
+Fast slide, finer grain
+Snelle dia, fijnere korrel
+
+Soft slide film for skin
+Zachte diafilm voor huid
+
+Bright consumer slide
+Heldere consumentendia
+
+Legendary fine grain, deep reds
+Legendarisch fijne korrel, diep rood
+
+Magazine colour of the 70s
+Tijdschriftkleur van de jaren 70
+
+Faster Kodachrome, warm grain
+Snellere Kodachrome, warme korrel
+
+Warm, gentle Ektachrome
+Warme, milde Ektachrome
+
+Very saturated Ektachrome
+Zeer verzadigde Ektachrome
+
+Everyday Kodak slide
+Kodak-dia voor elke dag
+
+Fast Kodak slide, more grain
+Snelle Kodak-dia, meer korrel
+
+Extra saturated Kodak slide
+Extra verzadigde Kodak-dia
+
+Cool, crisp Agfa slide
+Koele, frisse Agfa-dia
+
+Slide in C-41: wild contrast
+Dia in C-41: wild contrast
+
+Cross-processed, yellow highlights
+Cross-processed, gele hooglichten
+
+Cross-process blues and yellows
+Blauw en geel van cross-processing
+
+Ultra fine grain, smooth tones
+Ultrafijne korrel, vloeiende tinten
+
+Sharp, modern B&W
+Scherp, modern zwart-wit
+
+Push-ready, grainy nights
+Klaar om te pushen, korrelige nachten
+
+Chromogenic B&W, smooth grain
+Chromogeen zwart-wit, gladde korrel
+
+Infrared impression, white leaves
+Infraroodindruk, witte bladeren
+
+Fine, sharp modern B&W
+Fijn, scherp modern zwart-wit
+
+Smooth grain at 400
+Gladde korrel bij 400
+
+Pushes into the dark
+Pusht tot in het donker
+
+Classic medium speed B&W
+Klassiek zwart-wit, middelsnel
+
+Slow, super fine grain
+Traag, superfijne korrel
+
+Fast classic Ilford
+Snelle klassieke Ilford
+
+C-41 B&W, smooth tones
+C-41-zwart-wit, vloeiende tinten
+
+Fine grain, deep blacks
+Fijne korrel, diep zwart
+
+Fast and contrasty B&W
+Snel en contrastrijk zwart-wit
+
+Very fine, slow Agfa B&W
+Zeer fijn, traag Agfa-zwart-wit
+
+Classic Agfa B&W
+Klassiek Agfa-zwart-wit
+
+Extended red, dark skies
+Uitgebreid rood, donkere luchten
+
+Soft tonal B&W
+Zwart-wit met zachte tinten
+
+Orthochromatic: reds go dark
+Orthochromatisch: rood wordt donker
+
+Infrared impression, bright leaves
+Infraroodindruk, heldere bladeren
+
+Portra 800 shot at 1600, pushed a stop
+Portra 800 belicht op 1600, één stop gepusht
+
+Portra 800 at 3200, pushed two stops
+Portra 800 op 3200, twee stops gepusht
+
+Warm everyday Kodak, bright colour
+Warme Kodak voor elke dag, heldere kleur
+
+Fuji's cheap and cheerful daylight film
+Fuji's goedkope en vrolijke daglichtfilm
+
+Fuji all-rounder, cool greens
+Fuji-allrounder, koel groen
+
+Clean modern slide, neutral colour
+Schone moderne dia, neutrale kleur
+
+Cine daylight, finest grain
+Cine-daglicht, de fijnste korrel
+
+Cine tungsten, night goes blue
+Cine-kunstlicht, de nacht wordt blauw
+
+Cine daylight, soft movie colour
+Cine-daglicht, zachte filmkleur
+
+Cine night film, tungsten blue
+Cine-nachtfilm, kunstlichtblauw
+
+Kodak's new cine daylight stock
+Kodaks nieuwe cine-daglichtfilm

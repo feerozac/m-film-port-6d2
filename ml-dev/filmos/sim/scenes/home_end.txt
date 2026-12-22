@@ -1,0 +1,8 @@
+# home with the roll shot to its end (fitcheck.py: in both film modes), and into the roll's page
+roll 1 36 36
+open home
+1200 down
+1600 up
+2200 set
+3600 menu
+4600 end

@@ -1,0 +1,8 @@
+# FOS_FAV=0x0201: films 0 and 1 starred, film 0 in hand, so the shelf opens on FAVORITES at it.
+# Unstar both there (TRASH): the last one gone, the shelf is film 1's own, and SET loads film 1
+noroll
+open shelf
+1200 home
+2400 home
+3800 set
+5800 end

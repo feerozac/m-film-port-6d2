@@ -1,0 +1,12 @@
+# Donation links shown as QR codes on the camera: Settings > System >
+# Support M-FILM. Up to two lines, "Label URL"; the build turns them into
+# ML/DATA/FOSQR.BIN (filmos/tools/genqr.py). With none, the panel says thanks.
+# Lines "follow Name @handle" (up to four) are the accounts listed under the
+# codes, as M-Film for Sony lists them (its app/donate.txt).
+#
+# Stripe https://buy.stripe.com/...
+# PayPal https://paypal.me/...
+Buy the developer a coffee https://buy.stripe.com/7sY14p8d93QE5Ny5M58so02
+follow Instagram @mfilm.official
+follow Threads @mfilm.official
+follow X @mfilm_official

@@ -1,0 +1,34 @@
+What M-Film changed in making these files from spektrafilm's profiles
+
+Derived from spektrafilm by Andrea Volpato, https://github.com/andreavolpato/spektrafilm, licensed CC BY-SA 4.0 (SPEKTRAFILM_LICENSE.txt).
+Modified by the M-Film project, https://github.com/HNGSeries/mfilm-canon-film-simulation.
+
+Each .tab here is spektrafilm's rendering, at commit 3bb2c2d2801ff68b92019cf1dbcbb133d60832bc, of one film profile, sampled at
+33 x 33 x 33 points over Cineon code (linear sRGB in, sRGB out, 8 bits), with spektrafilm's lut_mode:
+no spatial effects, nothing random. A negative is printed on Kodak Portra Endura and the print scanned;
+a slide film is scanned as it is. The exposure is set so that, with the film stock's own offset in the
+darkroom, a frame reaches spektrafilm as spektrafilm's own metering would bring it (a negative -0.098 EV
+against the darkroom's key, a slide -0.324 EV); the number after each table below is what is rendered
+into it. M-Film puts each one, behind an 8-byte header, in the film stock's
+LOOKnn.LUT (ml-dev/filmos/tools/gentables.py; TABLES.txt marks them "spektrafilm").
+
+portra160.tab  from kodak_portra_160, printed on kodak_portra_endura, at -0.298 EV
+portra400.tab  from kodak_portra_400, printed on kodak_portra_endura, at -0.398 EV
+portra800.tab  from kodak_portra_800, printed on kodak_portra_endura, at -0.298 EV
+ektar100.tab  from kodak_ektar_100, printed on kodak_portra_endura, at -0.098 EV
+gold200.tab  from kodak_gold_200, printed on kodak_portra_endura, at -0.298 EV
+pro400h.tab  from fujifilm_pro_400h, printed on kodak_portra_endura, at -0.298 EV
+velvia100.tab  from fujifilm_velvia_100, scanned as it is, at -0.324 EV
+provia100f.tab  from fujifilm_provia_100f, scanned as it is, at -0.324 EV
+kodachrome64.tab  from kodak_kodachrome_64, scanned as it is, at -0.324 EV
+portra800p1.tab  from kodak_portra_800_push1, printed on kodak_portra_endura, at -0.098 EV
+portra800p2.tab  from kodak_portra_800_push2, printed on kodak_portra_endura, at -0.098 EV
+ultramax400.tab  from kodak_ultramax_400, printed on kodak_portra_endura, at -0.098 EV
+c200.tab  from fujifilm_c200, printed on kodak_portra_endura, at -0.098 EV
+xtra400.tab  from fujifilm_xtra_400, printed on kodak_portra_endura, at -0.098 EV
+e100.tab  from kodak_ektachrome_100, scanned as it is, at -0.324 EV
+vision50d.tab  from kodak_vision3_50d, printed on kodak_portra_endura, at -0.098 EV
+vision200t.tab  from kodak_vision3_200t, printed on kodak_portra_endura, at -0.098 EV
+vision250d.tab  from kodak_vision3_250d, printed on kodak_portra_endura, at -0.098 EV
+vision500t.tab  from kodak_vision3_500t, printed on kodak_portra_endura, at -0.098 EV
+verita200d.tab  from kodak_verita_200d, printed on kodak_portra_endura, at -0.098 EV

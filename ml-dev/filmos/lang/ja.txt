@@ -1,0 +1,1361 @@
+# M-Film Canon in Japanese: each text of the film OS as its sources have it (the English), and under it
+# the translation. tools/i18n/pack.py builds the camera's file from this; tools/i18n/README.md says how.
+
+under a minute
+1分以内
+
+about %d min
+約%d分
+
+about %d h %02d min
+約%d時間%02d分
+
+Jan
+1月
+
+Feb
+2月
+
+Mar
+3月
+
+Apr
+4月
+
+May
+5月
+
+Jun
+6月
+
+Jul
+7月
+
+Aug
+8月
+
+Sep
+9月
+
+Oct
+10月
+
+Nov
+11月
+
+Dec
+12月
+
+D MMM YYYY
+YYYY年M月D日
+
+DARKROOM
+暗室
+
+Darkroom
+暗室
+
+No rolls yet — finish one, rewind it, and it waits here.
+ロールはまだありません — 撮り終えて巻き戻すと、ここで待ちます。
+
+No rolls yet — finish one, and it waits here.
+ロールはまだありません — 撮り終えると、ここで待ちます。
+
+%d roll to develop · %d frames · %s
+現像待ち %d本 · %dコマ · %s
+
+%d rolls to develop · %d frames · %s
+現像待ち %d本 · %dコマ · %s
+
+Everything is developed · %d roll of prints
+すべて現像済み · プリント %d本
+
+Everything is developed · %d rolls of prints
+すべて現像済み · プリント %d本
+
+Faster: Darkrooms on a computer
+より速く: パソコンのDarkrooms
+
+Faster: Darkrooms on a computer · mfilm.app
+より速く: パソコンのDarkrooms · mfilm.app
+
+Develop %d
+%d本を現像
+
+Develop all
+すべて現像
+
+Unmark
+選択解除
+
+Mark
+選択
+
+Rewind roll
+ロール巻き戻し
+
+Finish roll
+ロールを終了
+
+Prints
+プリント
+
+Delete
+削除
+
+Develop again
+再現像
+
+Back
+戻る
+
+Roll %03d rewound
+ロール%03dを巻き戻しました
+
+Roll %03d finished
+ロール%03dを終了しました
+
+Clearing its prints…
+プリントを消去中…
+
+Deleting…
+削除中…
+
+No frames shot on it yet
+まだ1コマも撮っていません
+
+Still in the camera — rewind it first (SET)
+まだカメラ内です — 先に巻き戻してください (SET)
+
+Still in the camera — finish it first (SET)
+まだカメラ内です — 先に終了してください (SET)
+
+Nothing to develop
+現像するものがありません
+
+No rolls yet
+ロールはまだありません
+
+Its prints could not all be cleared
+一部のプリントを消去できませんでした
+
+Not all of it could be deleted
+一部を削除できませんでした
+
+Deleted
+削除しました
+
+Roll %03d · %d frame · %s
+ロール%03d · %dコマ · %s
+
+Roll %03d · %d frames · %s
+ロール%03d · %dコマ · %s
+
+IN CAMERA
+カメラ内
+
+DEVELOPED
+現像済み
+
+%d OF %d DEVELOPED
+%d / %d 現像済み
+
+TO DEVELOP
+現像待ち
+
+Small
+小
+
+Medium
+中
+
+Large
+大
+
+Develop roll %03d again?
+ロール%03dをもう一度現像しますか?
+
+New prints of its %d frame, as set now, dated · %s · %s
+%dコマを今の設定で新しくプリント、日付入り · %s · %s
+
+New prints of its %d frames, as set now, dated · %s · %s
+%dコマを今の設定で新しくプリント、日付入り · %s · %s
+
+New prints of its %d frame, as set now · %s · %s
+%dコマを今の設定で新しくプリント · %s · %s
+
+New prints of its %d frames, as set now · %s · %s
+%dコマを今の設定で新しくプリント · %s · %s
+
+Size: %s
+サイズ: %s
+
+Cancel
+キャンセル
+
+Rewind roll %03d?
+ロール%03dを巻き戻しますか?
+
+Finish roll %03d?
+ロール%03dを終了しますか?
+
+%d frame stays unexposed. It then waits here to be developed.
+%dコマが未露光のまま残ります。ロールはここで現像を待ちます。
+
+%d frames stay unexposed. It then waits here to be developed.
+%dコマが未露光のまま残ります。ロールはここで現像を待ちます。
+
+It then waits here to be developed.
+ロールはここで現像を待ちます。
+
+Rewind
+巻き戻し
+
+Finish
+終了
+
+the screen's 720 × 480
+画面と同じ 720 × 480
+
+a third of the sensor each way, zoom
+センサーの各辺1/3、ズーム可
+
+half the sensor each way, more zoom
+センサーの各辺1/2、さらにズーム
+
+The battery is low. Develop?
+バッテリー残量が少なめです。現像しますか?
+
+Continuous AF is on: the lens may hunt. Turn it off or set the lens to MF.
+コンティニュアスAFが「する」です。レンズが迷うので「しない」かMFに。
+
+Develop %d roll?
+%d本を現像しますか?
+
+Develop %d rolls?
+%d本を現像しますか?
+
+%d frame · %s: %s · %s
+%dコマ · %s: %s · %s
+
+%d frames · %s: %s · %s
+%dコマ · %s: %s · %s
+
+Develop
+現像
+
+Delete its prints?
+プリントを削除しますか?
+
+Delete roll %03d?
+ロール%03dを削除しますか?
+
+Delete all of roll %03d?
+ロール%03dをすべて削除しますか?
+
+Its %d frame, prints and log. They can't come back.
+%dコマ、プリント、ログ。元に戻せません。
+
+Its %d frames, prints and log. They can't come back.
+%dコマ、プリント、ログ。元に戻せません。
+
+Prints only keeps the RAW files and the log.
+プリントのみ: RAWファイルとログは残ります。
+
+Its JPEGs in DCIM go too.
+DCIMのJPEGも消えます。
+
+Prints only
+プリントのみ
+
+Whole roll
+ロール全体
+
+Keep
+残す
+
+Not enough memory for the darkroom.
+暗室に使うメモリーが足りません。
+
+Shot rolls appear here once they are rewound.
+撮り終えたロールは、巻き戻すとここに並びます。
+
+Shot rolls appear here once they are finished.
+撮り終えたロールは、終了するとここに並びます。
+
+%s has left the shelf — the RAWs are still on the card
+%sは棚にありません — RAWはカードに残っています
+
+%s was shot as JPEG — set Image quality to RAW
+%sはJPEGで撮影 — 画質をRAWにしてください
+
+%d frames were shot as JPEG — set Image quality to RAW
+%dコマがJPEGで撮影 — 画質をRAWにしてください
+
+%s isn't on the card — was it deleted?
+%sがカードにありません — 削除しましたか?
+
+No RAW file — shoot with Image quality RAW
+RAWファイルなし — 画質RAWで撮影してください
+
+Not enough memory
+メモリーが足りません
+
+Frame %d: %s
+コマ%d: %s
+
+Not enough memory to develop
+現像に使うメモリーが足りません
+
+Not enough memory for medium prints: small
+中サイズのメモリーが足りません: 小
+
+Not enough memory for large prints: medium
+大サイズのメモリーが足りません: 中
+
+Not enough memory for large prints: small
+大サイズのメモリーが足りません: 小
+
+Mixing the chemistry
+薬品を調合中
+
+Exposing the paper
+印画紙に露光中
+
+Developer
+現像液
+
+Fixer · wash
+定着 · 水洗
+
+Enlarging
+引き伸ばし
+
+%d to go · %s
+残り%d · %s
+
+DONE
+完了
+
+%d roll
+%d本
+
+%d rolls
+%d本
+
+%d print
+プリント%d枚
+
+%d prints
+プリント%d枚
+
+%d frame could not be developed
+%dコマを現像できませんでした
+
+%d frames could not be developed
+%dコマを現像できませんでした
+
+ROLL %03d
+ロール%03d
+
+Frame %d of %d
+コマ %d/%d
+
+SMALL
+小
+
+MEDIUM
+中
+
+LARGE
+大
+
+See the prints
+プリントを見る
+
+Stop
+中止
+
+Any button: screen back
+いずれかのボタン: 画面を戻す
+
+Dim the screen
+画面を暗くする
+
+Keep the camera on
+カメラの電源を入れたまま
+
+Stop developing?
+現像を中止しますか?
+
+The prints made so far are kept; the rest wait in the darkroom.
+できたプリントは残ります。残りは暗室で待ちます。
+
+Keep going
+続ける
+
+PRINTS
+プリント
+
+No prints yet
+プリントはまだありません
+
+Develop a roll in the darkroom and its prints show here.
+暗室でロールを現像すると、ここにプリントが並びます。
+
+DEVELOPED SMALL: NO ZOOM
+小で現像: ズーム不可
+
+Frame %d was not developed
+コマ%dは現像されていません
+
+No contact sheet
+コンタクトシートなし
+
+Develop the roll again to make it
+作るにはロールをもう一度現像してください
+
+%s was shot as JPEG: set Image quality to RAW
+%sはJPEGで撮影: 画質をRAWにしてください
+
+%s isn't on the card
+%sがカードにありません
+
+No RAW file was logged for it
+RAWファイルの記録がありません
+
+%s · frame %d of %d
+%s · コマ %d / %d
+
+SET SHEET   %s HIDE
+SET シート   %s 隠す
+
+ARROWS MOVE   SET OUT
+十字キー 移動   SET 戻る
+
+SET OPEN   WHEEL ROLLS
+SET 開く   ダイヤル ロール
+
+WHEEL ZOOM   SET SHEET
+ダイヤル ズーム   SET シート
+
+can't read the file
+ファイルを読めません
+
+not a CR2 file
+CR2ファイルではありません
+
+no RAW in this file
+このファイルにRAWがありません
+
+can't read the RAW
+RAWを読めません
+
+sRAW / mRAW: shoot full RAW
+sRAW / mRAW: 通常のRAWで撮影してください
+
+can't open the RAW file
+RAWファイルを開けません
+
+no colour table for this film on the card
+このフィルムの色テーブルがカードにありません
+
+can't write the print
+プリントを書き込めません
+
+Soft warm skin, gentle highlights
+柔らかく暖かな肌、穏やかなハイライト
+
+Tungsten cine film, night goes blue
+タングステン用シネ、夜は青く
+
+Punchy colour, ultra fine grain
+鮮烈な色、超微粒子
+
+Golden hour, all day long
+一日中ゴールデンアワー
+
+Green shadows, everyday snaps
+緑がかった影、日常スナップ
+
+Vivid slide film, hard contrast
+鮮やかなリバーサル、硬調
+
+Classic B&W, forgiving latitude
+定番モノクロ、広いラチチュード
+
+Gritty contrast, street classic
+ざらりと高コントラスト、ストリートの定番
+
+COLOUR
+カラー
+
+SLIDE
+リバーサル
+
+B&W
+モノクロ
+
+CINE
+シネ
+
+This camera's M·FILM has no darkroom of its own,
+このカメラのM·FILMには暗室がありません。
+
+to leave the camera the memory it needs.
+カメラに必要なメモリーを残すためです。
+
+Your rolls are on the card, every frame in RAW:
+ロールはカードに全コマRAWで入っています。
+
+develop them with Darkrooms on a computer.
+パソコンのDarkroomsで現像してください。
+
+No film
+フィルムなし
+
+Load a roll to start shooting
+ロールを装填して撮影開始
+
+%d shot · %d left
+%dコマ撮影 · 残り%d
+
+End of roll · rewind to load
+ロール終了 · 巻き戻して装填
+
+End of roll · ready to develop
+ロール終了 · 現像できます
+
+HOME
+ホーム
+
+Select
+選択
+
+Open
+開く
+
+Settings
+設定
+
+Camera
+カメラ
+
+Classic
+クラシック
+
+Minimal
+ミニマル
+
+Rangefinder
+レンジファインダー
+
+Clean
+クリーン
+
+Off
+オフ
+
+Load film
+フィルムを装填
+
+Choose a stock and start shooting
+フィルムを選んで撮影開始
+
+%s · %d of %d
+%s · %d / %d
+
+%d left · the last frames · rewind the roll
+残り%d · 最後のコマ · 巻き戻し
+
+%d left · the last frames · finish the roll
+残り%d · 最後のコマ · ロール終了
+
+Rewind roll %03d
+ロール%03dを巻き戻す
+
+Develop roll %03d
+ロール%03dを現像
+
+%s · all %d frames shot
+%s · %dコマすべて撮影
+
+Load a new film
+新しいフィルムを装填
+
+Change film
+フィルム交換
+
+This roll waits in the darkroom
+このロールは暗室で待っています
+
+Rewinds this roll first
+先にこのロールを巻き戻します
+
+Finishes this roll first
+先にこのロールを終了します
+
+Develop your rolls · your prints
+ロールを現像 · プリント
+
+%s viewfinder · %s prints · %s
+%s · プリント%s · %s
+
+Realistic
+リアル
+
+Basic
+ベーシック
+
+Dial in Av
+Avでダイヤル
+
+Up / Down
+上 / 下
+
+Menu only
+メニューのみ
+
+When no film
+フィルムがないとき
+
+Always
+常に
+
+Free
+自由
+
+Locked
+ロック
+
+Auto
+オート
+
+Normal
+標準
+
+Upside down
+上下逆さ
+
+Mirrored
+ミラー
+
+Viewfinder
+ファインダー
+
+What shows over LiveView while you shoot.
+撮影中にライブビューに重ねて表示するもの。
+
+Exposure simulation
+露出シミュレーション
+
+On: LiveView shows the exposure you'll get. Off: bright, to focus a manual lens.
+オン: 写る明るさで表示。オフ: 明るく表示、MFでピント合わせ用。
+
+Print size
+プリントサイズ
+
+How big the darkroom develops. Bigger prints zoom in further and take longer.
+暗室で現像するサイズ。大きいほど拡大でき、時間がかかります。
+
+Date stamp
+日付写し込み
+
+The day it was shot in the corner of each print, like a compact's data back.
+撮影日を各プリントの隅に。コンパクトカメラのデート機能のように。
+
+Film mode
+フィルムモード
+
+Basic: a finished roll goes straight to the darkroom. Realistic: rewind it first.
+ベーシック: 撮り終えたロールはすぐ暗室へ。リアル: 先に巻き戻し。
+
+Film ISO
+フィルムISO
+
+Locked: the ISO stays at the film's while a roll is in. Free: turn it as you like.
+ロック: ロール装填中はISOがフィルムのまま。自由: 自由に変更。
+
+Flash
+フラッシュ
+
+On: a flash that is raised, or on the hot shoe, fires. Off: it never does.
+オン: 上げたフラッシュやホットシューのフラッシュが発光。オフ: 発光しません。
+
+Manual lens
+マニュアルレンズ
+
+The aperture of an adapted lens, which the camera can't read.
+カメラが読めない、アダプター経由のレンズの絞り。
+
+Advanced
+詳細設定
+
+LEDs, wind lever, start up, screen colour, the debug log.
+LED、巻き上げレバー、起動、画面の色、デバッグログ。
+
+Canon menu
+Canonメニュー
+
+Leave and open the camera's own menu (format card, RAW...).
+終了してカメラのメニューを開きます (カード初期化、RAW...)。
+
+About
+アプリ情報
+
+M·FILM by HNGSeries · Barlow typeface by Jeremy Tribby (SIL OFL)
+M·FILM by HNGSeries · Barlow書体 by Jeremy Tribby (SIL OFL)
+
+Support M·FILM
+M·FILMを応援
+
+Scan the code with your phone to buy the developer a coffee.
+スマホでコードを読み取ると、開発者にコーヒーを贈れます。
+
+Language
+言語
+
+Auto: the language of the camera's own menu, where M·FILM has it.
+オート: カメラのメニューの言語 (M·FILMにあれば)。
+
+Lens
+レンズ
+
+Adapted manual lenses report no aperture: set it here.
+アダプター経由のMFレンズは絞りを伝えません: ここで設定。
+
+Aperture
+絞り
+
+The f-stop on the lens ring. Shown in the HUD, logged for the lab.
+レンズの絞りリングの値。HUDに表示し、ラボ用に記録します。
+
+Widest aperture
+開放絞り
+
+Your manual lens' widest f-stop: the ring stops there.
+お使いのMFレンズの開放F値: リングはそこで止まります。
+
+Aperture control
+絞りの操作
+
+How to turn the aperture ring in LiveView.
+ライブビューで絞りリングを回す方法。
+
+LEDs on half-press
+半押しでLED
+
+Like a real SLR: the readout lights while metering, and when you turn a dial.
+本物の一眼レフのように、測光中とダイヤル操作時に表示が光ります。
+
+Focusing screen
+フォーカシングスクリーン
+
+A split-image circle, or the rangefinder's patch (decoration only).
+スプリットイメージ、またはレンジファインダーの二重像 (飾りのみ)。
+
+Wind lever
+巻き上げレバー
+
+After each frame the viewfinder asks for SET, to wind on.
+1コマごとにファインダーがSETで巻き上げを求めます。
+
+Battery in the viewfinder
+ファインダーにバッテリー
+
+A small battery beside the readout.
+表示の横に小さなバッテリー。
+
+Start screen
+起動画面
+
+The film shelf when the camera turns on.
+電源を入れたときのフィルム棚。
+
+Boot animation
+起動アニメーション
+
+The aperture opening on the name at power on.
+起動時に名前の上で開く絞り。
+
+Page fade
+ページのフェード
+
+A short fade between the shelf, the darkroom and the prints. Off: they change at once.
+棚、暗室、プリントの間の短いフェード。オフ: すぐ切り替え。
+
+Hide Canon's graphics
+Canonの表示を隠す
+
+Canon's exposure scale and icons stay off the viewfinder. Its focus frame goes too.
+Canonの露出スケールとアイコンを消します。AFフレームも。
+
+Screen colour
+画面の色
+
+Match these colours to what you see around you.
+周りに見えるものに合わせて色を調整します。
+
+Screen orientation
+画面の向き
+
+Auto follows the hinge. Set one if the screen shows the wrong way round.
+オートはヒンジに従います。逆さに映るときは設定。
+
+PLAY shows prints only
+PLAYはプリントのみ
+
+Canon's playback would show frames the darkroom hasn't developed.
+Canonの再生では暗室が未現像のコマも見えてしまいます。
+
+Re-apply film settings
+フィルム設定を再適用
+
+After changing picture style, white balance or ISO by hand.
+ピクチャースタイル、WB、ISOを手動で変えた後に。
+
+Debug log
+デバッグログ
+
+Writes ML/FILMROLL.LOG for troubleshooting.
+トラブル対応用にML/FILMROLL.LOGを書き出します。
+
+Conversion
+変換
+
+How colours are sent to the screen. Canon's way suits the EOS M.
+色の画面への送り方。Canonのやり方がEOS Mに合います。
+
+Colour
+色
+
+Less or more saturated.
+彩度を下げる / 上げる。
+
+Warmth
+色温度
+
+Towards blue or towards amber, white included.
+青寄り / アンバー寄り、白も含めて。
+
+Brightness
+明るさ
+
+Deeper or lighter mid tones; black and white stay.
+中間調を暗く / 明るく。黒と白はそのまま。
+
+Reset
+リセット
+
+Back to the colours as designed.
+元の色に戻します。
+
+The viewfinder, the prints, the film mode
+ファインダー、プリント、フィルムモード
+
+Aperture for adapted lenses
+アダプターレンズの絞り
+
+The details, and what you set once
+細かい設定と、一度決める設定
+
+Live: the whole film OS changes as you go
+ライブ: 全体がすぐ変わります
+
+SETTINGS
+設定
+
+Change
+変更
+
+Toggle
+切り替え
+
+Adjust
+調整
+
+Screen colour as designed
+画面の色は設計どおり
+
+Film settings go in when you return to the camera
+フィルム設定はカメラに戻ると反映
+
+No film loaded
+フィルム未装填
+
+An SLR finder: LEDs and a needle
+一眼レフ: LEDとメーター針
+
+A small readout in the corner
+隅に小さな表示
+
+Bright frame lines and a needle
+ブライトフレームと針
+
+The count after a shot, no more
+撮影後にカウンターだけ
+
+Canon's own screen only
+Canonの画面のみ
+
+LiveView bright, to focus by
+明るいライブビュー、MF用
+
+Nothing over the picture
+画面に何も重ねない
+
+LEDs light on half-press
+半押しでLED点灯
+
+LEDs always lit
+LED常時点灯
+
+LIVEVIEW PREVIEW
+ライブビュー プレビュー
+
+720 × 480, the screen's
+画面と同じ 720 × 480
+
+A third of the sensor each way
+センサーの各辺1/3
+
+Half the sensor each way
+センサーの各辺1/2
+
+The quickest. No zoom.
+最速。ズームなし。
+
+About 2 MP from 18. Zooms in.
+18MPから約2MP。ズーム可。
+
+About 4.5 MP from 18. Slowest.
+18MPから約4.5MP。最も遅い。
+
+PRINT SIZE
+プリントサイズ
+
+The day, on every print
+全プリントに撮影日
+
+No date on the prints
+プリントに日付なし
+
+DATE STAMP
+日付写し込み
+
+Rewind the roll, as on a film
+フィルムカメラのように
+
+Shoot the roll, develop it.
+撮り切って、現像。
+
+camera, before it is developed.
+巻き戻してから現像。
+
+Nothing to rewind.
+巻き戻しなし。
+
+FILM MODE
+フィルムモード
+
+LOCKED
+ロック
+
+FREE
+自由
+
+A film has one speed: turn
+フィルムの感度は一つ:
+
+Loading a roll sets the film's ISO;
+装填でフィルムのISOに。
+
+the dial and it comes back.
+ダイヤルを回しても戻ります。
+
+the dial changes it after that.
+その後はダイヤルで変更。
+
+FILM ISO
+フィルムISO
+
+WIDEST THE LENS OPENS
+レンズの開放絞り
+
+SET ON THE RING
+リングで設定
+
+APERTURE
+絞り
+
+TEST CHART
+テストチャート
+
+Thank you
+ありがとう
+
+for shooting film with M·FILM
+M·FILMで撮影してくれて
+
+SUPPORT
+サポート
+
+ABOUT
+アプリ情報
+
+Film OS for the %s
+%s用フィルムOS
+
+VERSION %s · %s
+バージョン %s · %s
+
+Manual
+マニュアル
+
+Scan the code
+コードを読み取る
+
+ROLL
+ロール
+
+FRAMES
+コマ
+
+NO ROLL
+ロールなし
+
+The camera is empty
+カメラは空です
+
+Load a roll from the film shelf.
+フィルム棚からロールを装填してください。
+
+%s · ISO %d · %d exposures
+%s · ISO %d · %d枚撮り
+
+Loaded %s
+装填 %s
+
+LAST FRAMES
+最後のコマ
+
+Nothing shot yet — the roll is fresh.
+まだ撮影していません — 新しいロールです。
+
+Rewinding…
+巻き戻し中…
+
+%d frames stay unexposed. Develop it now, or load a new roll first.
+%dコマが未露光のまま残ります。今すぐ現像するか、先に新しいロールを装填。
+
+Roll %03d is finished
+ロール%03dは撮り終えました
+
+Rewind it, then develop it now or load a new roll first.
+巻き戻して、今すぐ現像するか、先に新しいロールを装填。
+
+Develop it now, or load a new roll first.
+今すぐ現像するか、先に新しいロールを装填。
+
+Develop now
+今すぐ現像
+
+New roll
+新しいロール
+
+Not now
+あとで
+
+No sample for this film
+このフィルムの作例はありません
+
+SAMPLE
+作例
+
+SET LOAD   PLAY BACK
+SET 装填   PLAY 戻る
+
+Favorites are full (%d): unstar one first
+お気に入りがいっぱい (%d): 先に1つ外してください
+
+%s starred (%d of %d)
+%sをお気に入りに追加 (%d/%d)
+
+%s unstarred
+%sをお気に入りから外しました
+
+FILM
+フィルム
+
+PROCESS
+現像方式
+
+EXP
+枚数
+
+FAVORITES
+お気に入り
+
+RECENT
+最近
+
+Film
+フィルム
+
+Shelf
+棚
+
+Exposures
+枚数
+
+Rewind & load
+巻き戻して装填
+
+Finish & load
+終了して装填
+
+Load
+装填
+
+Star
+星
+
+Sample
+作例
+
+%d of %d frames on %s are still unexposed. They will be lost.
+%d / %dコマ (%s) が未露光です。失われます。
+
+Rewind and load
+巻き戻して装填
+
+Finish and load
+終了して装填
+
+Keep shooting
+撮影を続ける
+
+Loaded
+装填済み
+
+%s  ·  %d exposures
+%s  ·  %d枚撮り
+
+%s  END OF ROLL
+%s  ロール終了
+
+HOLD
+長押し
+
+M-Film's own cine look, cool shadows
+M-Film独自のシネルック、クールな影
+
+Fine grain, natural skin tones
+微粒子、自然な肌色
+
+Low light portraits, warm grain
+暗所ポートレート、暖かな粒子
+
+Natural colour, soft contrast
+自然な色、軟調
+
+Vivid colour for portraits
+ポートレート向けの鮮やかな色
+
+Neutral skin, quiet colour
+ニュートラルな肌、落ち着いた色
+
+More colour, same skin tones
+色は濃く、肌色はそのまま
+
+Ultra colour, punchy everyday
+超高彩度、日常を鮮烈に
+
+Bright consumer colour
+明るい一般向けカラー
+
+Everyday colour, more speed
+日常カラー、高感度
+
+Crisp colour, cool and clean
+くっきりした色、クールでクリーン
+
+Airy pastels, fourth colour layer
+軽やかなパステル、第4の感色層
+
+Night portraits, soft palette
+夜のポートレート、柔らかな色調
+
+Natural colour, fine grain
+自然な色、微粒子
+
+Clean daylight colour
+クリーンなデイライトカラー
+
+Fuji greens, everyday snaps
+Fujiの緑、日常スナップ
+
+Indoor speed, Fuji colour
+室内向け感度、Fujiの色
+
+Night snaps, bold grain
+夜スナップ、力強い粒子
+
+Fast all-rounder, cool shadows
+高感度の万能型、クールな影
+
+Warm reds, holiday colour
+暖かな赤、休日の色
+
+Saturated, punchy Agfa colour
+高彩度で鮮烈なAgfaカラー
+
+Shot through the back: red-orange
+裏面から露光: 赤橙色
+
+Rich colour, softer than the 50
+豊かな色、50より柔らか
+
+Neutral slide, balanced colour
+ニュートラルなリバーサル、バランスの良い色
+
+Fast slide, clean colour
+高感度リバーサル、クリーンな色
+
+Fast slide, finer grain
+高感度リバーサル、より微粒子
+
+Soft slide film for skin
+肌向けの軟調リバーサル
+
+Bright consumer slide
+明るい一般向けリバーサル
+
+Legendary fine grain, deep reds
+伝説の微粒子、深い赤
+
+Magazine colour of the 70s
+70年代の雑誌の色
+
+Faster Kodachrome, warm grain
+高感度Kodachrome、暖かな粒子
+
+Warm, gentle Ektachrome
+暖かく穏やかなEktachrome
+
+Very saturated Ektachrome
+非常に高彩度なEktachrome
+
+Everyday Kodak slide
+日常使いのKodakリバーサル
+
+Fast Kodak slide, more grain
+高感度Kodakリバーサル、粒子多め
+
+Extra saturated Kodak slide
+特に高彩度なKodakリバーサル
+
+Cool, crisp Agfa slide
+クールで鮮明なAgfaリバーサル
+
+Slide in C-41: wild contrast
+リバーサルをC-41現像: 激しいコントラスト
+
+Cross-processed, yellow highlights
+クロス現像、黄色いハイライト
+
+Cross-process blues and yellows
+クロス現像の青と黄
+
+Ultra fine grain, smooth tones
+超微粒子、滑らかな階調
+
+Sharp, modern B&W
+シャープで現代的なモノクロ
+
+Push-ready, grainy nights
+増感向き、粒子の粗い夜
+
+Chromogenic B&W, smooth grain
+発色現像モノクロ、滑らかな粒子
+
+Infrared impression, white leaves
+赤外風、白い葉
+
+Fine, sharp modern B&W
+微粒子でシャープな現代モノクロ
+
+Smooth grain at 400
+400で滑らかな粒子
+
+Pushes into the dark
+闇まで増感
+
+Classic medium speed B&W
+定番の中感度モノクロ
+
+Slow, super fine grain
+低感度、超微粒子
+
+Fast classic Ilford
+高感度の定番Ilford
+
+C-41 B&W, smooth tones
+C-41モノクロ、滑らかな階調
+
+Fine grain, deep blacks
+微粒子、深い黒
+
+Fast and contrasty B&W
+高感度で硬調なモノクロ
+
+Very fine, slow Agfa B&W
+超微粒子の低感度Agfaモノクロ
+
+Classic Agfa B&W
+定番Agfaモノクロ
+
+Extended red, dark skies
+赤感度拡張、暗い空
+
+Soft tonal B&W
+軟調なモノクロ
+
+Orthochromatic: reds go dark
+オルソ: 赤は暗く
+
+Infrared impression, bright leaves
+赤外風、明るい葉
+
+Portra 800 shot at 1600, pushed a stop
+Portra 800を1600で撮影、1段増感
+
+Portra 800 at 3200, pushed two stops
+Portra 800を3200で、2段増感
+
+Warm everyday Kodak, bright colour
+暖かな日常Kodak、明るい色
+
+Fuji's cheap and cheerful daylight film
+Fujiの手頃で楽しいデイライトフィルム
+
+Fuji all-rounder, cool greens
+Fujiの万能型、クールな緑
+
+Clean modern slide, neutral colour
+クリーンな現代リバーサル、ニュートラルな色
+
+Cine daylight, finest grain
+シネ用デイライト、最高の微粒子
+
+Cine tungsten, night goes blue
+シネ用タングステン、夜は青く
+
+Cine daylight, soft movie colour
+シネ用デイライト、柔らかな映画の色
+
+Cine night film, tungsten blue
+シネ用夜フィルム、タングステンの青
+
+Kodak's new cine daylight stock
+Kodakの新しいシネ用デイライト

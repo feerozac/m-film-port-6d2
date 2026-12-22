@@ -1,0 +1,14 @@
+# Settings > Flash, where Magic Lantern can set Canon's Flash firing (the simulator: FOS_FLASH=1, it is on):
+# under Film ISO; SET turns it off, and on again (cardtest reads the "flash firing" lines)
+roll 1 14 36
+open home
+500 info
+1500 down
+1700 down
+1900 down
+2100 down
+2300 down
+2500 down
+3300 set
+4300 set
+5600 end

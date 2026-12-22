@@ -1,0 +1,1983 @@
+From 13afb7497f65a3b242d8af9cf2da6dcd94f55df6 Mon Sep 17 00:00:00 2001
+From: Fizan <fizan@localhost>
+Date: Mon, 7 Dec 2026 17:30:46 +0400
+Subject: [PATCH] Add 1200D.102 initial support
+
+---
+ installer/1200D.102/Makefile                  |   2 +
+ platform/1200D.102/ML-SETUP.FIR               | Bin 0 -> 33628 bytes
+ platform/1200D.102/Makefile                   |  24 ++
+ platform/1200D.102/cfn.c                      |  18 +
+ platform/1200D.102/consts.h                   | 283 ++++++++++++++++
+ platform/1200D.102/features.h                 |  23 ++
+ platform/1200D.102/fps-engio_per_cam.c        |  17 +
+ platform/1200D.102/fps-engio_per_cam.h        |  12 +
+ platform/1200D.102/gui.h                      |  65 ++++
+ platform/1200D.102/include/platform/mvr.h     | 138 ++++++++
+ .../1200D.102/include/platform/state-object.h |  10 +
+ platform/1200D.102/internals.h                | 142 ++++++++
+ platform/1200D.102/modules.hidden             |   0
+ platform/1200D.102/modules.included           |  14 +
+ platform/1200D.102/stubs.S                    | 307 ++++++++++++++++++
+ platform/Makefile                             |   1 +
+ src/edmac-memcpy.c                            |   2 +-
+ src/fps-engio.c                               |  12 +-
+ src/fw-signature.h                            |   1 +
+ src/raw.c                                     |  25 +-
+ src/state-object.c                            |   2 +-
+ 21 files changed, 1093 insertions(+), 5 deletions(-)
+ create mode 100644 installer/1200D.102/Makefile
+ create mode 100644 platform/1200D.102/ML-SETUP.FIR
+ create mode 100644 platform/1200D.102/Makefile
+ create mode 100644 platform/1200D.102/cfn.c
+ create mode 100644 platform/1200D.102/consts.h
+ create mode 100644 platform/1200D.102/features.h
+ create mode 100644 platform/1200D.102/fps-engio_per_cam.c
+ create mode 100644 platform/1200D.102/fps-engio_per_cam.h
+ create mode 100644 platform/1200D.102/gui.h
+ create mode 100644 platform/1200D.102/include/platform/mvr.h
+ create mode 100644 platform/1200D.102/include/platform/state-object.h
+ create mode 100644 platform/1200D.102/internals.h
+ create mode 100644 platform/1200D.102/modules.hidden
+ create mode 100644 platform/1200D.102/modules.included
+ create mode 100644 platform/1200D.102/stubs.S
+
+diff --git a/installer/1200D.102/Makefile b/installer/1200D.102/Makefile
+new file mode 100644
+index 000000000..e035b4b23
+--- /dev/null
++++ b/installer/1200D.102/Makefile
+@@ -0,0 +1,2 @@
++MODEL=1200D
++include ../Makefile.installer
+diff --git a/platform/1200D.102/ML-SETUP.FIR b/platform/1200D.102/ML-SETUP.FIR
+new file mode 100644
+index 0000000000000000000000000000000000000000..e13983fd2eb78613f324c27e436e7a35597c77a7
+GIT binary patch
+literal 33628
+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
+
+literal 0
+HcmV?d00001
+
+diff --git a/platform/1200D.102/Makefile b/platform/1200D.102/Makefile
+new file mode 100644
+index 000000000..27d80fe69
+--- /dev/null
++++ b/platform/1200D.102/Makefile
+@@ -0,0 +1,24 @@
++MODEL = 1200D
++FW_VERSION = 102
++
++TOP_DIR = ../..
++
++AUTOEXEC_BASE = 0x800000
++FIR_BASE = 0x800120
++
++ML_SRC_SMALL_FONTS = y
++CONFIG_LVAPP_HACK_RELOC = y
++
++ML_MODULES_SYM_NAME = t5_$(FW_VERSION).sym
++
++MAIN_FIRMWARE_ADDR = 0xFF0C0000
++PLATFORM_ARCH = armv5te
++
++# DryOS memory map
++RESTARTSTART = 0x00C80100
++ML_BOOT_OBJ = boot-d45-am.o
++
++FIRMWARE_ID_1200D = 0x80000327
++
++include ../Makefile
++.DEFAULT_GOAL := $(BUILD_DIR)/cam_complete
+diff --git a/platform/1200D.102/cfn.c b/platform/1200D.102/cfn.c
+new file mode 100644
+index 000000000..b732917f3
+--- /dev/null
++++ b/platform/1200D.102/cfn.c
+@@ -0,0 +1,18 @@
++#include <dryos.h>
++#include <property.h>
++#include <cfn-generic.h>
++
++// look on camera menu or review sites to get custom function numbers
++
++int get_htp() { return GetCFnData(0, 5); }
++void set_htp(int value) { SetCFnData(0, 5, value); }
++
++// No MLU on the 1200D :(
++int get_mlu() { return 0; }
++void set_mlu(int value) { return; }
++
++/* unsure - from https://www.manualslib.com/manual/1147171/Canon-Eos-1200d.html?page=257 */
++int cfn_get_af_button_assignment() { return GetCFnData(0, 8); }
++void cfn_set_af_button(int value) { SetCFnData(0, 8, value); }
++
++GENERIC_GET_ALO
+diff --git a/platform/1200D.102/consts.h b/platform/1200D.102/consts.h
+new file mode 100644
+index 000000000..be76e250a
+--- /dev/null
++++ b/platform/1200D.102/consts.h
+@@ -0,0 +1,283 @@
++/*
++ *  1200D 1.0.2 consts
++ */
++
++#define CANON_SHUTTER_RATING 100000
++
++#define MVR_992_STRUCT (*(void**)0x1E2C) // alex
++
++// Copy from 600d
++
++// these were found in ROM, but not tested yet
++
++#define div_maybe(a,b) ((a)/(b))
++
++// see mvrGetBufferUsage, which is not really safe to call => err70
++// macros copied from arm-console
++#define MVR_BUFFER_USAGE_FRAME ABS(div_maybe(-100*MEM(356 + MVR_992_STRUCT) - 100*MEM(364 + MVR_992_STRUCT) - 100*MEM(952 + MVR_992_STRUCT) - 100*MEM(960 + MVR_992_STRUCT) + 100*MEM(360 + MVR_992_STRUCT) + 100*MEM(368 + MVR_992_STRUCT), -MEM(356 + MVR_992_STRUCT) - MEM(364 + MVR_992_STRUCT) + MEM(360 + MVR_992_STRUCT) + MEM(368 + MVR_992_STRUCT)))
++#define MVR_BUFFER_USAGE_SOUND div_maybe(-100*MEM(544 + MVR_992_STRUCT) + 100*MEM(532 + MVR_992_STRUCT), 0xa)
++#define MVR_BUFFER_USAGE MAX(MVR_BUFFER_USAGE_FRAME, MVR_BUFFER_USAGE_SOUND)
++
++#define MVR_FRAME_NUMBER (*(int*)(332 + MVR_992_STRUCT))
++#define MVR_BYTES_WRITTEN (*(uint32_t*)(296 + MVR_992_STRUCT))
++
++#define MOV_RES_AND_FPS_COMBINATIONS 9 // Really, Canon?
++#define MOV_OPT_NUM_PARAMS 2
++#define MOV_GOP_OPT_NUM_PARAMS 5
++#define MOV_OPT_STEP 5
++#define MOV_GOP_OPT_STEP 5
++
++//#define HOTPLUG_VIDEO_OUT_PROP_DELIVER_ADDR 0x1a8c // this prop_deliver performs the action for Video Connect and Video Disconnect
++//#define HOTPLUG_VIDEO_OUT_STATUS_ADDR 0x1ac4 // passed as 2nd arg to prop_deliver; 1 = display connected, 0 = not, other values disable this event (trick)
++
++// 720x480, changes when external monitor is connected
++
++// Below this line, all constant are from 550D/T2i 1.0.9 and not yet confirmed for 600D/T3i 1.0.1 !!!
++
++
++
++
++// guess
++
++
++
++#define BGMT_FLASH_MOVIE (event->type == 0 && event->param == 0x61 && is_movie_mode() && event->arg == 9)
++#define BGMT_PRESS_FLASH_MOVIE (BGMT_FLASH_MOVIE && (*(int*)(event->obj) & 0x4000000))
++#define BGMT_UNPRESS_FLASH_MOVIE (BGMT_FLASH_MOVIE && (*(int*)(event->obj) & 0x4000000) == 0)
++
++
++
++#define COLOR_FG_NONLV 80
++
++
++//#define AE_VALUE (*(int8_t*)0x7E14)
++
++// these are wrong (just for compiling)
++#define BGMT_PRESS_ZOOM_OUT 0x10
++#define BGMT_UNPRESS_ZOOM_OUT 0x11
++
++#define BGMT_PRESS_ZOOM_IN 0xe
++#define BGMT_UNPRESS_ZOOM_IN 0xf
++
++#define NUM_PICSTYLES 10
++
++
++#define FLASH_MAX_EV 3
++#define FLASH_MIN_EV -5
++#define FASTEST_SHUTTER_SPEED_RAW 152
++#define MAX_AE_EV 5
++
++
++#define IMGPLAY_ZOOM_LEVEL_ADDR (0x7CE8) // a1ex
++#define IMGPLAY_ZOOM_LEVEL_MAX 14
++// End of Copy from 600d
++
++
++#define CARD_LED_ADDRESS 0xC0220134 // a1ex
++#define LEDON 0x46
++#define LEDOFF 0x44
++
++// RESTARTSTART 0x82900
++#define HIJACK_INSTR_BL_CSTART 0xFF0C019C // a1ex
++#define HIJACK_INSTR_BSS_END 0xFF0C10D0 //BSS_END is 0x82884
++#define HIJACK_FIXBR_BZERO32 0xFF0C1038
++#define HIJACK_FIXBR_CREATE_ITASK 0xFF0C10C0
++#define HIJACK_INSTR_MY_ITASK 0xFF0C10DC
++#define HIJACK_TASK_ADDR 0x1a2c // a1ex
++
++// Used in boot-hack.c with CONFIG_ALLOCATE_MEMORY_POOL
++#define ROM_ITASK_START 0xFF0C9648
++#define ROM_ITASK_END  0xFF0C9820 // mk11174
++#define ROM_CREATETASK_MAIN_START 0xFF0C2410
++#define ROM_CREATETASK_MAIN_END 0xFF0C26F4
++#define ROM_ALLOCMEM_END 0xFF0C2430
++#define ROM_ALLOCMEM_INIT 0xFF0C2438
++#define ROM_B_CREATETASK_MAIN 0xFF0C96BC
++
++#define ARMLIB_OVERFLOWING_BUFFER 0x16080 // in AJ_armlib_setup_related3
++
++#define DRYOS_ASSERT_HANDLER 0x1A18 // dec TH_assert or assert_0
++
++// Found by Alex using Heavendew dump
++#define YUV422_LV_BUFFER_1 0x40d07800
++#define YUV422_LV_BUFFER_2 0x4c233800
++#define YUV422_LV_BUFFER_3 0x4f11d800
++
++#define YUV422_HD_BUFFER_1 0x468cb600
++#define YUV422_HD_BUFFER_2 0x47465c00
++// maybe there are more
++
++// PLACEHOLDER UNTIL WE GET THE REAL VALUES
++#define YUV422_LV_BUFFER_DISPLAY_ADDR (*(uint32_t*)(0x2068+0xAC))
++#define YUV422_HD_BUFFER_DMA_ADDR (shamem_read(REG_EDMAC_WRITE_HD_ADDR))
++
++// From Alex
++#define FOCUS_CONFIRMATION (*(int*)0x3EA8) // a1ex
++#define HALFSHUTTER_PRESSED (*(int*)0x2A28) // used for Trap Focus and Magic Off.
++//~ #define AF_BUTTON_PRESSED_LV 0
++#define CURRENT_GUI_MODE (*(int*)0x35CC) // GUIMode_maybe in Indy's IDC
++#define LV_BOTTOM_BAR_DISPLAYED (((*(int8_t*)0x526C) == 0xF) ||((*(int8_t*)0xC164) != 0x17)) // dec CancelBottomInfoDispTimer
++#define ISO_ADJUSTMENT_ACTIVE ((*(int*)0x5278) == 0xF) // a1ex
++#define UNAVI_FEEDBACK_TIMER_ACTIVE (MEM(0xC160) != 0x17) // dec CancelUnaviFeedBackTimer
++
++
++// From CURRENT_GUI_MODE
++#define GUIMODE_WB 0x2b
++#define GUIMODE_FOCUS_MODE 9
++#define GUIMODE_DRIVE_MODE 8
++#define GUIMODE_PICTURE_STYLE 0x2a
++#define GUIMODE_PLAY 1
++#define GUIMODE_MENU 2
++#define GUIMODE_Q_UNAVI 0x23
++#define GUIMODE_FLASH_AE 0x28
++#define GUIMODE_PICQ 0x2d
++#define GUIMODE_MOVIE_ENSURE_A_LENS_IS_ATTACHED (CURRENT_GUI_MODE == 0x1e)
++#define GUIMODE_MOVIE_PRESS_LV_TO_RESUME (CURRENT_GUI_MODE == 0x1f)
++
++#define PLAY_MODE (gui_state == GUISTATE_PLAYMENU && CURRENT_GUI_MODE == GUIMODE_PLAY)
++#define MENU_MODE (gui_state == GUISTATE_PLAYMENU && CURRENT_GUI_MODE == GUIMODE_MENU)
++
++// for gui_main_task (1100d 105)
++#define GMT_NFUNCS 7
++#define GMT_FUNCTABLE 0xFF6295FC
++
++#define DIALOG_MnCardFormatBegin   (0x1218C+4) // ret_CreateDialogBox(...DlgMnCardFormatBegin_handler...) is stored there
++#define DIALOG_MnCardFormatExecute (0x15174+4) // similar
++#define FORMAT_BTN_NAME "[Q]"
++#define FORMAT_BTN BGMT_Q
++#define FORMAT_STR_LOC 11
++
++#define BULB_MIN_EXPOSURE 1000
++
++// http://magiclantern.wikia.com/wiki/Fonts
++#define BFNT_CHAR_CODES    0xFF9E9D2C
++#define BFNT_BITMAP_OFFSET 0xFF9ECAA4
++#define BFNT_BITMAP_DATA   0xFF9EF81C
++
++#define GUIMODE_SIGNATURE 0x4c414944 // just print it
++
++// from CFn
++#define AF_BTN_HALFSHUTTER 0
++#define AF_BTN_STAR 1
++
++#define BULB_EXPOSURE_CORRECTION 100 // min value for which bulb exif is OK [not tested]
++
++#define WINSYS_BMP_DIRTY_BIT_NEG MEM(0xA678+0x2C) // see http://magiclantern.wikia.com/wiki/VRAM/BMP
++
++// manual exposure overrides
++#define LVAE_STRUCT 0x83F8
++#define CONTROL_BV      (*(uint16_t*)(LVAE_STRUCT+0x1c)) // EP_SetControlBv
++#define CONTROL_BV_TV   (*(uint16_t*)(LVAE_STRUCT+0x1e)) // EP_SetControlParam
++#define CONTROL_BV_AV   (*(uint16_t*)(LVAE_STRUCT+0x20))
++#define CONTROL_BV_ISO  (*(uint16_t*)(LVAE_STRUCT+0x22))
++#define CONTROL_BV_ZERO (*(uint16_t*)(LVAE_STRUCT+0x24))
++#define LVAE_ISO_SPEED  (*(uint8_t* )(LVAE_STRUCT))      // offset 0x0; at 3 it changes iso very slowly
++#define LVAE_ISO_MIN    (*(uint8_t* )(LVAE_STRUCT+0x2a)) // string: ISOMin:%d
++#define LVAE_ISO_HIS    (*(uint8_t* )(LVAE_STRUCT+0x2c)) // no idea what this is
++#define LVAE_DISP_GAIN  (*(uint16_t*)(LVAE_STRUCT+0x26)) // lvae_setdispgain
++#define LVAE_MOV_M_CTRL (*(uint8_t* )(LVAE_STRUCT+0x78)) // lvae_setmoviemanualcontrol
++
++#define MIN_MSLEEP 10
++
++#define INFO_BTN_NAME "DISP"
++#define Q_BTN_NAME "[Q]"
++
++#define DISPLAY_STATEOBJ (*(struct state_object **)0x2104) // a1ex
++#define DISPLAY_IS_ON (DISPLAY_STATEOBJ->current_state != 0)
++
++#define VIDEO_PARAMETERS_SRC_3 0x72944 // a1ex
++#define FRAME_ISO (*(uint16_t*)(VIDEO_PARAMETERS_SRC_3+0x8))
++#define FRAME_SHUTTER (*(uint8_t*)(VIDEO_PARAMETERS_SRC_3+0xa))
++#define FRAME_BV (*(uint8_t*)(VIDEO_PARAMETERS_SRC_3+0xb))
++#define FRAME_SHUTTER_TIMER (*(uint16_t*)(VIDEO_PARAMETERS_SRC_3+0xC)) // not sure
++
++// see "Malloc Information"
++#define MALLOC_STRUCT 0x16B48
++#define MALLOC_FREE_MEMORY (MEM(MALLOC_STRUCT + 8) - MEM(MALLOC_STRUCT + 0x1C)) // "Total Size" - "Allocated Size"
++
++//~ #define ARROW_MODE_TOGGLE_KEY ""
++
++// In bindGUIEventFromGUICBR, look for "LV Set" => arg0 = 8
++// Next, in SetGUIRequestMode, look at what code calls NotifyGUIEvent(8, something)
++#define GUIMODE_ML_MENU (RECORDING ? 0 : lv ? 68 : 2)
++
++#define AUDIO_MONITORING_HEADPHONES_CONNECTED 0
++
++
++//Same as 600D
++#define REG_EDMAC_WRITE_LV_ADDR 0xc0f04308
++#define REG_EDMAC_WRITE_HD_ADDR 0xc0f04208 // SDRAM address of HD buffer (aka YUV)
++
++#define AE_STATE (*(int8_t*)(0x7664 + 0x1C)) // a1ex
++#define AE_VALUE (*(int8_t*)(0x7664 + 0x1D)) // a1ex
++
++// position for ML ISO disp outside LV
++#define MENU_DISP_ISO_POS_X 527
++#define MENU_DISP_ISO_POS_Y 45
++
++//position for ML MAX ISO
++#define MAX_ISO_POS_X 590
++#define MAX_ISO_POS_Y 28
++
++// for ML hdr display
++#define HDR_STATUS_POS_X 562
++#define HDR_STATUS_POS_Y 100
++
++//for HTP mode on display
++#define HTP_STATUS_POS_X 500
++#define HTP_STATUS_POS_Y 233
++
++//for Mirror Lock Up enabled on display
++#define MLU_STATUS_POS_X 316
++#define MLU_STATUS_POS_Y 310
++
++#define WBS_GM_POS_X 365
++#define WBS_GM_POS_Y 230
++
++#define WBS_POS_X 365
++#define WBS_POS_Y 260
++
++// Audio remote shot position info photo mode
++#define AUDIO_REM_SHOT_POS_X 200
++#define AUDIO_REM_SHOT_POS_Y 386
++
++// position for displaying clock outside LV
++#define DISPLAY_CLOCK_POS_X 440
++#define DISPLAY_CLOCK_POS_Y 410
++
++// position for displaying K icon in photo info display
++#define WB_K_ICON_POS_X 192
++#define WB_K_ICON_POS_Y 226
++
++// position for displaying K values in photo info display
++#define WB_KELVIN_POS_X 192
++#define WB_KELVIN_POS_Y 260
++
++// position for displaying card size remain outside LV
++#define DISPLAY_GB_POS_X 305
++#define DISPLAY_GB_POS_Y 410
++
++// for displaying TRAP FOCUS msg outside LV
++#define DISPLAY_TRAP_FOCUS_POS_X 65
++#define DISPLAY_TRAP_FOCUS_POS_Y 360
++#define DISPLAY_TRAP_FOCUS_MSG       "TRAP FOCUS"
++#define DISPLAY_TRAP_FOCUS_MSG_BLANK "          "
++
++// for bulb ramping calibration: delay between two exposure readings (increase it if brightness updates slowly)
++// if not defined, default is 500
++#define BRAMP_CALIBRATION_DELAY 1000
++
++//~ max volume supported for beeps
++#define ASIF_MAX_VOL 5
++
++// temperature convertion from raw-temperature to celsius
++// http://www.magiclantern.fm/forum/index.php?topic=9673.0
++//#define EFIC_CELSIUS ((int)efic_temp - 128)
++
++
++#define ROMBASEADDR 0xFF0C0000
++#define FIRMWARE_ENTRY_LEN 0x3000
++#define MALLOC_STRUCT_ADDR MALLOC_STRUCT
++
++#define SRM_BUFFER_SIZE 0x1F68000   /* print it from srm_malloc_cbr */
++#define SRM_MAX_BUF_COUNT_VIDEO_MODE 16 // probably not the true max, D45 cams all guess 16 and non-fatally fail if using too much
+diff --git a/platform/1200D.102/features.h b/platform/1200D.102/features.h
+new file mode 100644
+index 000000000..8f178c540
+--- /dev/null
++++ b/platform/1200D.102/features.h
+@@ -0,0 +1,23 @@
++#include "all_features.h"
++
++// No MLU on the 1200D
++#undef FEATURE_MLU
++#undef FEATURE_MLU_HANDHELD
++
++// Disable almost all audio stuff
++#undef FEATURE_WAV_RECORDING
++#undef FEATURE_FPS_WAV_RECORD
++#undef FEATURE_BEEP
++#undef FEATURE_VOICE_TAGS
++#undef FEATURE_AUDIO_REMOTE_SHOT
++
++#undef FEATURE_ARROW_SHORTCUTS
++
++// Causes green tint on live view
++#undef FEATURE_LV_BRIGHTNESS_CONTRAST
++
++// Reported not to work - http://www.magiclantern.fm/forum/index.php?topic=12627.msg189609#msg189609
++#undef FEATURE_MAGIC_ZOOM_FULL_SCREEN
++
++// not much memory
++#undef FEATURE_FLEXINFO
+diff --git a/platform/1200D.102/fps-engio_per_cam.c b/platform/1200D.102/fps-engio_per_cam.c
+new file mode 100644
+index 000000000..43250548f
+--- /dev/null
++++ b/platform/1200D.102/fps-engio_per_cam.c
+@@ -0,0 +1,17 @@
++#include "dryos.h"
++#include "fps-engio_per_cam.h"
++
++int get_fps_register_a(void)
++{
++    return shamem_read(FPS_REGISTER_A);
++}
++
++int get_fps_register_a_default(void)
++{
++    return shamem_read(FPS_REGISTER_A + 4);
++}
++
++int get_fps_register_b(void)
++{
++    return shamem_read(FPS_REGISTER_B);
++}
+diff --git a/platform/1200D.102/fps-engio_per_cam.h b/platform/1200D.102/fps-engio_per_cam.h
+new file mode 100644
+index 000000000..9ec7f82a3
+--- /dev/null
++++ b/platform/1200D.102/fps-engio_per_cam.h
+@@ -0,0 +1,12 @@
++#ifndef _fps_engio_per_cam_h_
++#define _fps_engio_per_cam_h_
++
++#define FPS_REGISTER_A 0xC0F06008
++#define FPS_REGISTER_B 0xC0F06014
++#define FPS_REGISTER_CONFIRM_CHANGES 0xC0F06000
++
++int get_fps_register_a(void);
++int get_fps_register_a_default(void);
++int get_fps_register_b(void);
++
++#endif
+diff --git a/platform/1200D.102/gui.h b/platform/1200D.102/gui.h
+new file mode 100644
+index 000000000..0e5784f63
+--- /dev/null
++++ b/platform/1200D.102/gui.h
+@@ -0,0 +1,65 @@
++#ifndef _cameraspecific_gui_h_
++#define _cameraspecific_gui_h_
++
++// BGMT Button codes as received by gui_main_task
++
++
++// Generic button code sent after many events or initialization (non-deterministic)
++
++#define BGMT_MENU 6 // same
++#define BGMT_INFO 7 // new, old value for BGMT_DISP
++#define BGMT_PRESS_DISP 8 // new, old value for BGMT_Q
++#define BGMT_UNPRESS_DISP 9 // new, old value for BGMT_PLAY
++#define BGMT_PLAY 0xB // was 9
++#define BGMT_ZOOM_OUT 0xE // new
++
++#define BGMT_Q 0x1C
++#define BGMT_LV 0x1D // new
++
++#define BGMT_WHEEL_LEFT 2
++#define BGMT_WHEEL_RIGHT 3
++
++#define BGMT_PRESS_SET 4 // same
++#define BGMT_UNPRESS_SET 5 // new, only in menu mode
++#define BGMT_PRESS_RIGHT 0x23 // was 0x1a
++#define BGMT_UNPRESS_RIGHT 0x24 // was 0x1b
++#define BGMT_PRESS_LEFT 0x25 // was 0x1c
++#define BGMT_UNPRESS_LEFT 0x26 // was 0x1d
++#define BGMT_PRESS_UP 0x27 // was 0x1e
++#define BGMT_UNPRESS_UP 0x28 // was 0x1f
++#define BGMT_PRESS_DOWN 0x29 // was 0x20
++#define BGMT_UNPRESS_DOWN 0x2A // was 0x21
++
++#define BGMT_ISO 0x33 // new
++
++#define BGMT_PRESS_HALFSHUTTER 0x48 // was 0x3F, shared with magnify/zoom out
++
++
++// AV / AE COMP button 
++/// See gui.c for the actual press/unpress handling
++#define BGMT_AV (event->type == 0 && event->param == 0x61 && ( \
++			(is_movie_mode() && (event->arg == 0xe || event->arg == 0xa)) || \
++			(shooting_mode == SHOOTMODE_P && event->arg == 0xa) || \
++			(shooting_mode == SHOOTMODE_ADEP && event->arg == 0xa) || \
++			(shooting_mode == SHOOTMODE_AV && event->arg == 0xf) || \
++			(shooting_mode == SHOOTMODE_M && event->arg == 0xe) || \
++			(shooting_mode == SHOOTMODE_TV && event->arg == 0x10)) )
++
++#define INT_EV_OBJ (*(int*)(event->obj))
++
++#define BGMT_TRASH (0xD)
++
++#define BGMT_WHEEL_LEFT 2
++#define BGMT_WHEEL_RIGHT 3
++#define BGMT_WHEEL_UP 0
++#define BGMT_WHEEL_DOWN 1
++
++#define GMT_OLC_INFO_CHANGED 0x61 // backtrace copyOlcDataToStorage call in IDLEHandler
++#define GMT_LOCAL_DIALOG_REFRESH_LV 0x34 // event type = 2, gui code = 0x100000a1 in 600d
++
++// needed for correct shutdown from powersave modes
++#define GMT_GUICMD_START_AS_CHECK 89
++#define GMT_GUICMD_OPEN_SLOT_COVER 85
++#define GMT_GUICMD_LOCK_OFF 83
++
++#endif
+diff --git a/platform/1200D.102/include/platform/mvr.h b/platform/1200D.102/include/platform/mvr.h
+new file mode 100644
+index 000000000..01c0fe1cc
+--- /dev/null
++++ b/platform/1200D.102/include/platform/mvr.h
+@@ -0,0 +1,138 @@
++#ifndef __PLATFORM_MVR_H__
++#define __PLATFORM_MVR_H__
++
++// Movie recording.
++// tab size: 4
++// not all values are correct (most of them are for 550D)
++struct mvr_config
++{
++	uint16_t		debug_flag;				// 0x00, 6290, 1 = write debugmsg's OK
++	uint16_t		qscale_mode;			// 0x02, 6292, 1 = QScale, 0 = CBR
++	uint16_t		db_filter_a;			// 0x04, 67c0, no effect
++	uint16_t		db_filter_b;			// 0x06, 67c2, no effect
++	int16_t			def_q_scale;			// 0x08, 67c4, works when qscale_mode = 1
++	int16_t 		qscale_related_1;		// 0x0a, 67c6
++	int16_t 		qscale_related_2;		// 0x0c, 67c8
++	int16_t 		qscale_related_3;		// 0x0e, 67ca
++	int16_t 		qscale_limit_L;			// 0x10, 67cc
++	int16_t 		qscale_limit_H;			// 0x12, 67ce
++	uint16_t		time_const;				// 0x14, 67d0, unknown
++	uint16_t		x67d0;					// 0x16, 67d2
++	uint32_t		fullhd_30fps_opt_size_I;// 0x18, 62a8, works when qscale_mode = 0
++	uint32_t		fullhd_30fps_opt_size_P;// 0x1c, 62ac
++	uint32_t		D1_30fps;				// 0x20, 67dc
++	uint32_t		D2_30fps;				// 0x24, 67e0
++	uint32_t		x67e4;					// 0x28, 67e4
++	uint32_t		fullhd_25fps_opt_size_I;// 0x2c, 67e8 OK
++	uint32_t		fullhd_25fps_opt_size_P;// 0x30, 67ec
++	uint32_t		fullhd_25fps_D1;		// 0x34, 67f0
++	uint32_t		fullhd_25fps_D2;		// 0x38, 67f4
++	uint32_t		x67f8;					// 0x3c, 67f8
++	uint32_t		fullhd_24fps_opt_size_I;// 0x40, 67fc
++	uint32_t		fullhd_24fps_opt_size_P;// 0x44, 6800
++	uint32_t		fullhd_24fps_D1;		// 0x48, 6804
++	uint32_t		fullhd_24fps_D2;		// 0x4c, 6808
++	uint32_t		x680c;					// 0x50, 680c
++	uint32_t		hd_60fps_opt_size_I;	// 0x54, 6810 OK
++	uint32_t		hd_60fps_opt_size_P;	// 0x58, 6814
++	uint32_t		hd_60fps_D1;			// 0x5c, 6818
++	uint32_t		hd_60fps_D2;			// 0x60, 681c
++	uint32_t		x6820;					// 0x64, 6820
++	uint32_t		hd_50fps_opt_size_I;	// 0x68, 6824
++	uint32_t		hd_50fps_opt_size_P;	// 0x6c, 6828
++	uint32_t		hd_50fps_D1;			// 0x70, 682c
++	uint32_t		hd_50fps_D2;			// 0x74, 6830
++	uint32_t		x6834_kinda_counter;	// 0x78, 6834
++	uint32_t		vga_60fps_opt_size_I;	// 0x7c, 6838 nope (it's for other resolution)
++	uint32_t		vga_60fps_opt_size_P;	// 0x80, 683c
++	uint32_t		vga_60fps_D1;			// 0x84, 6840
++	uint32_t		vga_60fps_D2;			// 0x88, 6844
++	uint32_t		x6848;					// 0x8c, 6848
++	uint32_t		vga_50fps_opt_size_I;	// 0x90, 684c
++	uint32_t		vga_50fps_opt_size_P;	// 0x94, 6850
++	uint32_t		vga_50fps_D1;			// 0x98, 6854
++	uint32_t		vga_50fps_D2;			// 0x9c, 6858
++	uint32_t		x685c;					// 0xa0, 685c
++	int32_t 		xa4;					// 0xa4, 6860 here is for VGA
++	int32_t 		xa8;					// 0xa8, 6864
++	int32_t 		xac;					// 0xac, 6868
++	uint32_t		xb0;					// 0xb0, 686c
++	uint32_t		xb4;					// 0xb4, 6870
++	uint32_t		xb8;					// 0xb8, 6874 and here should be the second
++	uint32_t		xbc;					// 0xbc, 6878
++	uint32_t		xc0;					// 0xc0, 687c
++	uint32_t		xc4;					// 0xc4, 6880
++	uint32_t		xc8;					// 0xc8, 6884
++	uint32_t		xcc;					// 0xcc, 6888
++	uint32_t		xd0;					// 0xd0, 688c
++	uint32_t		xd4;					// 0xd4, 6890
++	uint32_t		xd8;					// 0xd8, 6894
++	uint32_t		xdc;					// 0xdc, 6898
++	uint32_t		xe0;					// 0xe0, 689c
++	uint32_t		xe4;					// 0xe4, 68a0
++	uint32_t		xe8;					// 0xe8, 68a4
++	uint32_t		xec;					// 0xec, 68a8
++	uint32_t		xf0;					// 0xf0, 68ac
++	int32_t			another_def_q_scale;	// 0xf4, 68b0
++	int32_t			IniQScale;				// 0xf8, 68b4
++	int32_t			actual_qscale_maybe;	// 0xfc, 68b8
++	uint32_t		x100;	// 0x100, 68bc
++	uint32_t		x104;	// 0x104, 68c0
++	uint32_t		x108;	// 0x108, 68c4
++	uint32_t		x10c;	// 0x10c, 68c8
++	uint32_t		x110;	// 0x110, 68cc
++	uint32_t		x114;			// 0x114, 68d0
++	uint32_t		x118;			// 0x118, 68d4
++	uint32_t		x11c;			// 0x11c, 68d8
++	uint32_t		x120;			// 0x120, 68dc
++	uint32_t		x124;			// 0x124, 68e0
++	uint32_t		fullhd_30fps_gop_opt_0;	// 0x128, 63b8 OK
++	uint32_t		fullhd_30fps_gop_opt_1;	// 0x12c
++	uint32_t		fullhd_30fps_gop_opt_2;	// 0x130
++	uint32_t		fullhd_30fps_gop_opt_3;	// 0x134
++	uint32_t		fullhd_30fps_gop_opt_4;	// 0x138
++	uint32_t		fullhd_25fps_gop_opt_0;	// 0x13c OK
++	uint32_t		fullhd_25fps_gop_opt_1;	// 0x140
++	uint32_t		fullhd_25fps_gop_opt_2;	// 0x144
++	uint32_t		fullhd_25fps_gop_opt_3;	// 0x148
++	uint32_t		fullhd_25fps_gop_opt_4;	// 0x14c
++	uint32_t		fullhd_24fps_gop_opt_0;	// 0x150 OK
++	uint32_t		fullhd_24fps_gop_opt_1;	// 0x154
++	uint32_t		fullhd_24fps_gop_opt_2;	// 0x158
++	uint32_t		fullhd_24fps_gop_opt_3;	// 0x15c
++	uint32_t		fullhd_24fps_gop_opt_4;	// 0x160
++	uint32_t		hd_60fps_gop_opt_0;		// 0x164, 63f4 OK
++	uint32_t		hd_60fps_gop_opt_1;		// 0x168
++	uint32_t		hd_60fps_gop_opt_2;		// 0x16c
++	uint32_t		hd_60fps_gop_opt_3;		// 0x170
++	uint32_t		hd_60fps_gop_opt_4;		// 0x174
++	uint32_t		hd_50fps_gop_opt_0;		// 0x178 OK
++	uint32_t		hd_50fps_gop_opt_1;		// 0x17c
++	uint32_t		hd_50fps_gop_opt_2;		// 0x180
++	uint32_t		hd_50fps_gop_opt_3;		// 0x184
++	uint32_t		hd_50fps_gop_opt_4;		// 0x188
++	uint32_t		unk_xfps_gop_opt_0;		// 0x18c // ??
++	uint32_t		unk_xfps_gop_opt_1;		// 0x190
++	uint32_t		unk_xfps_gop_opt_2;		// 0x194
++	uint32_t		unk_xfps_gop_opt_3;		// 0x198
++	uint32_t		unk_xfps_gop_opt_4;		// 0x19c
++	uint32_t		unk_yfps_gop_opt_0;		// 0x1a0 // ??
++	uint32_t		unk_yfps_gop_opt_1;		// 0x1a4
++	uint32_t		unk_yfps_gop_opt_2;		// 0x1a8
++	uint32_t		unk_yfps_gop_opt_3;		// 0x1ac
++	uint32_t		unk_yfps_gop_opt_4;		// 0x1b0
++	uint32_t		vga_60fps_gop_opt_0;	// 0x1b4, 6444 // that's first VGA
++	uint32_t		vga_60fps_gop_opt_1;	// 0x1b8
++	uint32_t		vga_60fps_gop_opt_2;	// 0x1bc
++	uint32_t		vga_60fps_gop_opt_3;	// 0x1c0
++	uint32_t		vga_60fps_gop_opt_4;	// 0x1c4
++	uint32_t		vga_50fps_gop_opt_0;	// 0x1c8 OK
++	uint32_t		vga_50fps_gop_opt_1;	// 0x1cc
++	uint32_t		vga_50fps_gop_opt_2;	// 0x1d0
++	uint32_t		vga_50fps_gop_opt_3;	// 0x1d4
++	uint32_t		vga_50fps_gop_opt_4;	// 0x1d8
++}__attribute__((aligned,packed));
++
++//~ SIZE_CHECK_STRUCT( mvr_config, 0x30 );
++
++#endif /* __PLATFORM_MVR_H__ */
+diff --git a/platform/1200D.102/include/platform/state-object.h b/platform/1200D.102/include/platform/state-object.h
+new file mode 100644
+index 000000000..c049c0a94
+--- /dev/null
++++ b/platform/1200D.102/include/platform/state-object.h
+@@ -0,0 +1,10 @@
++#ifndef __platform_state_object_h
++#define __platform_state_object_h
++
++#define DISPLAY_STATE DISPLAY_STATEOBJ
++#define INPUT_ENABLE_IMAGE_PHYSICAL_SCREEN_PARAMETER 20
++#define EVF_STATE (*(struct state_object **)0x48EC)        // mk11174
++#define MOVREC_STATE (*(struct state_object **)0x5664)     // mk11174
++#define SDS_FRONT3_STATE (*(struct state_object **)0x31CC) // mk11174 still not 100%, maybe alex can confirm?
++
++#endif // __platform_state_object_h
+diff --git a/platform/1200D.102/internals.h b/platform/1200D.102/internals.h
+new file mode 100644
+index 000000000..2fa0bf47d
+--- /dev/null
++++ b/platform/1200D.102/internals.h
+@@ -0,0 +1,142 @@
++#define CONFIG_LOW_MEM_CAM
++/**
++ * Camera internals for 1200D 1.0.2
++ */
++
++/** Properties are persistent (saved in NVRAM) => a mistake can cause permanent damage. Undefine this for new ports. */
++/** A few users were running it that way for a couple of months with no issues; additionaly,
++ ** we now know how to recover from bad settings stuck into ROM, so let's enable them */ 
++#define CONFIG_PROP_REQUEST_CHANGE
++
++/** 
++ * State object hooks are pieces of code that run in Canon tasks (state objects). See state-object.c . 
++ * They might slow down Canon code, so here you can disable all of them (useful for debugging or early ports) 
++ */
++#define CONFIG_STATE_OBJECT_HOOKS
++
++/** This camera runs DryOS **/
++//~ #define CONFIG_VXWORKS
++
++/** This camera has an APS-C sensor */
++//~ #define CONFIG_FULLFRAME
++
++/** This camera has LiveView and can record video **/
++#define CONFIG_LIVEVIEW
++#define CONFIG_MOVIE
++
++/** This camera has a 4:3 screen, 720x480 **/
++#define CONFIG_4_3_SCREEN
++
++/** We only have a single red LED **/
++//~ #define CONFIG_BLUE_LED
++
++/** There is no LCD sensor that turns the display off **/
++//~ #define CONFIG_LCD_SENSOR
++
++/** This camera does not have a mirror lockup feature **/
++//~ #define CONFIG_MLU
++
++/** This camera reports focus info in LiveView **/
++#define CONFIG_LV_FOCUS_INFO
++
++/** No level sensor **/
++//~ #define CONFIG_ELECTRONIC_LEVEL
++
++/** Define this if the camera has an ambient light sensor used for auto brightness **/
++//~ #define CONFIG_AUTO_BRIGHTNESS
++
++/** There is a Q menu in Play mode, with image protect, rate etc **/
++#define CONFIG_Q_MENU_PLAYBACK
++
++/** No flip-out display **/
++//~ #define CONFIG_VARIANGLE_DISPLAY
++
++/** Battery does not report exact percentage **/
++//~ #define CONFIG_BATTERY_INFO
++
++/** We can do bulb exposures **/
++#define CONFIG_BULB
++
++/** Bulb mode is done by going to M mode and setting shutter speed beyond 30s **/
++//~ #define CONFIG_SEPARATE_BULB_MODE
++
++/** We can't control audio settings from ML **/
++//~ #define CONFIG_AUDIO_CONTROLS
++
++/** Zoom button can be used while recording (for Magic Zoom) **/
++//~ #define CONFIG_ZOOM_BTN_NOT_WORKING_WHILE_RECORDING
++
++/** We can redirect the display buffer to some arbitrary address, just by changing YUV422_LV_BUFFER_DISPLAY_ADDR **/
++//~ #define CONFIG_CAN_REDIRECT_DISPLAY_BUFFER_EASILY
++//~ #define CONFIG_CAN_REDIRECT_DISPLAY_BUFFER
++
++/** Therefore, we can implement display filters (features that alter the LiveView image in real-time) **/
++//~ #define CONFIG_DISPLAY_FILTERS
++
++/** We can override ISO on a per-frame basis, by changing FRAME_ISO (e.g. for HDR video or gradual exposure) **/
++#define CONFIG_FRAME_ISO_OVERRIDE
++
++/** But we can't override the digital ISO component via FRAME_ISO **/
++#define CONFIG_FRAME_ISO_OVERRIDE_ANALOG_ONLY
++
++/** We can't change ExpSim from ML :( **/
++//~ #define CONFIG_EXPSIM
++
++/** We can't playback sounds via ASIF DMA **/
++//~ #define CONFIG_BEEP
++
++/** This camera has trouble saving Kelvin and/or WBShift in movie mode, so ML has to do this instead **/
++#define CONFIG_WB_WORKAROUND
++
++/** We can restore ML files after formatting the card in the camera **/
++#define CONFIG_RESTORE_AFTER_FORMAT
++
++/** We can use DMA_MEMCPY but it has no real benefit **/
++//~ #define CONFIG_DMA_MEMCPY
++/** We do know how to use edmac_memcpy. This one is really fast (600MB/s!) */
++#define CONFIG_EDMAC_MEMCPY
++
++/** We should warn the user if movie exposure is Auto **/
++#define CONFIG_MOVIE_AE_WARNING
++
++/** We can display some extra info in photo mode (not LiveView) **/
++#define CONFIG_PHOTO_MODE_INFO_DISPLAY
++
++/** FIO_RenameFile works **/
++#define CONFIG_FIO_RENAMEFILE_WORKS
++
++/** Perfect sync using EVF_STATE **/
++#define CONFIG_EVF_STATE_SYNC
++
++/** This camera loads ML into the AllocateMemory pool **/
++#define CONFIG_ALLOCATE_MEMORY_POOL
++
++/** FPS override: we can change both timer A and B */
++//~ #define CONFIG_FPS_TIMER_A_ONLY
++
++/** FPS override: Canon changes FPS registers often; we need to undo their changes asap */
++#define CONFIG_FPS_AGGRESSIVE_UPDATE
++
++/** This camera has a mono microphone input, so we should display only one audio meter **/
++#define CONFIG_MONO_MIC
++
++/** This camera has a low-resolution display, may require some antialiasing tricks for icons/fonts */
++//~ #define CONFIG_LOW_RESOLUTION_DISPLAY
++
++/** This camera uses the exposure comp button to open ML menu */
++#define CONFIG_MENU_WITH_AV
++
++/** We have access to raw data in both photo mode and in LiveView */
++#define CONFIG_RAW_LIVEVIEW
++#define CONFIG_RAW_PHOTO
++
++/** There are no manual exposure controls in movie mode => we need expo override */
++//~ #define CONFIG_NO_MANUAL_EXPOSURE_MOVIE
++
++/** Use a patched LiveViewApp dialog hander to hide Canon bottom bar */
++#define CONFIG_LVAPP_HACK_PATCH
++
++#define CONFIG_DIGIC_IV
++#define CONFIG_MALLOC_STRUCT_V2
++#define CONFIG_TASK_STRUCT_V2
++#define CONFIG_TASK_ATTR_STRUCT_V2
+diff --git a/platform/1200D.102/modules.hidden b/platform/1200D.102/modules.hidden
+new file mode 100644
+index 000000000..e69de29bb
+diff --git a/platform/1200D.102/modules.included b/platform/1200D.102/modules.included
+new file mode 100644
+index 000000000..70260051d
+--- /dev/null
++++ b/platform/1200D.102/modules.included
+@@ -0,0 +1,14 @@
++# Module names in this file will be included in the cam magiclantern.zip
++adv_int
++arkanoid
++autoexpo
++bench
++deflick
++dual_iso
++ettr
++file_man
++img_name
++lua
++mlv_play
++mlv_snd
++pic_view
+diff --git a/platform/1200D.102/stubs.S b/platform/1200D.102/stubs.S
+new file mode 100644
+index 000000000..a0d842f37
+--- /dev/null
++++ b/platform/1200D.102/stubs.S
+@@ -0,0 +1,307 @@
++/** \file
++ * Entry points into the firmware image.
++ *
++ * These are the functions that we can call from our tasks
++ * in the Canon 1.0.2 firmware for the 1200D / Rebel T5.
++ *
++ */
++/*
++ * Copyright (C) 2018 Magic Lantern Team
++ *
++ * This program is free software; you can redistribute it and/or
++ * modify it under the terms of the GNU General Public License
++ * as published by the Free Software Foundation; either version 2
++ * of the License, or (at your option) any later version.
++ *
++ * This program is distributed in the hope that it will be useful,
++ * but WITHOUT ANY WARRANTY; without even the implied warranty of
++ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
++ * GNU General Public License for more details.
++ *
++ * You should have received a copy of the GNU General Public License
++ * along with this program; if not, write to the
++ * Free Software Foundation, Inc.,
++ * 51 Franklin Street, Fifth Floor,
++ * Boston, MA  02110-1301, USA.
++ */
++
++#include <stub.h>
++
++.text
++
++/** Startup **/
++NSTUB( ROMBASEADDR, firmware_entry )       //0xff0c0000
++NSTUB(0xFF0C1028,  cstart)
++NSTUB(0xFF623B60,  bzero32)
++NSTUB(0xFF0C7DF0,  create_init_task)
++NSTUB(0xFF0C9648,  init_task)
++NSTUB(    0x7B98,  additional_version)
++
++/** File I/O **/
++NSTUB(0xFF2A2930,  FIO_CloseFile)
++NSTUB(0xFF2A3900,  FIO_FindClose)                           // FindClose
++NSTUB(0xFF2A3820,  FIO_FindNextEx)
++NSTUB(0xFF2A26E0, _FIO_ReadFile)
++NSTUB(0xFF2A2790,  FIO_SeekSkipFile)
++NSTUB(0xFF2A2880, _FIO_WriteFile)
++NSTUB(0xFF2A316C, _FIO_CreateDirectory)
++NSTUB(0xFF2A258C, _FIO_CreateFile)
++NSTUB(0xFF2A372C, _FIO_FindFirstEx)
++NSTUB(0xFF2A2AAC, _FIO_GetFileSize)
++NSTUB(0xFF2A24D0, _FIO_OpenFile)
++NSTUB(0xFF2A2638, _FIO_RemoveFile)
++NSTUB(0xFF2A2FA4, _FIO_RenameFile)
++
++/** GUI **/
++NSTUB(    0x1C18,  gui_main_struct)
++NSTUB(    0xA528,  gui_task_list)
++NSTUB(0xFF0D1590,  GUI_ChangeMode)
++NSTUB(0xFF0D1490,  GUI_Control)
++NSTUB(0xFF2E94E8,  GUI_SetLvMode)                           /* ??? present on 500D.111, 50D.109, 5D2.212 */
++NSTUB(0xFF2E971C,  Gui_SetSoundRecord)                      /* ??? present on 6D.113, 5D2.212 */
++NSTUB(0xFF157514,  SetGUIRequestMode)
++NSTUB(0xFF0D1AF0,  gui_init_end)
++NSTUB(0xFF0D10D4,  gui_main_task)
++NSTUB(0xFF159590,  gui_massive_event_loop)
++// NSTUB(    ???,  GUI_SetMovieSize_a)                      /* present on 50D.109 */
++// NSTUB(    ???,  GUI_SetMovieSize_b)                      /* present on 50D.109 */
++
++/** ASIF **/
++NSTUB(0xFF108C54,  PowerAudioOutput)
++NSTUB(0xFF11CFE8,  PowerMicAmp)
++NSTUB(0xFF10656C,  SetASIFMode)
++NSTUB(0xFF108C20,  SetAudioVolumeIn)                        /* present on 6D.113 */
++NSTUB(0xFF11BC20,  SetAudioVolumeOut)                       // keep volume
++NSTUB(0xFF106888,  SetNextASIFADCBuffer)                    // mk11174
++NSTUB(0xFF106AF4,  SetNextASIFDACBuffer)                    // mk11174
++NSTUB(0xFF11C948,  SetSamplingRate)
++NSTUB(0xFF10888C,  SoundDevActiveIn)
++NSTUB(0xFF108AE0,  SoundDevShutDownIn)
++NSTUB(0xFF105E10,  StartASIFDMAADC)
++NSTUB(0xFF1061D0,  StartASIFDMADAC)
++NSTUB(0xFF1060A8,  StopASIFDMAADC)                          /* present on 7D.203, 6D.113, EOSM.202 */
++NSTUB(0xFF106444,  StopASIFDMADAC)
++
++/** Audio **/
++NSTUB(    0x1E50,  sounddev)
++NSTUB(0xFF2AD554, _audio_ic_read)
++NSTUB(0xFF2AD25C, _audio_ic_write)
++NSTUB(0xFF69B490,  audio_thresholds)
++NSTUB(0xFF10888C,  sounddev_active_in)
++NSTUB(0xFF108488,  sounddev_task)
++// NSTUB(    ???, _audio_ic_write_bulk)                     /* present on 6D.116 */
++
++/** Bitmap **/
++NSTUB(   0x1BBE0,  LCD_Palette)
++NSTUB(   0x1D3E0,  bmp_vram_info)
++
++/** CFN **/
++NSTUB(0xFF5FB8F0,  GetCFnData)
++NSTUB(0xFF5FBB1C,  SetCFnData)
++// NSTUB(0xFF42AEE0,  GUI_SetCFnForTab4)                    /* present on 7D.203 */
++// NSTUB(0xFF42AF38,  GUI_GetCFnForTab4)                    /* present on 7D.203 */
++
++/** Camera interface? **/
++NSTUB(0xC0220000,  camera_engine)
++
++/** DMA **/
++NSTUB(0xFF126CFC,  dma_memcpy)
++
++/** Debug messages **/
++NSTUB(    0x2440,  dm_names)
++NSTUB(0xFF11F5DC,  DryosDebugMsg)
++NSTUB(0xFF11F93C,  dm_set_store_level)
++
++/** Dialog API **/
++NSTUB(0xFF3E63A4,  dialog_redraw)
++NSTUB(0xFF2F5E1C,  dialog_set_property_str)
++
++/** Dialog handlers **/
++NSTUB(0xFF532008,  ErrCardForLVApp_handler)
++NSTUB(0xFF4250E0,  ErrForCamera_handler)
++NSTUB(0xFF43C08C,  HideUnaviFeedBack_maybe)
++NSTUB(0xFF440B90,  LiveViewApp_handler)
++NSTUB(0xFF441218,  LiveViewApp_handler_BL_JudgeBottomInfoDispTimerState)
++NSTUB(0xFF442864,  LiveViewApp_handler_end)                 // mk11174
++NSTUB(0xFF44E238,  LiveViewWbApp_handler)                   /* present on 7D.203, 5D3.113, 5D2.212 */
++NSTUB(0xFF45BDB4,  PlayMain_handler)
++NSTUB(0xFF56C22C,  PlayMovieGuideApp_handler)               // mk11174
++NSTUB(0xFF44F9DC,  ShootOlcApp_handler)
++NSTUB(0xFF56D8B0,  StartPlayProtectGuideApp)                /* present on 7D.203, 5D2.212 */
++NSTUB(0xFF56D4D0,  StopPlayProtectGuideApp)                 /* present on 7D.203, 5D2.212 */
++// NSTUB(    ???,  LiveViewLevelApp_handler)                /* present on 5D3.113 */
++// NSTUB(    ???,  LiveViewShutterApp_handler)
++// NSTUB(    ???,  LiveViewWifiApp_handler)                 /* present on 6D.113 */
++
++/** Display **/
++NSTUB(0xFF403F90,  MirrorDisplay)
++NSTUB(0xFF403FF0,  NormalDisplay)
++NSTUB(0xFF403FC0,  ReverseDisplay)
++
++/** EDMAC **/
++NSTUB(0xFF29CC0C,  AbortEDmac)
++NSTUB(0xFF29C938,  ConnectReadEDmac)
++NSTUB(0xFF29C874,  ConnectWriteEDmac)
++NSTUB(0xFF29CCD4,  RegisterEDmacAbortCBR)
++NSTUB(0xFF29CCAC,  RegisterEDmacCompleteCBR)
++NSTUB(0xFF29CDDC,  RegisterEDmacPopCBR)
++NSTUB(0xFF29C7BC,  SetEDmac)
++NSTUB(0xFF29CABC,  StartEDmac)
++NSTUB(0xFF29CD14,  UnregisterEDmacAbortCBR)
++NSTUB(0xFF29CCC0,  UnregisterEDmacCompleteCBR)
++NSTUB(0xFF29CDF0,  UnregisterEDmacPopCBR)
++
++/** Electronic Level **/
++NSTUB(0xFF2E8D5C,  GUI_SetRollingPitchingLevelStatus)
++
++/** Engio **/
++NSTUB(0xFF29DBB8, _EngDrvOut)
++NSTUB(0xFF29DF84, _engio_write)
++NSTUB(0xFF29DAA8,  shamem_read)
++// NSTUB(    ???,  EngDrvOut)                               /* present on 7D_MASTER.203 */
++
++/** Eventprocs (call by name) **/
++NSTUB(0xFF1204A4,  call)
++
++/** Events **/
++NSTUB(0xFF2B9CD8,  TryPostEvent)
++NSTUB(0xFF2B9D34,  TryPostEvent_end)
++NSTUB(0xFF2B9360,  TryPostStageEvent)
++NSTUB(0xFF2B93BC,  TryPostStageEvent_end)
++
++/** ExMem **/
++NSTUB(0xFF124E8C,  AddMemoryChunk)                          // called before " 32(Src,bytes,Unit)=(%#lx,%#lx,%#lx)" in many places; see also hAddSuite
++NSTUB(0xFF1279B4,  AllocateContinuousMemoryResource)
++NSTUB(0xFF127968,  AllocateMemoryResource)
++NSTUB(0xFF124408,  CreateMemoryChunk)                       // called from CreateMemorySuite
++NSTUB(0xFF124BE8,  CreateMemorySuite)
++NSTUB(0xFF124A1C,  DeleteMemorySuite)
++NSTUB(0xFF127ACC,  FreeMemoryResource)                      // mk11174
++NSTUB(0xFF124F60,  GetFirstChunkFromSuite)
++NSTUB(0xFF1249A8,  GetMemoryAddressOfMemoryChunk)
++NSTUB(0xFF1256F4,  GetNextMemoryChunk)
++NSTUB(0xFF0D9B14,  SRM_AllocateMemoryResourceFor1stJob)
++NSTUB(0xFF0DC3A8,  SRM_FreeMemoryResourceFor1stJob)
++
++/** GUI for old cameras **/
++NSTUB(    0x3C90,  gui_timer_struct)                        /* present on 7D.203, 500D.111, 60D.111, 50D.109, 5D2.212, 600D.102, 550D.109, 1100D.105 */   // mk11174
++NSTUB(0xFF15B430,  gui_change_mode)                         /* present on 7D.203, 500D.111, 50D.109, 5D2.212, 600D.102, 550D.109, 1100D.105 */            // mk11174
++NSTUB(0xFF15C470,  gui_change_shoot_type_post)              /* present on 7D.203, 500D.111, 50D.109, 5D2.212 */
++NSTUB(0xFF15BBA0,  gui_local_post)                          /* present on 7D.203, 500D.111, 50D.109, 5D2.212, 600D.102, 550D.109, 1100D.105 */
++NSTUB(0xFF15C150,  gui_other_post)                          /* present on 7D.203, 500D.111, 50D.109, 5D2.212, 600D.102, 550D.109, 1100D.105 */
++// NSTUB(    ???,  gui_change_lcd_state_post)               /* present on 7D.203, 500D.111, 50D.109, 5D2.212 */
++// NSTUB(    ???,  gui_init_event)                          /* present on 7D.203, 500D.111, 50D.109, 5D2.212 */
++// NSTUB(    ???,  gui_post_10000085)                       /* present on 500D.111, 50D.109, 5D2.212 */
++// NSTUB(    ???,  gui_timer_something)                     /* present on 7D.203, 500D.111, 50D.109, 5D2.212 */
++
++/** GUI timers **/
++NSTUB(0xFF437180,  CancelDateTimer)                         /* present on 7D.203, 6D.113, 5D3.113 */
++NSTUB(0xFF1292BC,  CancelTimer)
++NSTUB(0xFF120F28,  SetHPTimerAfterNow)
++NSTUB(0xFF12101C,  SetHPTimerNextTick)
++NSTUB(0xFF1290BC,  SetTimerAfter)
++
++/** H264 Encoder **/
++NSTUB(    0x5A14,  mvr_config)
++NSTUB(0xFF27FEF4,  mvrFixQScale)
++NSTUB(0xFF27F9D0,  mvrSetDefQScale)
++NSTUB(0xFF27FA08,  mvrSetFullHDOptSize)                     /* present on 500D.111, 50D.109, 600D.102, 550D.109, 1100D.105 */
++NSTUB(0xFF27FBF8,  mvrSetGopOptSizeFULLHD)                  /* present on 600D.102, 550D.109, 1100D.105 */
++
++/** Interrupts **/
++// NSTUB(    ???,  isr_table_handler)                       /* present on 7D_MASTER.203 */
++// NSTUB(    ???,  isr_table_param)                         /* present on 7D_MASTER.203 */
++// NSTUB(    ???,  post_isr_hook)                           /* present on 7D.203, 6D.113, 5D3.113, EOSM.202 */
++// NSTUB(    ???,  pre_isr_hook)                            /* present on 7D.203, 6D.113, 5D3.113, 7D_MASTER.203, EOSM.202 */
++
++/** LCD Sensor **/
++NSTUB(0xFF134BB8,  DispSensorStart)
++// NSTUB(    ???,  LightMeasure_n_Callback_r0)              /* present on 7D.203, 5D2.212 */
++
++/** Making the card bootable **/
++NSTUB(   0x14FEC,  cf_device)                               // mk11174
++NSTUB(   0x15010,  sd_device)                               // mk11174 (0x15010)
++NSTUB(0xFF4F93EC,  fsuDecodePartitionTable)
++// NSTUB(    ???,  cf_device_ptr)                           /* present on 5D3.113 */
++
++/** Memory allocation **/
++NSTUB(0xFF123440,  GetMemoryInformation)
++NSTUB(0xFF1233EC,  GetSizeOfMaxRegion)
++NSTUB(0xFF12369C, _AllocateMemory)
++NSTUB(0xFF123A2C, _FreeMemory)
++NSTUB(0xFF2BB314, _alloc_dma_memory)
++NSTUB(0xFF0C8BFC, _free)                                    // see "can't malloc"
++NSTUB(0xFF2BB348, _free_dma_memory)
++NSTUB(0xFF0C8BA4, _malloc)
++// NSTUB(    ???,  free_dma_memory)                         /* present on 7D_MASTER.203 */
++
++/** Message queues **/
++NSTUB(0xFF2B3F80,  msg_queue_count)
++NSTUB(0xFF2B3C44,  msg_queue_create)
++NSTUB(0xFF2B3F40,  msg_queue_post)
++NSTUB(0xFF2B3D54,  msg_queue_receive)
++
++/** PTP **/
++NSTUB(0xFF1FFF84,  ptpPropSetUILock)
++NSTUB(0xFF369BDC,  ptp_register_handler)
++
++/** Properties **/
++NSTUB(0xFF10C850, _prop_cleanup)
++NSTUB(0xFF10C0C8, _prop_request_change)
++NSTUB(0xFF10C6A8,  prop_deliver)
++NSTUB(0xFF10C730,  prop_register_slave)
++// NSTUB(    ???,  prop_unregister_slave)                   /* present on 7D.203 */
++
++/** RPC (for 7D) **/
++NSTUB(0xFF2B2A78,  BulkInIPCTransfer)                       /* present on 7D.203 */
++NSTUB(0xFF2B29A8,  BulkOutIPCTransfer)                      /* present on 7D.203 */
++NSTUB(0xFF2B2BF8,  QuickOutIPCTransfer)                     /* present on 7D.203 */
++NSTUB(0xFF2B3178,  RegisterRPCHandler)                      /* present on 7D.203, 7D_MASTER.203 */
++NSTUB(0xFF2B3228,  RequestRPC)                              /* present on 7D.203, 7D_MASTER.203 */
++
++/** Recursive locks **/
++NSTUB(0xFF2B408C,  AcquireRecursiveLock)
++NSTUB(0xFF2B3FF4,  CreateRecursiveLock)
++NSTUB(0xFF2B41A0,  ReleaseRecursiveLock)
++
++/** ResLock **/
++NSTUB(0xFF2A0B8C,  CreateResLockEntry)
++NSTUB(0xFF2A10CC,  LockEngineResources)
++NSTUB(0xFF2A1208,  UnLockEngineResources)
++
++/** Semaphores **/
++NSTUB(0xFF12213C,  create_named_semaphore)
++NSTUB(0xFF122384,  give_semaphore)
++NSTUB(0xFF12229C,  take_semaphore)
++
++/** Task info **/
++NSTUB(    0x295C,  task_max)
++NSTUB(0xFF417ED4,  is_taskid_valid)
++NSTUB(    0x1A2C,  current_task)
++NSTUB(     0x674,  current_interrupt)                       // in interrupt handler (0x18), where MEM(C0201004) is stored
++
++/** Task sleep **/
++NSTUB(0xFF122770,  msleep)
++
++/** Tasks **/
++NSTUB(    0x193C,  task_dispatch_hook)
++NSTUB(0xFF122824,  task_create)
++NSTUB(0xFF12F67C,  task_trampoline)                         // mk11174
++// NSTUB(    ???,  current_task_ctx)                        /* present on 7D.203 */
++// NSTUB(    ???,  next_task_ctx)                           /* present on 7D.203 */
++
++/** Misc **/
++NSTUB(0xFF114874,  EnableImagePhysicalScreenParameter)      /* present on 7D.203, 50D.109, 5D2.212 */
++NSTUB(0xFF11AEE0,  LoadCalendarFromRTC)
++NSTUB(   0x753F0,  lv_path_struct)                          /* present on 60D.111, 600D.102, 550D.109, 1100D.105 */   // mk11174
++NSTUB(0xFF2B74D8,  vsnprintf)
++// NSTUB(    ???,  PtpDps_remote_release_SW1_SW2_worker)    /* present on 7D.203, 5D2.212 */
++
++/** Unused stubs or porting notes **/
++//NSTUB(0xFF10D50C,  PROPAD_GetPropertyData)               /* present on 7D.203, 60D.111, 6D.113, 5D3.113, 50D.109, 5D2.212, 600D.102, 550D.109 */
++//NSTUB(0xFF623904,  memcpy)                               /* present on 7D_MASTER.203 */
++
++.globl get_task_info_by_id
++get_task_info_by_id:
++    mvn r0, #0
++    bx lr
+diff --git a/platform/Makefile b/platform/Makefile
+index b1f3d9ff1..3fa70040c 100644
+--- a/platform/Makefile
++++ b/platform/Makefile
+@@ -71,6 +71,7 @@ CAM_MODULES_DIR = $(BUILD_DIR)/modules
+ ML_CAMS = \
+     100D.101 \
+     1100D.105 \
++    1200D.102 \
+     200D.101 \
+     500D.111 \
+     50D.109 \
+diff --git a/src/edmac-memcpy.c b/src/edmac-memcpy.c
+index 8029ceebf..6755089cf 100644
+--- a/src/edmac-memcpy.c
++++ b/src/edmac-memcpy.c
+@@ -48,7 +48,7 @@ uint32_t edmac_write_chan = 0x05;
+ #elif defined(CONFIG_600D)
+ uint32_t edmac_read_chan = 0x19;
+ uint32_t edmac_write_chan = 0x06;
+-#elif defined(CONFIG_1100D)
++#elif defined(CONFIG_1100D) || defined(CONFIG_1200D)
+ uint32_t edmac_read_chan = 0x19;
+ uint32_t edmac_write_chan = 0x04;
+ #else
+diff --git a/src/fps-engio.c b/src/fps-engio.c
+index 8b6903f33..fc65d8538 100755
+--- a/src/fps-engio.c
++++ b/src/fps-engio.c
+@@ -150,7 +150,7 @@ static int fps_values_x1000[] = {
+     17000, 18000, 19000, 20000, 21000, 22000, 23000, 23976, 24000, 25000, 26000, 27000,
+     28000, 29000, 29970, 30000, 31000, 32000, 33000, 33333, 34000, 35000,
+     // restrict max fps to 35 for 1100D, 5D2, 50D, 500D (others?)
+-    #if !defined(CONFIG_1100D) && !defined(CONFIG_5D2) && !defined(CONFIG_50D) && !defined(CONFIG_500D)
++    #if !defined(CONFIG_1100D) && !defined(CONFIG_1200D) && !defined(CONFIG_5D2) && !defined(CONFIG_50D) && !defined(CONFIG_500D)
+     36000, 37000, 38000, 39000, 40000, 41000, 42000, 43000, 44000, 45000, 46000, 47000, 48000,
+     50000, 55000, 59940, 60000, 61000, 62000, 63000, 64000, 65000, 70000
+     #endif
+@@ -250,6 +250,16 @@ static void fps_read_current_timer_values();
+ #elif defined(CONFIG_7D)
+     #define TG_FREQ_BASE 24000000
+     #define FPS_TIMER_A_MIN MIN(fps_timer_a_orig - (ZOOM ? 0 : 20), ZOOM ? 0x262 : 0x228) // todo
++#elif defined(CONFIG_1200D)
++    #define NEW_FPS_METHOD 1
++    #define SENSOR_TIMING_TABLE MEM(0xC470)
++    #define SENSOR_TIMING_TABLE_SIZE 350
++    #define VIDEO_PARAMETERS_SRC_3 0x72944
++    #define TG_FREQ_BASE 28800000
++    #undef FPS_TIMER_A_MIN
++    #define FPS_TIMER_A_MIN (ZOOM ? 734 : MV1080 ? 546 : 576)
++    #undef FPS_TIMER_B_MIN
++    #define FPS_TIMER_B_MIN (ZOOM ? 1312 : MV480 ? 2000 : MV720 ? 1000 : 2200)
+ #elif defined(CONFIG_5D3)
+     #define TG_FREQ_BASE 24000000
+     #define FPS_TIMER_A_MIN (fps_timer_a_orig - (ZOOM ? 4 : MV720 ? 30 : 42)) /* zoom: can do 20, but has a black bar on the right */
+diff --git a/src/fw-signature.h b/src/fw-signature.h
+index 8416da4de..245989602 100755
+--- a/src/fw-signature.h
++++ b/src/fw-signature.h
+@@ -8,6 +8,7 @@
+ 
+ #define SIG_100D_101 0x3b82b55e // from FF0C0000
+ #define SIG_1100D_105 0x46de7624 // from FF010000
++#define SIG_1200D_102 0xba19c526 // from FF0C0000
+ #define SIG_200D_101 0xf72c729a // from E0040000
+ //#define SIG_500D_110 0x4c0e5a7e // from FF010000
+ #define SIG_500D_111 0x44f49aef // from FF010000
+diff --git a/src/raw.c b/src/raw.c
+index c724c8a96..6549b34e2 100755
+--- a/src/raw.c
++++ b/src/raw.c
+@@ -137,6 +137,9 @@ static int (*dual_iso_get_dr_improvement)() = MODULE_FUNCTION(dual_iso_get_dr_im
+ 
+ #ifdef CONFIG_RAW_LIVEVIEW
+ // volatile because this points at some OS managed MMIO
++#ifdef CONFIG_1200D
++#define RAW_LV_EDMAC_CHANNEL_ADDR 0xC0F26200
++#endif
+ static volatile struct edmac_mmio *raw_lv_edmac = (struct edmac_mmio *)RAW_LV_EDMAC_CHANNEL_ADDR;
+ #endif
+ 
+@@ -158,7 +161,14 @@ static volatile struct edmac_mmio *raw_lv_edmac = (struct edmac_mmio *)RAW_LV_ED
+  * and http://a1ex.bitbucket.org/ML/states/ for state diagrams.
+  */
+ 
+-#if defined(CONFIG_5D2) || defined(CONFIG_50D) || defined(CONFIG_60D) || defined(CONFIG_550D) || defined(CONFIG_500D) || defined(CONFIG_600D) || defined(CONFIG_1100D) || defined(CONFIG_7D)
++#ifdef CONFIG_1200D
++#define CAM_COLORMATRIX1                       \
++  6444, 10000,     -904, 10000,    -893, 10000,\
++-4563, 10000,    12308, 10000,    2535, 10000, \
++ -903, 10000,     2016, 10000,    6728, 10000
++#endif
++
++#if defined(CONFIG_5D2) || defined(CONFIG_50D) || defined(CONFIG_60D) || defined(CONFIG_550D) || defined(CONFIG_500D) || defined(CONFIG_600D) || defined(CONFIG_1100D) || defined(CONFIG_1200D) || defined(CONFIG_7D)
+ #define RAW_PHOTO_EDMAC 0xc0f04208
+ #endif
+ 
+@@ -557,6 +567,10 @@ static int dynamic_ranges[] = {1095, 1092, 1059, 1008, 917, 844, 744, 645};
+ static int dynamic_ranges[] = {1146, 1139, 1116, 1061, 980, 898, 806, 728};
+ #endif
+ 
++#ifdef CONFIG_1200D
++static int dynamic_ranges[] = {1099, 1098, 1082, 1025, 965, 877, 784};
++#endif
++
+ #ifdef CONFIG_1100D
+ static int dynamic_ranges[] = {1099, 1098, 1082, 1025, 965, 877, 784}; // No ISO 12800 available
+ #endif
+@@ -977,6 +991,13 @@ int raw_update_params_work()
+         skip_left = zoom ? 72 : 68;
+         #endif
+ 
++        #ifdef CONFIG_1200D
++        skip_top    = 28;
++        skip_left   = zoom ? 0 : 154;
++        skip_right  = zoom ? 0 : 4;
++        skip_bottom = zoom ? 4 : 0;
++        #endif
++
+         #ifdef CONFIG_60D
+         skip_top    = 26;
+         skip_left   = zoom ? 0 : mv640crop ? 150 : 152;
+@@ -1115,7 +1136,7 @@ int raw_update_params_work()
+         height--;
+         #endif
+ 
+-        #if defined(CONFIG_550D) || defined(CONFIG_60D) || defined(CONFIG_600D)
++        #if defined(CONFIG_550D) || defined(CONFIG_60D) || defined(CONFIG_600D) || defined(CONFIG_1200D)
+         skip_left = 142;
+         skip_top = 52;
+         #endif
+diff --git a/src/state-object.c b/src/state-object.c
+index 0025ddcf7..d24d43c61 100644
+--- a/src/state-object.c
++++ b/src/state-object.c
+@@ -165,7 +165,7 @@ static int FAST stateobj_lv_spy(struct state_object * self, int x, int input, in
+ #elif defined(CONFIG_60D)
+     if (self == EVF_STATE && input == 5 && old_state == 5) // evfReadOutDoneInterrupt
+         _lv_vsync_signal();
+-#elif defined(CONFIG_600D)
++#elif defined(CONFIG_600D) || defined(CONFIG_1200D)
+     if (self == EVF_STATE && old_state == 5) {  
+         //600D Goes 3 - 4 - 5 5 and 3 ever 1/2 frame
+         _lv_vsync_signal();
+-- 
+2.56.1
+

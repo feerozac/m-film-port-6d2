@@ -1,0 +1,30 @@
+M-Film lens retract probe (EOS M, EF 50mm f/1.8 STM)
+=====================================================
+
+A TEST BUILD. It is M-Film Core with one thing added, and that thing has never run on a camera.
+
+What it tries
+-------------
+The EF 50mm f/1.8 STM stays where it was focused when the camera is turned off, so its front can
+stand out of the barrel. When you press the power button, this build holds Canon's power-off for up
+to 2.5 seconds, drives the lens to infinity (where it is shortest), and then lets the camera turn
+off as usual.
+
+What may go wrong
+-----------------
+Nobody has held Canon's power-off like this, or moved a lens just before it. The camera may hang
+while turning off: screen frozen or black, the light on. If it does, take the battery out, and put
+your usual M-Film build back on the card. Nothing is saved in the camera by this: a hang does not
+last past the battery.
+
+To try it
+---------
+1. Canon's menu: set Continuous AF to Disable (with it on, the lens is left alone).
+2. The lens switch on AF. Be on the shooting screen (LiveView), not in a menu or in playback.
+3. Focus on something near, 40-50 cm away, so the front stands out.
+4. Press the power button once and watch the lens. It tries once each time the camera is turned on.
+5. Do it three times: from near, from about 1 m, and from far.
+6. Send ML/RETRACT.TXT from the card, and say what you saw: did the front go in, how long did the
+   camera take to turn off, did anything hang.
+
+It does nothing with any other lens, with the lens on MF, or outside LiveView.

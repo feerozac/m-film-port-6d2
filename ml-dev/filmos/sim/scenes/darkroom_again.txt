@@ -1,0 +1,8 @@
+# Develop again (cardtest.sh, on the problem card once developed): up to roll 008, developed; RIGHT asks,
+# SET clears its prints and develops it again from its RAW files
+noroll
+open darkroom
+1300 up
+1900 right
+3000 set
+60000 end
