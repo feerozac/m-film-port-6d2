@@ -55,6 +55,11 @@ The camera side is free and open, for everyone.
 > round the lamps, and **Nighthawk 3200**, a red-forward panchromatic B&W that brings
 > lamplit faces up bright against ink-black streets.
 >
+> If the camera ever shows **"Crash detected — log file saved"**, the roll and its prints are
+> safe: restart the camera and develop again, and the prints already made are skipped. A watch
+> task writes what the film OS was doing at that moment to `ML/FILMROLL.LOG` (debug log on or
+> off); send that file and the card root's `CRASH*.LOG` files with any report.
+>
 > A built zip is in [`dist/mfilm-6d2-111-0.3.0_BETA.zip`](dist/mfilm-6d2-111-0.3.0_BETA.zip)
 > (`dist/SHA256SUMS` has its checksum), or build it yourself with a checkout of
 > [magiclantern_simplified](https://github.com/reticulatedpines/magiclantern_simplified) at

@@ -161,6 +161,65 @@ static void dbg(const char *fmt, ...)
     FIO_CloseFile(f);
 }
 
+/* ---------------------------------------------------------------- the watch */
+
+/* Three crashes while a roll developed (6D2, Dec 2026) were Canon's own:
+ * ASSERT 0 at TimeCode/TimeCodeMaster.c:467, from an interrupt finding a
+ * queue of Canon's full - some task of Canon's had not run for a long
+ * stretch. A like crash on a 200D (another film project) came with the
+ * port's task stopped for good inside a Canon call. So a watch task looks
+ * twice a second, and writes to ML/FILMROLL.LOG, debug log on or off:
+ * when ML has caught a Canon assert, what the film OS was in at that
+ * moment; and any camera call the film OS has sat in for over 3 s. The
+ * film OS notes each call on the way in and out (OP_IN, OP_OUT), and
+ * fos_port_sleep notes its working bursts: how long it computes between
+ * two rests, the longest burst of the develop being the best measure of
+ * how long the least of Canon's tasks can be kept waiting. */
+static volatile const char *port_op = "-"; /* the last thing asked of the camera */
+static volatile int port_op_ms;
+static volatile int port_op_in;         /* 1: still inside the call */
+#define OP_IN(what) do { port_op = (what); port_op_in = 1; port_op_ms = get_ms_clock(); } while (0)
+#define OP_OUT()    do { port_op_in = 0; } while (0)
+static int burst_from;                  /* when the film OS last came back from a rest */
+static int burst_max;                   /* its longest working burst this develop */
+static int dev_at;                      /* when the develop began */
+
+static void watch_say(const char *what, int now, const char *extra)
+{
+    FILE *f = FIO_CreateFileOrAppend("ML/FILMROLL.LOG");
+    if (!f) return;
+    my_fprintf(f, "%7d  %s: %s %s for %d ms; developing %d (%d min); burst %d ms, longest %d;"
+               " free %d + %d KB\n", now, what, port_op_in ? "in" : "last in", (const char *) port_op,
+               now - port_op_ms, dev_busy, dev_busy ? (now - dev_at) / 60000 : 0,
+               now - burst_from, burst_max,
+               GetFreeMemForMalloc() / 1024, GetFreeMemForAllocateMemory() / 1024);
+    if (extra && extra[0]) my_fprintf(f, "%s\n", extra);
+    FIO_CloseFile(f);
+}
+
+static void watch_task_fn(void *arg)
+{
+    (void) arg;
+    extern const char *get_assert_msg();
+    int assert_said = 0, op_said = 0;
+    while (1)
+    {
+        msleep(500);
+        int now = get_ms_clock();
+        const char *am = get_assert_msg();
+        if (am && am[0] && !assert_said)
+        {
+            assert_said = 1;
+            watch_say("CANON FAILED", now, am);
+        }
+        if (port_op_in && now - port_op_ms > 3000 && port_op_ms != op_said)
+        {
+            op_said = port_op_ms;
+            watch_say("STUCK", now, 0);
+        }
+    }
+}
+
 /* The camera waiting for a picture, the screen the film OS opens from.
  * On the EOS M that is LiveView; a DSLR (100D, 650D, 700D ...) is mostly
  * shot through its optical viewfinder, so there it is also Canon's shooting
@@ -1092,8 +1151,21 @@ static int rest_due(int ms, int now)
 
 void fos_port_sleep(int ms)
 {
-    if (rest_due(ms, get_ms_clock())) msleep(ms);
+    int t_in = get_ms_clock();
+    if (dev_busy && burst_from && t_in - burst_from > burst_max) burst_max = t_in - burst_from;
+    if (rest_due(ms, t_in)) msleep(ms);
     int now = get_ms_clock();
+    /* While a roll develops, one longer rest every other second besides the
+     * short ones: the least of Canon's tasks run only while the film OS
+     * rests, and in three crashes a queue one of them feeds had filled up
+     * (watch_task_fn). 150 of every 2000 ms: a develop ~8% longer. */
+    static int last_breath = 0;
+    if (dev_busy && now - last_breath > 2000)
+    {
+        msleep(150);
+        last_breath = now = get_ms_clock();
+    }
+    else if (!dev_busy) last_breath = now;
 
     /* the Canon dialog under us times out unless poked (CONFIG_MENU_TIMEOUT_FIX) */
     if (lv && now - ui_last_mode_poke > 2000)
@@ -1122,6 +1194,7 @@ void fos_port_sleep(int ms)
      * not on a camera that never keeps it (#73, hold_again) */
     int let_go = !canon_gui_front_buffer_disabled() && hold_again("film os");
     ui_overdrawn_check(let_go);
+    burst_from = get_ms_clock();        /* the working burst until the next rest (the watch) */
 }
 
 int fos_port_key()
@@ -1298,7 +1371,12 @@ void fos_port_present(const uint8_t *rows, int pitch, int y0, int y1)
         for (int x = 0; x < FOS_W; x++)
             dst[x] = fos_rgba[src[x]];
     }
-    if (y1 > y0) fos_rgba_flush();
+    if (y1 > y0)
+    {
+        OP_IN("refreshing the screen");
+        fos_rgba_flush();
+        OP_OUT();
+    }
 }
 
 #else /* DIGIC 4 and 5: the palette bitmap, read-back checks */
@@ -1406,7 +1484,10 @@ void *fos_port_open(const char *path, int write)
 {
     /* the path names its card; fos_lab looks on the other one itself */
     if (!path || !*path) return 0;
-    return write ? FIO_CreateFile(path) : FIO_OpenFile(path, O_RDONLY | O_SYNC);
+    OP_IN(write ? "creating a file" : "opening a file");
+    void *f = write ? FIO_CreateFile(path) : FIO_OpenFile(path, O_RDONLY | O_SYNC);
+    OP_OUT();
+    return f;
 }
 
 /* Canon reads files by DMA: into memory the CPU caches, it goes through
@@ -1436,7 +1517,9 @@ static int card_read(void *f, void *buf, int size);
 
 int fos_port_read(void *f, void *buf, int size)
 {
+    OP_IN("reading the card");
     int got = card_read(f, buf, size);
+    OP_OUT();
     if (got > 0) read_bytes += got;
     read_calls++;
     return got;
@@ -1473,7 +1556,9 @@ static int card_read(void *f, void *buf, int size)
 int fos_port_write(void *f, const void *buf, int size)
 {
     uint64_t t0 = get_us_clock();
+    OP_IN("writing the card");
     int put = FIO_WriteFile(f, buf, size);
+    OP_OUT();
     write_us += get_us_clock() - t0;
     if (put > 0) write_bytes += put;
     write_calls++;
@@ -1483,7 +1568,9 @@ int fos_port_write(void *f, const void *buf, int size)
 int fos_port_seek(void *f, int offset)
 {
     uint64_t t0 = get_us_clock();
+    OP_IN("seeking the card");
     int at = FIO_SeekSkipFile(f, offset, SEEK_SET);
+    OP_OUT();
     seek_us += get_us_clock() - t0;
     seek_calls++;
     return at == offset ? 0 : -1;
@@ -1491,7 +1578,9 @@ int fos_port_seek(void *f, int offset)
 
 void fos_port_close(void *f)
 {
+    OP_IN("closing a file");
     if (f) FIO_CloseFile(f);
+    OP_OUT();
     if (read_bytes >= 1024 * 1024)
     {
         int ms = (int) (read_us / 1000), all = (int) ((read_us + copy_us + seek_us) / 1000);
@@ -1759,7 +1848,9 @@ int fos_port_mkdir(const char *path)
  * gone afterwards, as a folder and as a file. */
 int fos_port_remove(const char *path)
 {
+    OP_IN("removing a file");
     FIO_RemoveFile(path);
+    OP_OUT();
     if (is_dir(path)) return -1;
     FILE *f = FIO_OpenFile(path, O_RDONLY | O_SYNC);
     if (f) FIO_CloseFile(f);
@@ -1768,14 +1859,18 @@ int fos_port_remove(const char *path)
 
 void *fos_port_alloc(int size)
 {
+    OP_IN("taking memory");
     void *p = tmp_malloc(size);
+    OP_OUT();
     if (!p) dbg("alloc: %d bytes failed", size);
     return p;
 }
 
 void fos_port_free(void *p)
 {
+    OP_IN("giving memory back");
     if (p) free(p);
+    OP_OUT();
 }
 
 /* memory that stays, for the chosen language's file: cached, as the fonts' is */
@@ -1986,7 +2081,9 @@ static void screen_dim(int on)
         FIO_WriteFile(f, &level, 1);
         FIO_CloseFile(f);
         dim_saved = level;
+        OP_IN("dimming the screen");
         set_backlight_level(1);
+        OP_OUT();
         dbg("screen: dimmed from %d", dim_saved);
     }
     else if (!on && dim_saved)
@@ -2023,11 +2120,21 @@ void fos_port_action(int action, int a, int b)
             rewind_roll();
             break;
         case FA_BUSY:
+            OP_IN("asking about powersave");
             if (a && !dev_busy) powersave_prohibit();
             if (!a && dev_busy) powersave_permit();
+            OP_OUT();
+            if (a && !dev_busy)
+            {
+                /* the watch's measures start afresh with each develop */
+                dev_at = get_ms_clock();
+                burst_from = dev_at;
+                burst_max = 0;
+            }
             dev_busy = a;
             dbg("darkroom: %s; memory free: malloc %d KB, AllocateMemory %d KB", a ? "developing" : "done",
                 GetFreeMemForMalloc() / 1024, GetFreeMemForAllocateMemory() / 1024);
+            if (!a) dbg("darkroom: longest working burst %d ms", burst_max);
             break;
         case FA_DIM:
             screen_dim(a);
@@ -2794,6 +2901,8 @@ static void filmroll_init()
         update_log_path();
     fos_ui_init();
     hud_palette_init();
+    /* above the film OS's 0x1a, so it still looks while the film OS works */
+    task_create("film_watch", 0x19, 0x2000, watch_task_fn, 0);
     dbg("init: M-Film " MFILM_VERSION ", fork build %s %s, roll %d loaded %d shot %d/%d, startup %d hud %d",
         __DATE__, __TIME__, roll_number, roll_loaded, frames_shot, roll_exposures,
         startup_picker, hud_enabled);
