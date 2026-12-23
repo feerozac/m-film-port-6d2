@@ -82,6 +82,14 @@ DESC = {
     "vision250d": "Cine daylight, soft movie colour",
     "vision500t": "Cine night film, tungsten blue",
     "verita200d": "Kodak's new cine daylight stock",
+    "xwkodachrome64": "X Weekly's best loved: 70s Kodachrome",
+    "xwpacificblues": "Deep summer blues, Classic Neg punch",
+    "xwvintagekodak": "1940s slides: bronze skin, cyan skies",
+    "xwreggiesportra": "Portra by way of Classic Chrome",
+    "xwsuperia800": "Superia 800 recipe, gritty and warm",
+    "classicchrome": "Fuji's muted documentary look",
+    "classicneg": "Superia as a simulation, punchy snaps",
+    "eterna": "Flat cinema colour, gentle highlights",
 }
 
 
@@ -191,4 +199,13 @@ LABELS = {
     "vision250d": vision3("250", (ORANGE, 185), "5207  250D"),
     "vision500t": vision3("500T", (VIOLET, 170), "5219"),
     "verita200d": L(STRIPES, (GRAY, 230), (GRAY, 230), (RED, 150), K, K, "KODAK", "VERITA", "200", "200D"),
+    # Fuji X Weekly recipes and the simulations they start from (films/fujirecipes.py)
+    "xwkodachrome64": L(BAND, YEL, (RED, 148), (RED, 148), W, K, "X WEEKLY RECIPE", "KODACHROME", "64", "CLASSIC CHROME"),
+    "xwpacificblues": L(STRIPES, (BLUE, 110), (BLUE, 110), W, W, W, "X WEEKLY RECIPE", "PACIFIC", "200", "BLUES"),
+    "xwvintagekodak": L(BAND, YEL, (RED, 120), (RED, 120), W, K, "X WEEKLY RECIPE", "KODACHROME", "100", "VINTAGE"),
+    "xwreggiesportra": L(CAP, (GRAY, 226), YEL, KRED, K, K, "X WEEKLY RECIPE", "PORTRA", "400", "REGGIE'S"),
+    "xwsuperia800": L(BAND, (GREEN, 140), (VIOLET, 100), W, W, W, "X WEEKLY RECIPE", "SUPERIA", "800", "CLASSIC NEG"),
+    "classicchrome": L(BAND, (GRAY, 48), (GRAY, 24), W, W, W, "FUJIFILM SIMULATION", "CLASSIC", "200", "CHROME"),
+    "classicneg": L(BAND, (GREEN, 140), (GRAY, 24), W, W, W, "FUJIFILM SIMULATION", "CLASSIC", "400", "NEG"),
+    "eterna": L(STRIPES, (GRAY, 48), (GRAY, 48), (BLUE, 140), W, W, "FUJIFILM SIMULATION", "ETERNA", "250", "CINEMA"),
 }

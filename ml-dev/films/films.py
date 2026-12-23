@@ -122,6 +122,9 @@ FILMS["cinestill400t"] = dict(
 FILMS.update(FILM_LUTS)
 FILMS.update(SPEKTRA)       # the film stocks on the shelf only from spektrafilm (spektra.py)
 
+from fujirecipes import RECIPES         # noqa: E402  (Fuji X Weekly recipes as stocks)
+FILMS.update(RECIPES)
+
 # What a film stock stands for, where it is not a real camera film that can be measured against a roll of
 # itself (#120). OWN: M-Film's own inventions, which stand for no real film. IMPRESSION: infrared film, which a
 # Canon with its infrared filter in place does not record as the film does, so no look built from its frame can

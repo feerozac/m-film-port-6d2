@@ -20,7 +20,7 @@ out/FOSFONT.BIN: ../fos_font.c ../tools/fontblob.c ../fos_gfx.h
 	./out/fontblob $@
 
 # the films beyond the built-in ones, as the camera finds them on its card (ML/DATA/FOSFILMS.BIN)
-out/FOSFILMS.BIN: ../tools/genfilms.py ../tools/catalog.py ../../films/films.py ../../films/filmluts.py ../fos_film.c
+out/FOSFILMS.BIN: ../tools/genfilms.py ../tools/catalog.py ../../films/films.py ../../films/filmluts.py ../../films/fujirecipes.py ../fos_film.c
 	mkdir -p out
 	python3 ../tools/genfilms.py $@
 

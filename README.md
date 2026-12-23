@@ -40,6 +40,15 @@ The camera side is free and open, for everyone.
 > develops rolls pushed +1 or +2 stops, for film shot above box speed — contrast and grain rise,
 > as a lab's longer development gives, and a slide comes up a stop a push besides.
 >
+> And it adds **Fuji X Weekly recipes** as film stocks on the shelf: five of
+> [fujixweekly.com](https://fujixweekly.com/)'s most loved recipes (Kodachrome 64, Pacific Blues,
+> Vintage Kodachrome, Reggie's Portra, Fujicolor Superia 800) and the Fujifilm simulations they
+> start from (Classic Chrome, Classic Negative, Eterna), translated "in the style of" into the
+> darkroom's film model. To add more, copy an entry in
+> [`ml-dev/films/fujirecipes.py`](ml-dev/films/fujirecipes.py) — it takes a recipe page's own
+> settings (simulation, white balance shift, highlight/shadow tone, colour, grain, exposure) —
+> give it a description and label in `ml-dev/filmos/tools/catalog.py`, and rebuild.
+>
 > A built zip is in [`dist/mfilm-6d2-111-0.3.0_BETA.zip`](dist/mfilm-6d2-111-0.3.0_BETA.zip)
 > (`dist/SHA256SUMS` has its checksum), or build it yourself with a checkout of
 > [magiclantern_simplified](https://github.com/reticulatedpines/magiclantern_simplified) at
