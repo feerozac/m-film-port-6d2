@@ -49,6 +49,12 @@ The camera side is free and open, for everyone.
 > settings (simulation, white balance shift, highlight/shadow tone, colour, grain, exposure) —
 > give it a description and label in `ml-dev/filmos/tools/catalog.py`, and rebuild.
 >
+> For night street photography the fork ships the **Night Series**, two of M-Film's own
+> stocks at EI 3200 with bold grain: **Nocturne 3200**, a tungsten colour negative that
+> renders streetlamps and neon true, lifts the shadows murky and a touch blue, and blooms
+> round the lamps, and **Nighthawk 3200**, a red-forward panchromatic B&W that brings
+> lamplit faces up bright against ink-black streets.
+>
 > A built zip is in [`dist/mfilm-6d2-111-0.3.0_BETA.zip`](dist/mfilm-6d2-111-0.3.0_BETA.zip)
 > (`dist/SHA256SUMS` has its checksum), or build it yourself with a checkout of
 > [magiclantern_simplified](https://github.com/reticulatedpines/magiclantern_simplified) at

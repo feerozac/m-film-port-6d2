@@ -119,6 +119,26 @@ FILMS["cinestill400t"] = dict(
     lut="cinestill400t.slog3.cube", lut_space="slog3",
 )
 
+# The Night Series: M-Film's own stocks for night street photography, EI 3200.
+# Nocturne is a tungsten colour negative: streetlamps and neon render true, its
+# shadows lift murky and a touch blue, and lamps bloom (hal_thr below the other
+# colour stocks). Nighthawk is a red-forward panchromatic B&W: lamplit faces
+# come up bright, the night sky stays ink, the grain is bold but not Delta-coarse.
+FILMS["nocturne3200"] = dict(
+    name="M-Film Nocturne 3200", iso=3200, kind="neg", short="Nocturne3200", balance=3200, ev=0.3, sat=0.92,
+    contrast=(0.162, 0.168, 0.156), pivot=(-0.08, 0.0, -0.04),
+    black=(0.034, 0.033, 0.042), white=(0.96, 0.95, 0.93),
+    hues=[("red", "orange", 0.10, 1.10), ("cyan", "blue", 0.12, 1.05),
+          ("green", "cyan", 0.10, 0.90)],
+    halation=0.01, hal_thr=0.88, grain=0.042, grain_size=1.5, soft=0.85,
+)
+FILMS["nighthawk3200"] = dict(
+    name="M-Film Nighthawk 3200", iso=3200, kind="bw", short="Nighthawk3200", balance=5500, ev=0.3,
+    mono=(0.46, 0.44, 0.10),
+    contrast=(0.21,), pivot=(0.12,), black=(0.015,), white=(0.97,),
+    halation=0.01, hal_thr=0.90, grain=0.05, grain_size=1.55, soft=0.7,
+)
+
 FILMS.update(FILM_LUTS)
 FILMS.update(SPEKTRA)       # the film stocks on the shelf only from spektrafilm (spektra.py)
 
@@ -129,7 +149,7 @@ FILMS.update(RECIPES)
 # itself (#120). OWN: M-Film's own inventions, which stand for no real film. IMPRESSION: infrared film, which a
 # Canon with its infrared filter in place does not record as the film does, so no look built from its frame can
 # match. Every other film stock is "in the style of" its film until a paired shot measures it (states.py).
-OWN = {"cinestill400t"}
+OWN = {"cinestill400t", "nocturne3200", "nighthawk3200"}
 IMPRESSION = {"hie", "ir400"}
 
 

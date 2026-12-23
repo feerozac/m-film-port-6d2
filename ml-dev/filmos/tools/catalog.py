@@ -90,6 +90,9 @@ DESC = {
     "classicchrome": "Fuji's muted documentary look",
     "classicneg": "Superia as a simulation, punchy snaps",
     "eterna": "Flat cinema colour, gentle highlights",
+    # the Night Series, M-Film's own night street stocks (films/films.py)
+    "nocturne3200": "Tungsten colour for neon and lamplit streets",
+    "nighthawk3200": "Night street B&W, inky blacks, lamplight glow",
 }
 
 
@@ -208,4 +211,7 @@ LABELS = {
     "classicchrome": L(BAND, (GRAY, 48), (GRAY, 24), W, W, W, "FUJIFILM SIMULATION", "CLASSIC", "200", "CHROME"),
     "classicneg": L(BAND, (GREEN, 140), (GRAY, 24), W, W, W, "FUJIFILM SIMULATION", "CLASSIC", "400", "NEG"),
     "eterna": L(STRIPES, (GRAY, 48), (GRAY, 48), (BLUE, 140), W, W, "FUJIFILM SIMULATION", "ETERNA", "250", "CINEMA"),
+    # the Night Series, M-Film's own night street stocks (films/films.py)
+    "nocturne3200": L(STRIPES, (GRAY, 20), (GRAY, 20), (VIOLET, 170), W, (AMBER, 200), "M-FILM NIGHT SERIES", "NOCTURNE", "3200", "TUNGSTEN"),
+    "nighthawk3200": L(BAND, K, (GRAY, 48), (AMBER, 200), W, W, "M-FILM NIGHT SERIES", "NIGHTHAWK", "3200", "PANCHROMATIC", leader=50),
 }
