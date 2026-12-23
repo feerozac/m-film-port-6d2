@@ -1398,3 +1398,9 @@ Superia als simulatie, pittige kleuren
 
 Flat cinema colour, gentle highlights
 Vlakke cinemakleur, zachte hooglichten
+
+Tungsten colour for neon and lamplit streets
+Kunstlichtkleur voor neon en lantaarnstraten
+
+Night street B&W, inky blacks, lamplight glow
+Nachtstraat-Z/W, inktzwart, lantaarngloed

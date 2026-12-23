@@ -1398,3 +1398,9 @@ Superia en simulation, couleurs punchy
 
 Flat cinema colour, gentle highlights
 Couleur cinéma plate, hautes lumières douces
+
+Tungsten colour for neon and lamplit streets
+Couleur tungstène pour néons et rues éclairées
+
+Night street B&W, inky blacks, lamplight glow
+N&B de nuit, noirs d'encre, halo des réverbères

@@ -1398,3 +1398,9 @@ Superia som simulering, friske farger
 
 Flat cinema colour, gentle highlights
 Flat kinofarge, myke høylys
+
+Tungsten colour for neon and lamplit streets
+Tungsten-farger for neon og gatelys
+
+Night street B&W, inky blacks, lamplight glow
+Nattgate-S/H, blekksvarte skygger, lykteglød

@@ -1398,3 +1398,9 @@ Superia como simulación, color con pegada
 
 Flat cinema colour, gentle highlights
 Color cine plano, luces suaves
+
+Tungsten colour for neon and lamplit streets
+Color tungsteno para neones y calles con farolas
+
+Night street B&W, inky blacks, lamplight glow
+B/N nocturno, negros de tinta, brillo de farolas

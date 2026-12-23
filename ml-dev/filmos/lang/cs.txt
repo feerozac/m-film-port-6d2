@@ -1398,3 +1398,9 @@ Superia jako simulace, řízné barvy
 
 Flat cinema colour, gentle highlights
 Plochá filmová barva, jemná světla
+
+Tungsten colour for neon and lamplit streets
+Wolframové barvy pro neony a lampy ulic
+
+Night street B&W, inky blacks, lamplight glow
+Noční ulice v ČB, inkoustová čerň, zář lamp

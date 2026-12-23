@@ -1398,3 +1398,9 @@ Superia ως προσομοίωση, ζωηρά χρώματα
 
 Flat cinema colour, gentle highlights
 Επίπεδο σινεμά χρώμα, απαλά φώτα
+
+Tungsten colour for neon and lamplit streets
+Χρώματα βολφραμίου για νέον και φωτισμένους δρόμους
+
+Night street B&W, inky blacks, lamplight glow
+Νυχτερινό ασπρόμαυρο, βαθιά μαύρα, λάμψη φαναριών

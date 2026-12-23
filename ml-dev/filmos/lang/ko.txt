@@ -1398,3 +1398,9 @@ Superia as a simulation, punchy snaps
 
 Flat cinema colour, gentle highlights
 플랫한 시네마 컬러, 부드러운 하이라이트
+
+Tungsten colour for neon and lamplit streets
+네온과 가로등 거리를 위한 텅스텐 컬러
+
+Night street B&W, inky blacks, lamplight glow
+밤거리 흑백, 짙은 검정, 가로등 번짐

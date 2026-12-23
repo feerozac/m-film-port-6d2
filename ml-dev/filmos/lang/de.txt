@@ -1398,3 +1398,9 @@ Superia als Simulation, knackige Farben
 
 Flat cinema colour, gentle highlights
 Flache Kinofarben, sanfte Lichter
+
+Tungsten colour for neon and lamplit streets
+Kunstlichtfarben für Neon und Laternenstraßen
+
+Night street B&W, inky blacks, lamplight glow
+Nachtstraßen-S/W, tiefes Schwarz, Laternenglühen

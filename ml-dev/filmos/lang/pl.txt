@@ -1398,3 +1398,9 @@ Superia jako symulacja, żywe kolory
 
 Flat cinema colour, gentle highlights
 Płaski kinowy kolor, miękkie światła
+
+Tungsten colour for neon and lamplit streets
+Kolory wolframowe dla neonów i latarni
+
+Night street B&W, inky blacks, lamplight glow
+Nocna ulica w CzB, atramentowa czerń, blask latarni

@@ -1398,3 +1398,9 @@ Superia som simulering, käcka färger
 
 Flat cinema colour, gentle highlights
 Platt biofärg, mjuka högdagrar
+
+Tungsten colour for neon and lamplit streets
+Tungstenfärg för neon och lyktgator
+
+Night street B&W, inky blacks, lamplight glow
+Nattgata i svartvitt, bläcksvart, lyktsken

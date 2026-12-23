@@ -1398,3 +1398,9 @@ Superia szimulációként, ütős színek
 
 Flat cinema colour, gentle highlights
 Lapos mozi szín, lágy csúcsfények
+
+Tungsten colour for neon and lamplit streets
+Volfrám színek neonhoz és lámpafényes utcákhoz
+
+Night street B&W, inky blacks, lamplight glow
+Éjszakai utcai FF, tintafekete, lámpafény

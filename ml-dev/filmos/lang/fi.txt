@@ -1398,3 +1398,9 @@ Superia simulaationa, napakat värit
 
 Flat cinema colour, gentle highlights
 Lattea elokuvaväri, pehmeät huippuvalot
+
+Tungsten colour for neon and lamplit streets
+Volframivärit neonille ja lyhtykaduille
+
+Night street B&W, inky blacks, lamplight glow
+Yökadun mustavalko, syvät mustat, lyhtyjen hehku

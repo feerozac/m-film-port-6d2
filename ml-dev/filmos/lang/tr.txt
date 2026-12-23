@@ -1398,3 +1398,9 @@ Simülasyon olarak Superia, canlı renkler
 
 Flat cinema colour, gentle highlights
 Düz sinema rengi, yumuşak parlak alanlar
+
+Tungsten colour for neon and lamplit streets
+Neon ve sokak lambaları için tungsten renkler
+
+Night street B&W, inky blacks, lamplight glow
+Gece sokağı S/B, mürekkep siyahı, lamba parıltısı

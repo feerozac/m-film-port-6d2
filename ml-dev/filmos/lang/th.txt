@@ -1398,3 +1398,9 @@ Superia ในร่างซิมูเลชัน สีจัดจ้า�
 
 Flat cinema colour, gentle highlights
 สีหนังแบบแบน ไฮไลต์นุ่ม
+
+Tungsten colour for neon and lamplit streets
+สีทังสเตนสำหรับนีออนและถนนแสงไฟ
+
+Night street B&W, inky blacks, lamplight glow
+ขาวดำถนนยามค่ำ ดำสนิท แสงโคมไฟเรืองรอง

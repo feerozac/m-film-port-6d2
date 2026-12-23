@@ -1398,3 +1398,9 @@ Superia как симуляция, сочные цвета
 
 Flat cinema colour, gentle highlights
 Плоский киноцвет, мягкие света
+
+Tungsten colour for neon and lamplit streets
+Вольфрамовый цвет для неона и фонарных улиц
+
+Night street B&W, inky blacks, lamplight glow
+Ночная улица в ч/б: чернильные тени, свет фонарей
