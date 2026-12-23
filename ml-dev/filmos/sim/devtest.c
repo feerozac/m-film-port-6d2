@@ -7,6 +7,8 @@
  * out.ppm is the print as the screen would show it.
  * FOS_SIZE=1|2 the bigger print as the JPEG (FOS_JPEG), FOS_ZOOM its zoom
  * file, FOS_STAMP=1 the date on it, FOS_MEM_KB a camera short of memory.
+ * FOS_FRAME, FOS_DATE, FOS_FSTOP the frame's own number, time and aperture
+ * for the stamp (the desktop darkroom passes the roll log's).
  * FOS_DUMP_LIN=file the picture before the scanner and the film, scene-linear
  * sRGB (colourtest.py compares it with LibRaw's).
  * FOS_LUT_DIR=dir the films' tables, as the card's ML/DARKROOM has them
@@ -164,7 +166,12 @@ int main(int argc, char **argv)
     if (getenv("FOS_MIX")) { fos_dev_cache(""); fos_dev_table(film); }
     if (getenv("FOS_HWDEC")) fos_dev_hwdec(&hw_standin);
     int t0 = fos_port_ms(), steps = 0, p = 0;
-    struct fos_dev *d = fos_dev_start(argv[a], argv[a + 1], film, 1, "2026-10-22 17:45", "2.8");
+    /* FOS_FRAME, FOS_DATE, FOS_FSTOP: the frame's own number, time and aperture
+     * (the roll log's), for the print's stamp; the darkroom app passes them */
+    int frame_no = getenv("FOS_FRAME") ? atoi(getenv("FOS_FRAME")) : 1;
+    const char *date = getenv("FOS_DATE") ? getenv("FOS_DATE") : "2026-10-22 17:45";
+    const char *fstop = getenv("FOS_FSTOP") ? getenv("FOS_FSTOP") : "2.8";
+    struct fos_dev *d = fos_dev_start(argv[a], argv[a + 1], film, frame_no, date, fstop);
     /* FOS_JPEG: the full-colour frame as a JPEG too, as the camera writes it to DCIM */
     if (getenv("FOS_JPEG")) fos_dev_jpeg(d, getenv("FOS_JPEG"));
     /* FOS_SIZE=1|2: the bigger print (M, L) as the JPEG, FOS_ZOOM: its zoom file; FOS_STAMP=1: the date on it */

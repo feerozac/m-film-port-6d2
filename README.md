@@ -55,6 +55,18 @@ The camera side is free and open, for everyone.
 > round the lamps, and **Nighthawk 3200**, a red-forward panchromatic B&W that brings
 > lamplit faces up bright against ink-black streets.
 >
+> **Developing on the computer:** the `darkroom/` folder holds the M-Film Darkroom, a small
+> desktop app that develops your rolls from the SD card through the *same* C darkroom the
+> camera runs — identical prints, under a second a frame instead of ~35 s, and no battery
+> spent. It reads the rolls the camera logged (`DCIM/*/ROLL_nnn.TXT`), lets you pick a push
+> per roll (defaulting to the camera's own setting), and writes the JPEGs with each frame's
+> film, time and aperture in the EXIF to `~/Pictures/M-Film/`. The card is never written:
+> the camera still sees the roll as undeveloped, so you can develop in camera too.
+>
+> To run it: clone this repository, then `./darkroom/darkroom.sh` (it needs Python 3 and a
+> C compiler once — on macOS, `xcode-select --install`). It builds the engine and opens the
+> app in your browser at `127.0.0.1:8977`; everything stays on your computer.
+>
 > If the camera ever shows **"Crash detected — log file saved"**, the roll and its prints are
 > safe: restart the camera and develop again, and the prints already made are skipped. A watch
 > task writes what the film OS was doing at that moment to `ML/FILMROLL.LOG` (debug log on or

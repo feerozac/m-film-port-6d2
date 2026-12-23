@@ -1,0 +1,419 @@
+#!/usr/bin/env python3
+"""M-Film Darkroom: develop your rolls on the computer.
+
+A small local web app. It reads an SD card (or any copy of one), finds the
+rolls the camera logged (DCIM/*/ROLL_nnn.TXT), and develops each frame's CR2
+through the same C darkroom the camera runs (ml-dev/filmos/sim/devtest), so
+the prints match the camera's - just minutes instead of half an hour, and no
+battery spent. The camera's card state is never written: the camera still
+sees the roll as undeveloped, and you can develop there too.
+
+    ./darkroom.sh            builds the engine if needed and opens the app
+    python3 app.py           the same, if the engine is already built
+
+Everything stays on this computer: the server listens on 127.0.0.1 only.
+"""
+
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import threading
+import webbrowser
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+REPO = HERE.parent
+ENGINE = REPO / "ml-dev" / "filmos" / "sim" / "out" / "devtest"
+FILMS_BIN = ENGINE.parent / "FOSFILMS.BIN"     # the films beyond the built-in eight
+TABLES = HERE / ".tables"
+PORT = 8977
+
+
+def engine_env(**extra):
+    env = os.environ.copy()
+    env["FOS_FILMS"] = str(FILMS_BIN)
+    env.update(extra)
+    return env
+
+# ---------------------------------------------------------------- films
+
+def load_films():
+    """key -> dict(name, iso, kind) from the repo's film list; {} if that fails."""
+    try:
+        sys.path.insert(0, str(REPO / "ml-dev" / "films"))
+        from films import FILMS  # noqa: PLC0415
+        return {k: dict(name=f["name"], iso=f["iso"], kind=f.get("kind", "neg")) for k, f in FILMS.items()}
+    except Exception as e:  # the app still works, with bare film keys
+        print(f"films.py not readable ({e}); showing film keys only", file=sys.stderr)
+        return {}
+
+
+FILMS = load_films()
+
+# ---------------------------------------------------------------- the card
+
+FRAME_RE = re.compile(r"^(\d+)\s+(\S+\.(?:CR2|cr2))\s+(\d{4}-\d{2}-\d{2} \d{2}:\d{2}):\d{2}\s+f/(\S+)")
+
+
+def parse_roll(path):
+    """One ROLL_nnn.TXT -> dict; None if it isn't a roll log."""
+    roll = dict(log=str(path), roll=0, film="", exposures=0, loaded="", frames=[], rewound=False)
+    try:
+        text = path.read_text(errors="replace")
+    except OSError:
+        return None
+    for line in text.splitlines():
+        line = line.strip()
+        if line.startswith("roll ="):
+            roll["roll"] = int(line.split("=")[1])
+        elif line.startswith("film ="):
+            roll["film"] = line.split("=")[1].strip()
+        elif line.startswith("exposures ="):
+            roll["exposures"] = int(line.split("=")[1])
+        elif line.startswith("loaded ="):
+            roll["loaded"] = line.split("=", 1)[1].strip()
+        elif line.startswith("# rewound"):
+            roll["rewound"] = True
+        else:
+            m = FRAME_RE.match(line)
+            if m:
+                roll["frames"].append(dict(no=int(m.group(1)), file=m.group(2),
+                                           time=m.group(3), fstop=m.group(4)))
+    return roll if roll["film"] and roll["frames"] else None
+
+
+def scan_card(card):
+    """Every roll on the card, newest first, each frame located on disk."""
+    card = Path(card).expanduser()
+    dcim = card / "DCIM"
+    if not dcim.is_dir():
+        raise FileNotFoundError(f"no DCIM folder in {card}")
+    raws = {}
+    for folder in sorted(dcim.iterdir()):
+        if folder.is_dir():
+            for f in folder.iterdir():
+                if f.suffix.lower() == ".cr2":
+                    raws[f.name.upper()] = f
+    rolls = []
+    for log in sorted(dcim.glob("*/ROLL_*.TXT")) + sorted(dcim.glob("*/roll_*.txt")):
+        r = parse_roll(log)
+        if not r:
+            continue
+        film = FILMS.get(r["film"], {})
+        r["film_name"] = film.get("name", r["film"])
+        r["iso"] = film.get("iso", 0)
+        r["kind"] = film.get("kind", "neg")
+        found = 0
+        for fr in r["frames"]:
+            p = raws.get(fr["file"].upper())
+            fr["path"] = str(p) if p else ""
+            found += 1 if p else 0
+        r["found"] = found
+        rolls.append(r)
+    rolls.sort(key=lambda r: r["roll"], reverse=True)
+    return rolls
+
+
+def card_push(card):
+    """The camera's own Push process setting, as the develop default."""
+    cfg = Path(card).expanduser() / "ML" / "SETTINGS" / "FILMOS.CFG"
+    try:
+        for line in cfg.read_text(errors="replace").splitlines():
+            if "filmroll.push" in line and "=" in line:
+                return max(0, min(2, int(line.split("=")[1])))
+    except (OSError, ValueError):
+        pass
+    return 0
+
+# ---------------------------------------------------------------- the job
+
+job = dict(running=False, roll=0, film="", done=0, total=0, current="",
+           out="", errors=[], prints=[])
+job_lock = threading.Lock()
+
+
+def make_tables():
+    """The films' colour tables, from this repo's own film list (0.3 s)."""
+    if TABLES.is_dir():
+        shutil.rmtree(TABLES)
+    TABLES.mkdir(parents=True)
+    subprocess.run([str(ENGINE), "-T", str(TABLES)], check=True, env=engine_env())
+
+
+def develop_roll(roll, push, outdir):
+    short = re.sub(r"[^A-Za-z0-9]+", "", roll["film_name"].split(" ", 1)[-1]) or roll["film"]
+    out = Path(outdir).expanduser() / f"Roll {roll['roll']:03d} {short}"
+    out.mkdir(parents=True, exist_ok=True)
+    shutil.copy(roll["log"], out / Path(roll["log"]).name)
+    with job_lock:
+        job.update(running=True, roll=roll["roll"], film=roll["film_name"], done=0,
+                   total=len([f for f in roll["frames"] if f["path"]]),
+                   current="", out=str(out), errors=[], prints=[])
+    try:
+        for fr in roll["frames"]:
+            if not fr["path"]:
+                with job_lock:
+                    job["errors"].append(f"frame {fr['no']}: {fr['file']} is not on the card")
+                continue
+            name = f"{roll['roll']:03d}-{fr['no']:02d}.jpg"
+            with job_lock:
+                job["current"] = f"frame {fr['no']} · {fr['file']}"
+            env = engine_env(FOS_LUT_DIR=str(TABLES), FOS_SIZE="2", FOS_JPEG=str(out / name),
+                             FOS_PUSH=str(push), FOS_FRAME=str(fr["no"]),
+                             FOS_DATE=fr["time"], FOS_FSTOP=fr["fstop"])
+            with tempfile.NamedTemporaryFile(suffix=".fop", delete=False) as t:
+                fop = t.name
+            try:
+                p = subprocess.run([str(ENGINE), "-f", roll["film"], fr["path"], fop],
+                                   env=env, capture_output=True, text=True, timeout=300)
+                if p.returncode != 0:
+                    err = (p.stderr or p.stdout).strip().splitlines()
+                    with job_lock:
+                        job["errors"].append(f"frame {fr['no']}: {err[-1] if err else 'failed'}")
+                else:
+                    with job_lock:
+                        job["done"] += 1
+                        job["prints"].append(name)
+            finally:
+                try:
+                    os.unlink(fop)
+                except OSError:
+                    pass
+    except Exception as e:
+        with job_lock:
+            job["errors"].append(str(e))
+    finally:
+        with job_lock:
+            job.update(running=False, current="")
+
+# ---------------------------------------------------------------- the server
+
+PAGE = r"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M-Film Darkroom</title>
+<style>
+:root { --bg:#16100e; --panel:#221813; --ink:#e8ddd2; --dim:#a08d7c; --red:#c8401e; --amber:#e0a458; }
+* { box-sizing:border-box; margin:0; }
+body { background:var(--bg); color:var(--ink); font:15px/1.5 -apple-system,"Segoe UI",sans-serif; padding:24px; max-width:1100px; margin:0 auto; }
+h1 { font-size:22px; letter-spacing:.14em; font-weight:600; }
+h1 small { color:var(--red); letter-spacing:.2em; }
+p.sub { color:var(--dim); margin:4px 0 20px; }
+.bar { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:22px; }
+input[type=text] { flex:1; min-width:240px; background:var(--panel); color:var(--ink); border:1px solid #3a2c22; border-radius:8px; padding:10px 12px; font-size:15px; }
+button { background:var(--red); color:#fff; border:0; border-radius:8px; padding:10px 18px; font-size:15px; cursor:pointer; }
+button:disabled { opacity:.45; cursor:default; }
+button.quiet { background:#3a2c22; }
+.roll { background:var(--panel); border:1px solid #3a2c22; border-radius:12px; padding:16px 18px; margin-bottom:14px; }
+.roll .head { display:flex; gap:14px; align-items:baseline; flex-wrap:wrap; }
+.roll b { font-size:17px; }
+.roll .film { color:var(--amber); }
+.roll .meta { color:var(--dim); font-size:13px; }
+.roll .act { display:flex; gap:10px; align-items:center; margin-top:10px; flex-wrap:wrap; }
+select { background:#3a2c22; color:var(--ink); border:0; border-radius:8px; padding:8px 10px; font-size:14px; }
+.warn { color:var(--amber); font-size:13px; }
+.err { color:#e07050; font-size:13px; white-space:pre-wrap; }
+#prog { display:none; background:var(--panel); border:1px solid #3a2c22; border-radius:12px; padding:16px 18px; margin-bottom:14px; }
+.track { background:#0f0a08; border-radius:6px; height:10px; overflow:hidden; margin:10px 0; }
+.fill { background:var(--red); height:100%; width:0; transition:width .3s; }
+.grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:10px; margin-top:12px; }
+.grid img { width:100%; border-radius:6px; display:block; }
+.out { color:var(--dim); font-size:13px; word-break:break-all; }
+.empty { color:var(--dim); padding:30px 0; text-align:center; }
+a { color:var(--amber); }
+</style></head><body>
+<h1>M-FILM <small>DARKROOM</small></h1>
+<p class="sub">Develop your rolls on this computer - the same darkroom the camera runs, minutes instead of half an hour.</p>
+<div class="bar">
+  <input id="card" type="text" placeholder="the SD card, e.g. /Volumes/EOS_DIGITAL">
+  <button id="scan">Look on the card</button>
+</div>
+<div id="prog"></div>
+<div id="rolls"><div class="empty">Put the card in (or point at a copied card folder) and press &ldquo;Look on the card&rdquo;.</div></div>
+<script>
+const $ = s => document.querySelector(s);
+let rolls = [], defPush = 0, polling = null;
+
+$('#card').value = localStorage.getItem('card') || '/Volumes/EOS_DIGITAL';
+
+async function api(path, body) {
+  const r = await fetch(path, body ? {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)} : {});
+  const j = await r.json();
+  if (!r.ok) throw new Error(j.error || r.statusText);
+  return j;
+}
+
+function esc(s) { return s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+
+function show() {
+  if (!rolls.length) { $('#rolls').innerHTML = '<div class="empty">No rolls on this card yet - shoot one first.</div>'; return; }
+  $('#rolls').innerHTML = rolls.map((r, i) => `
+    <div class="roll">
+      <div class="head">
+        <b>Roll ${String(r.roll).padStart(3,'0')}</b>
+        <span class="film">${esc(r.film_name)}</span>
+        <span class="meta">${r.frames.length} of ${r.exposures} frames · loaded ${esc(r.loaded)}${r.rewound ? ' · rewound' : ' · still in the camera'}</span>
+      </div>
+      ${r.found < r.frames.length ? `<div class="warn">${r.frames.length - r.found} frame(s) listed in the log are not on the card.</div>` : ''}
+      <div class="act">
+        <label class="meta">Push</label>
+        <select id="push${i}">
+          <option value="0" ${defPush==0?'selected':''}>none</option>
+          <option value="1" ${defPush==1?'selected':''}>+1 stop</option>
+          <option value="2" ${defPush==2?'selected':''}>+2 stops</option>
+        </select>
+        <button onclick="develop(${i})" ${r.found ? '' : 'disabled'}>Develop ${r.found} frames</button>
+      </div>
+    </div>`).join('');
+}
+
+async function scan() {
+  const card = $('#card').value.trim();
+  localStorage.setItem('card', card);
+  $('#rolls').innerHTML = '<div class="empty">Looking&hellip;</div>';
+  try {
+    const j = await api('/api/scan', {card});
+    rolls = j.rolls; defPush = j.push;
+    show();
+  } catch (e) { $('#rolls').innerHTML = `<div class="empty err">${esc(e.message)}</div>`; }
+}
+
+async function develop(i) {
+  const r = rolls[i];
+  try {
+    await api('/api/develop', {card: $('#card').value.trim(), roll: r.roll, push: +$(`#push${i}`).value});
+    poll();
+  } catch (e) { alert(e.message); }
+}
+
+async function poll() {
+  if (polling) return;
+  polling = setInterval(async () => {
+    const j = await api('/api/progress');
+    const p = $('#prog');
+    p.style.display = 'block';
+    const pct = j.total ? Math.round(100 * j.done / j.total) : 0;
+    p.innerHTML = `
+      <b>Roll ${String(j.roll).padStart(3,'0')}</b> <span class="film">${esc(j.film)}</span>
+      <span class="meta">${j.running ? esc(j.current) : (j.done ? 'developed' : '')}</span>
+      <div class="track"><div class="fill" style="width:${pct}%"></div></div>
+      <div class="meta">${j.done} of ${j.total} prints</div>
+      ${j.errors.length ? `<div class="err">${j.errors.map(esc).join('\n')}</div>` : ''}
+      <div class="out">${esc(j.out)}</div>
+      <div class="grid">${j.prints.map(n => `<a href="/api/print/${encodeURIComponent(n)}" target="_blank"><img src="/api/print/${encodeURIComponent(n)}"></a>`).join('')}</div>`;
+    if (!j.running) { clearInterval(polling); polling = null; }
+  }, 700);
+}
+
+$('#scan').onclick = scan;
+api('/api/progress').then(j => { if (j.running) poll(); });
+</script></body></html>
+"""
+
+
+class Handler(BaseHTTPRequestHandler):
+    def _json(self, obj, code=200):
+        body = json.dumps(obj).encode()
+        self.send_response(code)
+        self.send_header("Content-Type", "application/json")
+        self.send_header("Content-Length", str(len(body)))
+        self.end_headers()
+        self.wfile.write(body)
+
+    def _cross_site(self):
+        sfs = self.headers.get("Sec-Fetch-Site")
+        return sfs is not None and sfs not in ("same-origin", "none")
+
+    def do_GET(self):
+        if self.path == "/":
+            body = PAGE.encode()
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+        elif self.path == "/api/progress":
+            with job_lock:
+                self._json(dict(job))
+        elif self.path.startswith("/api/print/"):
+            name = os.path.basename(self.path[len("/api/print/"):])
+            with job_lock:
+                out = job["out"]
+            p = Path(out) / name
+            if not out or not p.is_file() or p.suffix != ".jpg":
+                self._json(dict(error="no such print"), 404)
+                return
+            data = p.read_bytes()
+            self.send_response(200)
+            self.send_header("Content-Type", "image/jpeg")
+            self.send_header("Content-Length", str(len(data)))
+            self.end_headers()
+            self.wfile.write(data)
+        else:
+            self._json(dict(error="not found"), 404)
+
+    def do_POST(self):
+        if self._cross_site():
+            self._json(dict(error="cross-site request refused"), 403)
+            return
+        try:
+            n = int(self.headers.get("Content-Length", 0))
+            req = json.loads(self.rfile.read(n) or b"{}")
+        except (ValueError, json.JSONDecodeError):
+            self._json(dict(error="bad request"), 400)
+            return
+        if self.path == "/api/scan":
+            try:
+                rolls = scan_card(req.get("card", ""))
+                self._json(dict(rolls=rolls, push=card_push(req.get("card", ""))))
+            except Exception as e:
+                self._json(dict(error=str(e)), 400)
+        elif self.path == "/api/develop":
+            with job_lock:
+                if job["running"]:
+                    self._json(dict(error="a roll is already developing"), 409)
+                    return
+            try:
+                rolls = scan_card(req.get("card", ""))
+                roll = next(r for r in rolls if r["roll"] == int(req.get("roll", -1)))
+            except StopIteration:
+                self._json(dict(error="no such roll"), 404)
+                return
+            except Exception as e:
+                self._json(dict(error=str(e)), 400)
+                return
+            push = max(0, min(2, int(req.get("push", 0))))
+            outdir = req.get("out") or str(Path.home() / "Pictures" / "M-Film")
+            threading.Thread(target=develop_roll, args=(roll, push, outdir), daemon=True).start()
+            self._json(dict(ok=True))
+        else:
+            self._json(dict(error="not found"), 404)
+
+    def log_message(self, *a):
+        pass
+
+
+def main():
+    if not ENGINE.is_file() or not FILMS_BIN.is_file():
+        print(f"the engine is not built yet: run  make -C {ENGINE.parent.parent} out/devtest out/FOSFILMS.BIN",
+              file=sys.stderr)
+        print("(or start the app with ./darkroom.sh, which builds it)", file=sys.stderr)
+        sys.exit(1)
+    make_tables()
+    srv = ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
+    url = f"http://127.0.0.1:{PORT}"
+    print(f"M-Film Darkroom: {url}  (Ctrl-C stops it)")
+    threading.Timer(0.4, lambda: webbrowser.open(url)).start()
+    try:
+        srv.serve_forever()
+    except KeyboardInterrupt:
+        pass
+
+
+if __name__ == "__main__":
+    main()
