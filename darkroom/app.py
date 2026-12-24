@@ -405,8 +405,18 @@ def main():
         print("(or start the app with ./darkroom.sh, which builds it)", file=sys.stderr)
         sys.exit(1)
     make_tables()
-    srv = ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
-    url = f"http://127.0.0.1:{PORT}"
+    srv = None
+    for port in range(PORT, PORT + 10):
+        try:
+            srv = ThreadingHTTPServer(("127.0.0.1", port), Handler)
+            break
+        except OSError:
+            print(f"port {port} is in use (the darkroom already open in another window?), trying {port + 1}",
+                  file=sys.stderr)
+    if not srv:
+        print(f"no free port between {PORT} and {PORT + 9}; is the darkroom already running?", file=sys.stderr)
+        sys.exit(1)
+    url = f"http://127.0.0.1:{port}"
     print(f"M-Film Darkroom: {url}  (Ctrl-C stops it)")
     threading.Timer(0.4, lambda: webbrowser.open(url)).start()
     try:
