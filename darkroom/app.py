@@ -167,10 +167,48 @@ def card_push(card):
         pass
     return 0
 
+def read_exif(path):
+    """Shutter, shooting ISO and focal length from the CR2's EXIF (a CR2 is a
+    little-endian TIFF, its IFDs near the start); {} when anything about the
+    file is unexpected - the contact strip then just shows less."""
+    try:
+        with open(path, "rb") as f:
+            data = f.read(65536)
+        if data[:4] != b"II*\0":
+            return {}
+        def u16(o): return int.from_bytes(data[o:o + 2], "little")
+        def u32(o): return int.from_bytes(data[o:o + 4], "little")
+        def entries(off):
+            for i in range(u16(off)):
+                e = off + 2 + 12 * i
+                yield u16(e), u16(e + 2), e + 8      # tag, type, value offset
+        def rational(vo):
+            p = u32(vo)
+            return u32(p), u32(p + 4)
+        exif_off = next((u32(vo) for tag, typ, vo in entries(u32(4)) if tag == 0x8769), 0)
+        if not exif_off:
+            return {}
+        out = {}
+        for tag, typ, vo in entries(exif_off):
+            if tag == 0x829A and typ == 5:           # ExposureTime
+                n, d = rational(vo)
+                if n and d:
+                    out["shutter"] = (f"1/{round(d / n)}" if n < d
+                                      else f"{n // d}s" if n % d == 0 else f"{n / d:.1f}s")
+            elif tag == 0x8827 and typ == 3:         # ISOSpeedRatings
+                out["iso"] = u16(vo)
+            elif tag == 0x920A and typ == 5:         # FocalLength
+                n, d = rational(vo)
+                if d:
+                    out["flen"] = f"{round(n / d)}mm"
+        return out
+    except Exception:
+        return {}
+
 # ---------------------------------------------------------------- the job
 
-job = dict(running=False, roll=0, film="", done=0, total=0, current="",
-           out="", errors=[], prints=[])
+job = dict(running=False, roll=0, film="", film_iso=0, push=0, done=0, total=0,
+           current="", out="", errors=[], prints=[])
 job_lock = threading.Lock()
 
 
@@ -188,7 +226,8 @@ def develop_roll(roll, push, outdir):
     out.mkdir(parents=True, exist_ok=True)
     shutil.copy(roll["log"], out / Path(roll["log"]).name)
     with job_lock:
-        job.update(running=True, roll=roll["roll"], film=roll["film_name"], done=0,
+        job.update(running=True, roll=roll["roll"], film=roll["film_name"],
+                   film_iso=roll["iso"], push=push, done=0,
                    total=len([f for f in roll["frames"] if f["path"]]),
                    current="", out=str(out), errors=[], prints=[])
     try:
@@ -215,7 +254,8 @@ def develop_roll(roll, push, outdir):
                 else:
                     with job_lock:
                         job["done"] += 1
-                        job["prints"].append(name)
+                        job["prints"].append(dict(name=name, no=fr["no"], time=fr["time"],
+                                                  fstop=fr["fstop"], **read_exif(fr["path"])))
             finally:
                 try:
                     os.unlink(fop)
@@ -261,8 +301,9 @@ select { background:#3a2c22; color:var(--ink); border:0; border-radius:8px; padd
 .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:10px; margin-top:12px; }
 .grid img { width:100%; border-radius:6px 6px 0 0; display:block; }
 .pr { background:#0f0a08; border-radius:6px; }
-.pr .row { display:flex; justify-content:space-between; align-items:center; padding:4px 8px; }
-.pr .row span { color:var(--dim); font-size:12px; }
+.pr .row { display:flex; justify-content:space-between; align-items:center; padding:4px 8px 0; }
+.pr .row span { color:var(--ink); font-size:12px; }
+.pr .exp { color:var(--dim); font-size:11px; padding:1px 8px 5px; letter-spacing:.02em; }
 a.save { color:var(--amber); font-size:12px; text-decoration:none; }
 a.save:hover { text-decoration:underline; }
 .saveall { margin-top:10px; }
@@ -369,21 +410,29 @@ async function poll() {
     const p = $('#prog');
     p.style.display = 'block';
     const pct = j.total ? Math.round(100 * j.done / j.total) : 0;
+    const ei = j.film_iso << j.push;
     p.innerHTML = `
       <b>Roll ${String(j.roll).padStart(3,'0')}</b> <span class="film">${esc(j.film)}</span>
+      <span class="meta">${j.film_iso ? `ISO ${j.film_iso}` : ''}${j.push ? ` · pushed +${j.push} (EI ${ei})` : ''}</span>
       <span class="meta">${j.running ? esc(j.current) : (j.done ? 'developed' : '')}</span>
       <div class="track"><div class="fill" style="width:${pct}%"></div></div>
       <div class="meta">${j.done} of ${j.total} prints</div>
       ${j.errors.length ? `<div class="err">${j.errors.map(esc).join('\n')}</div>` : ''}
       <div class="out">saved in ${esc(j.out)}</div>
-      <div class="grid">${j.prints.map((n, k) => { const u = '/api/print/' + encodeURIComponent(n); return `
+      <div class="grid">${j.prints.map((pr, k) => { const u = '/api/print/' + encodeURIComponent(pr.name); return `
         <div class="pr">
           <a href="${u}" onclick="return openView(${k})"><img src="${u}"></a>
-          <div class="row"><span>${esc(n)}</span><a class="save" href="${u}?dl=1" download>Save</a></div>
+          <div class="row"><span>#${String(pr.no).padStart(2,'0')} · ${esc((pr.time || '').slice(11))}</span><a class="save" href="${u}?dl=1" download>Save</a></div>
+          <div class="exp">${esc(expLine(pr))}</div>
         </div>`; }).join('')}</div>
       ${!j.running && j.prints.length ? '<div class="saveall"><button class="quiet" onclick="location.href=\'/api/zip\'">Save all as zip</button></div>' : ''}`;
     if (!j.running) { clearInterval(polling); polling = null; }
   }, 700);
+}
+
+function expLine(pr) {
+  return [pr.shutter, pr.fstop && pr.fstop !== '?' ? 'f/' + pr.fstop : null,
+          pr.iso ? 'ISO ' + pr.iso : null, pr.flen].filter(Boolean).join(' · ');
 }
 
 function openView(i) {
@@ -393,12 +442,13 @@ function openView(i) {
 }
 
 function viewShow() {
-  const n = lastPrints[vIdx];
-  if (!n) return;
-  const u = '/api/print/' + encodeURIComponent(n);
+  const pr = lastPrints[vIdx];
+  if (!pr) return;
+  const u = '/api/print/' + encodeURIComponent(pr.name);
   $('#vimg').src = u;
-  $('#vname').textContent = n;
-  $('#vcount').textContent = `frame ${vIdx + 1} of ${lastPrints.length}`;
+  $('#vname').textContent = pr.name;
+  const exp = expLine(pr);
+  $('#vcount').textContent = `frame ${vIdx + 1} of ${lastPrints.length}` + (exp ? ` · ${exp}` : '');
   $('#vsave').href = u + '?dl=1';
   $('#vprev').disabled = vIdx <= 0;
   $('#vnext').disabled = vIdx >= lastPrints.length - 1;
@@ -478,7 +528,8 @@ class Handler(BaseHTTPRequestHandler):
                 return
             buf = io.BytesIO()
             with zipfile.ZipFile(buf, "w", zipfile.ZIP_STORED) as z:
-                for name in prints:
+                for pr in prints:
+                    name = pr["name"]
                     p = Path(out) / name
                     if p.is_file():
                         z.write(p, name)
