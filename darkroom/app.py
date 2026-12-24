@@ -14,6 +14,7 @@ sees the roll as undeveloped, and you can develop there too.
 Everything stays on this computer: the server listens on 127.0.0.1 only.
 """
 
+import io
 import json
 import os
 import re
@@ -22,6 +23,7 @@ import subprocess
 import sys
 import tempfile
 import threading
+import zipfile
 import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -257,7 +259,13 @@ select { background:#3a2c22; color:var(--ink); border:0; border-radius:8px; padd
 .track { background:#0f0a08; border-radius:6px; height:10px; overflow:hidden; margin:10px 0; }
 .fill { background:var(--red); height:100%; width:0; transition:width .3s; }
 .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:10px; margin-top:12px; }
-.grid img { width:100%; border-radius:6px; display:block; }
+.grid img { width:100%; border-radius:6px 6px 0 0; display:block; }
+.pr { background:#0f0a08; border-radius:6px; }
+.pr .row { display:flex; justify-content:space-between; align-items:center; padding:4px 8px; }
+.pr .row span { color:var(--dim); font-size:12px; }
+a.save { color:var(--amber); font-size:12px; text-decoration:none; }
+a.save:hover { text-decoration:underline; }
+.saveall { margin-top:10px; }
 .out { color:var(--dim); font-size:13px; word-break:break-all; }
 .empty { color:var(--dim); padding:30px 0; text-align:center; }
 a { color:var(--amber); }
@@ -347,14 +355,19 @@ async function poll() {
       <div class="track"><div class="fill" style="width:${pct}%"></div></div>
       <div class="meta">${j.done} of ${j.total} prints</div>
       ${j.errors.length ? `<div class="err">${j.errors.map(esc).join('\n')}</div>` : ''}
-      <div class="out">${esc(j.out)}</div>
-      <div class="grid">${j.prints.map(n => `<a href="/api/print/${encodeURIComponent(n)}" target="_blank"><img src="/api/print/${encodeURIComponent(n)}"></a>`).join('')}</div>`;
+      <div class="out">saved in ${esc(j.out)}</div>
+      <div class="grid">${j.prints.map(n => { const u = '/api/print/' + encodeURIComponent(n); return `
+        <div class="pr">
+          <a href="${u}" target="_blank"><img src="${u}"></a>
+          <div class="row"><span>${esc(n)}</span><a class="save" href="${u}?dl=1" download>Save</a></div>
+        </div>`; }).join('')}</div>
+      ${!j.running && j.prints.length ? '<div class="saveall"><button class="quiet" onclick="location.href=\'/api/zip\'">Save all as zip</button></div>' : ''}`;
     if (!j.running) { clearInterval(polling); polling = null; }
   }, 700);
 }
 
 $('#scan').onclick = scan;
-api('/api/progress').then(j => { if (j.running) poll(); });
+api('/api/progress').then(j => { if (j.running || j.prints.length) poll(); });
 </script></body></html>
 """
 
@@ -384,7 +397,8 @@ class Handler(BaseHTTPRequestHandler):
             with job_lock:
                 self._json(dict(job))
         elif self.path.startswith("/api/print/"):
-            name = os.path.basename(self.path[len("/api/print/"):])
+            name, _, query = self.path[len("/api/print/"):].partition("?")
+            name = os.path.basename(name)
             with job_lock:
                 out = job["out"]
             p = Path(out) / name
@@ -395,6 +409,27 @@ class Handler(BaseHTTPRequestHandler):
             self.send_response(200)
             self.send_header("Content-Type", "image/jpeg")
             self.send_header("Content-Length", str(len(data)))
+            if query == "dl=1":
+                self.send_header("Content-Disposition", f'attachment; filename="{name}"')
+            self.end_headers()
+            self.wfile.write(data)
+        elif self.path == "/api/zip":
+            with job_lock:
+                out, prints, running = job["out"], list(job["prints"]), job["running"]
+            if not out or not prints or running:
+                self._json(dict(error="no finished roll to save"), 404)
+                return
+            buf = io.BytesIO()
+            with zipfile.ZipFile(buf, "w", zipfile.ZIP_STORED) as z:
+                for name in prints:
+                    p = Path(out) / name
+                    if p.is_file():
+                        z.write(p, name)
+            data = buf.getvalue()
+            self.send_response(200)
+            self.send_header("Content-Type", "application/zip")
+            self.send_header("Content-Length", str(len(data)))
+            self.send_header("Content-Disposition", f'attachment; filename="{Path(out).name}.zip"')
             self.end_headers()
             self.wfile.write(data)
         else:
