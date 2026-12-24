@@ -87,6 +87,24 @@ def parse_roll(path):
     return roll if roll["film"] and roll["frames"] else None
 
 
+def find_cards():
+    """Mounted volumes that look like a camera card (have a DCIM folder)."""
+    cards = []
+    for root in (Path("/Volumes"), Path("/media") / os.environ.get("USER", ""), Path("/run/media") / os.environ.get("USER", "")):
+        if not root.is_dir():
+            continue
+        try:
+            for v in sorted(root.iterdir()):
+                try:
+                    if (v / "DCIM").is_dir():
+                        cards.append(str(v))
+                except OSError:
+                    pass
+        except OSError:
+            pass
+    return cards
+
+
 def scan_card(card):
     """Every roll on the card, newest first, each frame located on disk."""
     card = Path(card).expanduser()
@@ -244,7 +262,7 @@ $('#card').value = localStorage.getItem('card') || '/Volumes/EOS_DIGITAL';
 async function api(path, body) {
   const r = await fetch(path, body ? {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(body)} : {});
   const j = await r.json();
-  if (!r.ok) throw new Error(j.error || r.statusText);
+  if (!r.ok) { const e = new Error(j.error || r.statusText); e.cards = j.cards; throw e; }
   return j;
 }
 
@@ -272,7 +290,7 @@ function show() {
     </div>`).join('');
 }
 
-async function scan() {
+async function scan(tried) {
   const card = $('#card').value.trim();
   localStorage.setItem('card', card);
   $('#rolls').innerHTML = '<div class="empty">Looking&hellip;</div>';
@@ -280,7 +298,15 @@ async function scan() {
     const j = await api('/api/scan', {card});
     rolls = j.rolls; defPush = j.push;
     show();
-  } catch (e) { $('#rolls').innerHTML = `<div class="empty err">${esc(e.message)}</div>`; }
+  } catch (e) {
+    if (e.cards && e.cards.length && !tried) {   // a card is mounted elsewhere - use it
+      $('#card').value = e.cards[0];
+      return scan(true);
+    }
+    const extra = e.cards && e.cards.length
+      ? `<br>Cards found: ${e.cards.map(esc).join(', ')}` : '';
+    $('#rolls').innerHTML = `<div class="empty err">${esc(e.message)}${extra}</div>`;
+  }
 }
 
 async function develop(i) {
@@ -371,6 +397,14 @@ class Handler(BaseHTTPRequestHandler):
             try:
                 rolls = scan_card(req.get("card", ""))
                 self._json(dict(rolls=rolls, push=card_push(req.get("card", ""))))
+            except FileNotFoundError as e:
+                cards = find_cards()
+                if cards:
+                    self._json(dict(error=str(e), cards=cards), 400)
+                else:
+                    self._json(dict(error=str(e) + " - and no mounted volume has one. Is the card "
+                                    "in a card reader? (A camera on a USB cable does not show up "
+                                    "as a disk.)"), 400)
             except Exception as e:
                 self._json(dict(error=str(e)), 400)
         elif self.path == "/api/develop":
