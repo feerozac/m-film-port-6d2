@@ -105,6 +105,23 @@ def find_cards():
     return cards
 
 
+def locate_raw(raws, name):
+    """The log's name, or Canon's own name for the same frame - the camera's
+    darkroom's rule (fos_lab.c try_frame_prefixes): in Adobe RGB the name's
+    first letter is '_' (IMG_0012 -> _MG_0012, a user prefix ABCD0012 ->
+    _BCD0012), and some bodies write IMG_/_MG_ whatever the set prefix. So,
+    keeping the frame number: the first letter '_', then Canon's own two."""
+    name = name.upper()
+    p = raws.get(name)
+    if p or len(name) != 12 or name[8] != ".":
+        return p
+    for prefix in ("_" + name[1:4], "IMG_", "_MG_"):
+        p = raws.get(prefix + name[4:])
+        if p:
+            return p
+    return None
+
+
 def scan_card(card):
     """Every roll on the card, newest first, each frame located on disk."""
     card = Path(card).expanduser()
@@ -128,7 +145,7 @@ def scan_card(card):
         r["kind"] = film.get("kind", "neg")
         found = 0
         for fr in r["frames"]:
-            p = raws.get(fr["file"].upper())
+            p = locate_raw(raws, fr["file"])
             fr["path"] = str(p) if p else ""
             found += 1 if p else 0
         r["found"] = found
