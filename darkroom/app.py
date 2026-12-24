@@ -269,6 +269,15 @@ a.save:hover { text-decoration:underline; }
 .out { color:var(--dim); font-size:13px; word-break:break-all; }
 .empty { color:var(--dim); padding:30px 0; text-align:center; }
 a { color:var(--amber); }
+#view { display:none; position:fixed; inset:0; background:rgba(12,7,5,.96); z-index:10; flex-direction:column; align-items:center; justify-content:center; gap:14px; }
+#view.on { display:flex; }
+#view img { max-width:92vw; max-height:80vh; border-radius:8px; box-shadow:0 10px 60px rgba(0,0,0,.7); }
+#view .vbar { display:flex; gap:18px; align-items:center; color:var(--dim); font-size:14px; }
+#view .vbar b { color:var(--ink); font-weight:500; }
+.vbtn { background:#3a2c22; color:var(--ink); border:0; border-radius:8px; padding:8px 16px; font-size:18px; cursor:pointer; line-height:1; }
+.vbtn:disabled { opacity:.3; cursor:default; }
+#vclose { position:absolute; top:18px; right:22px; background:none; border:0; color:var(--dim); font-size:26px; cursor:pointer; }
+@media (max-width:600px) { #view img { max-height:70vh; } }
 </style></head><body>
 <h1>M-FILM <small>DARKROOM</small></h1>
 <p class="sub">Develop your rolls on this computer - the same darkroom the camera runs, minutes instead of half an hour.</p>
@@ -278,9 +287,19 @@ a { color:var(--amber); }
 </div>
 <div id="prog"></div>
 <div id="rolls"><div class="empty">Put the card in (or point at a copied card folder) and press &ldquo;Look on the card&rdquo;.</div></div>
+<div id="view">
+  <button id="vclose" title="close (Esc)">&times;</button>
+  <img id="vimg" alt="">
+  <div class="vbar">
+    <button class="vbtn" id="vprev" title="previous (&larr;)">&lsaquo;</button>
+    <span><b id="vname"></b> &middot; <span id="vcount"></span></span>
+    <a class="save" id="vsave" href="#" download>Save</a>
+    <button class="vbtn" id="vnext" title="next (&rarr;)">&rsaquo;</button>
+  </div>
+</div>
 <script>
 const $ = s => document.querySelector(s);
-let rolls = [], defPush = 0, polling = null;
+let rolls = [], defPush = 0, polling = null, lastPrints = [], vIdx = -1;
 
 $('#card').value = localStorage.getItem('card') || '/Volumes/EOS_DIGITAL';
 
@@ -346,6 +365,7 @@ async function poll() {
   if (polling) return;
   polling = setInterval(async () => {
     const j = await api('/api/progress');
+    lastPrints = j.prints;
     const p = $('#prog');
     p.style.display = 'block';
     const pct = j.total ? Math.round(100 * j.done / j.total) : 0;
@@ -356,15 +376,52 @@ async function poll() {
       <div class="meta">${j.done} of ${j.total} prints</div>
       ${j.errors.length ? `<div class="err">${j.errors.map(esc).join('\n')}</div>` : ''}
       <div class="out">saved in ${esc(j.out)}</div>
-      <div class="grid">${j.prints.map(n => { const u = '/api/print/' + encodeURIComponent(n); return `
+      <div class="grid">${j.prints.map((n, k) => { const u = '/api/print/' + encodeURIComponent(n); return `
         <div class="pr">
-          <a href="${u}" target="_blank"><img src="${u}"></a>
+          <a href="${u}" onclick="return openView(${k})"><img src="${u}"></a>
           <div class="row"><span>${esc(n)}</span><a class="save" href="${u}?dl=1" download>Save</a></div>
         </div>`; }).join('')}</div>
       ${!j.running && j.prints.length ? '<div class="saveall"><button class="quiet" onclick="location.href=\'/api/zip\'">Save all as zip</button></div>' : ''}`;
     if (!j.running) { clearInterval(polling); polling = null; }
   }, 700);
 }
+
+function openView(i) {
+  vIdx = i;
+  viewShow();
+  return false;               // the thumbnail link stays a plain link without JS
+}
+
+function viewShow() {
+  const n = lastPrints[vIdx];
+  if (!n) return;
+  const u = '/api/print/' + encodeURIComponent(n);
+  $('#vimg').src = u;
+  $('#vname').textContent = n;
+  $('#vcount').textContent = `frame ${vIdx + 1} of ${lastPrints.length}`;
+  $('#vsave').href = u + '?dl=1';
+  $('#vprev').disabled = vIdx <= 0;
+  $('#vnext').disabled = vIdx >= lastPrints.length - 1;
+  $('#view').classList.add('on');
+}
+
+function viewStep(d) {
+  const i = vIdx + d;
+  if (i >= 0 && i < lastPrints.length) { vIdx = i; viewShow(); }
+}
+
+function viewClose() { $('#view').classList.remove('on'); }
+
+$('#vprev').onclick = () => viewStep(-1);
+$('#vnext').onclick = () => viewStep(1);
+$('#vclose').onclick = viewClose;
+$('#view').onclick = e => { if (e.target.id === 'view') viewClose(); };
+document.addEventListener('keydown', e => {
+  if (!$('#view').classList.contains('on')) return;
+  if (e.key === 'ArrowLeft') viewStep(-1);
+  else if (e.key === 'ArrowRight') viewStep(1);
+  else if (e.key === 'Escape') viewClose();
+});
 
 $('#scan').onclick = scan;
 api('/api/progress').then(j => { if (j.running || j.prints.length) poll(); });
