@@ -1,0 +1,38 @@
+name: Docs and desktop darkroom
+
+# What camera.yml's darkroom job checks of the pages and of darkroom/, for a change to only those: they are
+# in no camera's card files, so nothing is built for a camera. A change under ml-dev runs camera.yml, which
+# makes these checks as well.
+on:
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths: ["darkroom/**", "docs/**", "README.md", "README.th.md", "FILMS.md", ".github/workflows/docs.yml"]
+  pull_request:
+    paths: ["darkroom/**", "docs/**", "README.md", "README.th.md", "FILMS.md", ".github/workflows/docs.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  docs:
+    runs-on: ubuntu-24.04
+    name: docs and desktop darkroom
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Python for the film tables
+        run: python -m pip install -q numpy scipy pillow rawpy
+      - name: Build the engine
+        run: make -C ml-dev/filmos/sim out/devtest out/FOSFILMS.BIN
+      - name: The desktop darkroom on a made-up card
+        run: python darkroom/apptest.py
+      - name: A picture in the docs for every film on the shelf
+        run: python ml-dev/films/pictures.py --list
+      - name: Every film stock's state on the pages, and no claim of a match
+        run: python ml-dev/films/states.py --check
+      - name: The paired-shot pages, and the measuring command
+        run: python ml-dev/films/measuretest.py
