@@ -31,6 +31,16 @@
   License 1.1) were run once on a computer by `ml-dev/filmos/tools/gencans.py`, and only the labels it made, in
   the camera's own colours, are in this repository and its zips: no code or font of it is. HNGSeries made that art
   and releases these labels under this repository's GPL-2.0 as well. See `ml-dev/filmos/cans/README.md`.
+- **The Fuji X Weekly recipes** in `ml-dev/films/fujirecipes.py` are the published settings of five film simulation
+  recipes from [Fuji X Weekly](https://fujixweekly.com/) by Ritchie Roesch, Pacific Blues after Lucy Laucht's pictures and
+  Reggie's Portra by Reggie Ballesteros, translated by M-Film into its own film model:
+  [Kodachrome 64](https://fujixweekly.com/2020/05/27/my-fujifilm-x100v-kodachrome-64-film-simulation-recipe/),
+  [Pacific Blues](https://fujixweekly.com/2022/08/04/fujifilm-x-e4-x-trans-iv-film-simulation-recipe-pacific-blues/),
+  [Vintage Kodachrome](https://fujixweekly.com/2017/10/21/my-fujifilm-x100f-vintage-kodachrome-film-simulation-recipe/),
+  [Reggie's Portra](https://fujixweekly.com/2022/06/11/fujifilm-x-trans-iv-film-simulation-recipe-reggies-portra/) and
+  [Fujicolor Superia 800](https://fujixweekly.com/2020/07/27/fujifilm-x100v-film-simulation-recipe-fujicolor-superia-800/).
+  No picture, text or logo of the site's is here, and their canister labels are M-Film's own drawings. Not affiliated with
+  or endorsed by Fuji X Weekly.
 - Film names and box art are descriptive and made for this project; they are not affiliated with or endorsed
   by Kodak, Fujifilm, CineStill, Ilford, Agfa or others. Those names, and the looks of their boxes, are
   trademarks of their owners, used only to say which film a stock imitates. "Canon" and "EOS M" are trademarks of Canon Inc.;

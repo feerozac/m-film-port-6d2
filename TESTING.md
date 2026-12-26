@@ -1,7 +1,7 @@
 # Testing M-Film on your camera
 
-M-Film was made on the **Canon EOS M**. The same code **builds** for 16 more cameras (EOS M2, 100D, 650D,
-700D, 6D, 70D, 5D Mark III on two firmwares, 550D, 600D, 60D, 1100D, 1300D, 500D, 50D, 5D Mark II), and
+M-Film was made on the **Canon EOS M**. The same code **builds** for 18 more cameras (EOS M2, 100D, 650D,
+700D, 6D, 6D Mark II, 70D, 5D Mark III on two firmwares, 550D, 600D, 60D, 1100D, 1200D, 1300D, 500D, 50D, 5D Mark II), and
 testers have tried most of them: the [camera table](README.md#cameras) says how far each one got and
 what's still wrong. If yours needs a first tester, or has a known problem you can check, you can help:
 it takes about 20 minutes, and you can always go back.
@@ -13,7 +13,7 @@ it takes about 20 minutes, and you can always go back.
 
 ## 1. Get the files
 
-From the [latest release](../../releases/latest) (or the newest run under *Actions*), download
+From [M-Film's latest release](https://github.com/HNGSeries/mfilm-canon-film-simulation/releases/latest) (for the 6D Mark II, this fork's [`dist/`](dist/); or the newest run under *Actions*), download
 `mfilm-<your camera>-<its firmware>-<version>.zip` (the version is the release's, for example `mfilm-eosm-202-0.2.5.zip`; `_BETA` at the end, as in `mfilm-eosm2-103-0.2.5_BETA.zip`, marks a camera not yet tried, or with a known problem). Up to 0.2.4 the name was `M-Film-<version>-camera-<platform>.zip` (`M-Film-0.2.4-camera-EOSM.202.zip`), and before 0.2.4 it had no version in it:
 
 <!-- cameras:start -->
@@ -126,12 +126,19 @@ Canon's newest firmware for the M2 is 1.0.4, and M-Film needs 1.0.3: stay on 1.0
 
 The first DIGIC 7 camera M-Film is built for, on Magic Lantern's own 6D Mark II support (its
 Midsummer 2025 release), which its developers call young: expect rough edges, and tell us what you
-see. It installs with the steps above (its zip has `ML-SETUP.FIR`). The camera must be on Canon
+see. It has run on a real 6D Mark II, far enough to develop a roll in the camera. It installs with the steps above (its zip has `ML-SETUP.FIR`). The camera must be on Canon
 firmware **1.1.1** exactly: MENU → *Firmware ver.* says which yours is, and Canon's site has the
 1.1.1 updater if it isn't.
 
 Good to know before you start:
 
+- **It has crashed while developing.** Canon's own firmware stopped three times while a roll developed
+  (`ASSERT 0` at `TimeCode/TimeCodeMaster.c:467`, December 2026): some task of Canon's had waited too long
+  for its turn. The darkroom now rests 150 ms of every two seconds, and a watch task writes what the film OS
+  was doing to `ML/FILMROLL.LOG`, debug log on or off. Nobody has confirmed yet that this ends it, so **say
+  how a whole roll went, even if nothing happened.** If the camera shows "Crash detected", the roll and the
+  prints already made are safe: restart it and develop again, and send that log with the card root's
+  `CRASH*.LOG` files.
 - **Loading a roll doesn't change the camera's settings here.** Magic Lantern can't set ISO, white
   balance or picture style on this body yet (Canon's firmware takes those writes through a list it
   checks, and lets none of these through), so the roll keeps what the camera is on. Set the white
@@ -143,13 +150,13 @@ Good to know before you start:
   screen. The film OS's pages, the darkroom's fades while a print develops, the viewfinder HUD in
   LiveView and the top plate with LiveView off all go through new code: if something flickers,
   stays on the screen when it shouldn't, or doesn't come up, that's exactly what a tester's report
-  is for.
-- **The readout shows no meter needle.** Canon's live meter reading hasn't been found on this body
-  yet, so the HUD lights the f-stop that is set and no other.
+  is for. Which of these have been gone through on a camera isn't written down yet.
+- **The readout shows no meter.** Canon's live meter reading hasn't been found on this body yet, so the
+  viewfinder leaves the meter's scale out rather than draw one with no needle.
 - Magic Lantern's RAW video modules are not in the zip, and this port hasn't tried them: leave them
   off the card.
 
-If it starts, shoot a short roll and develop it in the camera, and send `ML/FILMROLL.LOG` (System →
+Shoot a short roll and develop it in the camera, and send `ML/FILMROLL.LOG` (System →
 *Debug log* turns it on) with what you saw either way.
 
 ## 3. What to try, and what to tell us
@@ -202,18 +209,18 @@ card, so nothing is being written to the camera while it waits.
 - Take the battery out, wait a few seconds and put it back: the camera starts normally (take the card
   out if it doesn't).
 - Check *Firmware ver.* with the mode dial on P or M. On the **1100D** Canon's newest firmware is 1.0.6
-  and M-Film needs 1.0.5: go back with Canon's own 1.0.5 updater first ([#81](../../issues/81)), then
+  and M-Film needs 1.0.5: go back with Canon's own 1.0.5 updater first ([#81](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/81)), then
   install again.
 - Copying the files on Linux: unmount the card (or run `sync`) before taking it out, so every file is
   written whole.
 - If the firmware is right and it still stays on *Loading*, tell us: the camera, the zip, the card's size
-  and whether the card light blinks ([#87](../../issues/87)).
+  and whether the card light blinks ([#87](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/87)).
 
 ### If the camera says "ML directory not found"
 
 Magic Lantern's installer (`ML-SETUP.FIR`, run by *Firmware ver.* → update) prints this, with
 "Please copy all ML files.": it found `autoexec.bin` at the top of the card, but no `ML` folder next to
-it ([#42](../../issues/42)). On a computer, the card's top level should look like this, with no folder
+it ([#42](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/42)). On a computer, the card's top level should look like this, with no folder
 around it:
 
 ```

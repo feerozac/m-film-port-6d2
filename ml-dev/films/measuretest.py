@@ -161,9 +161,10 @@ def main():
     import states
     now = states.states()
     kinds = [s.kind for s in now.values()]
-    check(len(now) == 79 and kinds.count("measured") == 0 and now["cinestill400t"].kind == "own" and now["hie"].kind == now["ir400"].kind == "impression"
-          and kinds.count("style") == 76,
-          "today no film stock is measured: 76 in the style of their film, 2 impressions of infrared film, 1 M-Film's own")
+    check(len(now) == 89 and kinds.count("measured") == 0 and now["cinestill400t"].kind == "own" and now["hie"].kind == now["ir400"].kind == "impression"
+          and kinds.count("style") == 76 and kinds.count("digital") == 8 and kinds.count("own") == 3,
+          "today no film stock is measured: 76 in the style of their film, 2 impressions of infrared film, 8 after a digital camera's look, "
+          "3 M-Film's own")
     pages = states.render(now)
     check(all(p.read_text(encoding="utf-8") == t for p, t in pages.items()) and not states.claims(now),
           f"the {len(pages)} pages in the repository say so, and no text says a film stock matches its film")
@@ -184,8 +185,8 @@ def main():
     check(then["gold200"].kind == then["hp5"].kind == "measured" and [s.kind for s in then.values()].count("style") == 74
           and "<i>Measured against the film · colour 1.2, tone 0.8 · roll shot 2026-11-14, in date</i>" in films_md
           and "<i>Measured against the film · tone 1.4 · roll shot 2026-11-14, expired</i>" in films_md
-          and "**2 of the 79 film stocks are measured against the real film:** Kodak Gold 200, Ilford HP5 Plus 400." in readme
-          and "**มี film stock 2 แบบจาก 79 แบบที่วัดเทียบกับฟิล์มจริงแล้ว:** Kodak Gold 200, Ilford HP5 Plus 400" in readme_th,
+          and "**2 of the 89 film stocks are measured against the real film:** Kodak Gold 200, Ilford HP5 Plus 400." in readme
+          and "**มี film stock 2 แบบจาก 89 แบบที่วัดเทียบกับฟิล์มจริงแล้ว:** Kodak Gold 200, Ilford HP5 Plus 400" in readme_th,
           "two records that claim their film stocks change the pages with no hand edit: FILMS.md has their numbers, the roll's day "
           "and whether it was in date; the READMEs count them, in English and Thai")
     (refs / "hp5-1/measured.txt").unlink()
@@ -193,8 +194,11 @@ def main():
     shutil.rmtree(refs / "hp5-1")
     claim("own-1", "cinestill400t", "2027-06", "tone: 1.00 worst 2.00\n")
     refused("M-Film's own film stock claimed as measured", lambda: states.states(refs), "stands for no real film")
+    shutil.rmtree(refs / "own-1")
+    claim("digital-1", "classicchrome", "2027-06", "tone: 1.00 worst 2.00\n")
+    refused("a digital camera's look claimed as measured", lambda: states.states(refs), "stands for no real film")
     root = tmp / "root"
-    for name in [p[0] for p in states.PAGES] + states.TEXTS:
+    for name in [p[0] for p in states.PAGES] + states.texts():
         (root / name).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy(HERE.parents[1] / name, root / name)
     with open(root / "README.md", "a", encoding="utf-8") as f:

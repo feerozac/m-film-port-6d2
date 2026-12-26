@@ -1,6 +1,6 @@
 """The canister labels drawn for M-Film Sony, for the Canon shelf:
 
-    python3 gencans.py <sony art/canisters> ML/DATA/FOSCANS.BIN [--preview out.png]
+    python3 gencans.py <sony art/canisters> ML/DATA/FOSCANS.BIN [--preview out.png] [--keep]
 
 <sony art/canisters> is art/canisters of mfilm-sony-film-simulation (its liveries.py,
 render.py and fonts). That drawing code is not part of this repository: like spektrafilm
@@ -16,6 +16,10 @@ print the DX code, the barcode and the process on, as it does on every canister.
 Colours: the film OS screen has 254 palette entries in ten ramps (fos_gfx.c). Every texel
 becomes the ramp and level nearest to it in CIELAB; levels between two entries are
 dithered on the screen, so any level of a ramp can be shown.
+
+--keep leaves every label the file already has as it is, byte for byte, and draws only the films it
+lacks: another version of Pillow sets the type a hair differently, so drawing them all again changes
+every label a little for nothing.
 
 FOSCANS.BIN, little-endian:
   "FOSC", version (1), 0, count (u16), u0, columns, rows (u16 each), 0 (u16)
@@ -191,6 +195,19 @@ def decode(blob):
     return np.array(out, dtype=np.uint16)
 
 
+def labels_in(path):
+    """The labels a FOSCANS.BIN has: {key: (its entry's ramps, levels and caps, its words)}."""
+    data = Path(path).read_bytes()
+    magic, version, _, count, u0, ncol, rows, _ = struct.unpack_from("<4sBBHHHHH", data)
+    if (magic, version, u0, ncol, rows) != (b"FOSC", 1, U0, NCOL, TH):
+        sys.exit(f"{path}: not a FOSCANS.BIN of this layout")
+    out = {}
+    for i in range(count):
+        key, off, size, *look = struct.unpack_from("<16sII8B", data, 16 + 32 * i)
+        out[key.rstrip(b"\0").decode("ascii")] = (look, data[off:off + size])
+    return out
+
+
 def canon_keys():
     """The films in the Canon shelf's order: the built-in ones, then FOSFILMS.BIN's."""
     sys.path.insert(0, str(HERE))
@@ -204,8 +221,14 @@ def canon_keys():
 # art yet. Theirs are below, in liveries.py's terms (lv: that module, passed in, not copied). They follow the
 # labels catalog.py paints for them, not photographs of the real cartridges as the Sony art's do; once the Sony
 # art has its own, those take their place.
+#
+# So are the ten that only this fork has: five Fuji X Weekly recipes and three Fujifilm film simulations
+# (films/fujirecipes.py), and the two of the Night Series (films/films.py). No cartridge of these exists to draw
+# from. A recipe's is drawn after the film it is made to look like and says X WEEKLY RECIPE along the edge, with
+# the recipe's own settings from its page on fujixweekly.com as the small print; a simulation's says so too. The
+# words are plain type: no logo of Fuji X Weekly's or Fujifilm's is on them.
 def liveries(lv):
-    """The eleven new film stocks' liveries, in liveries.py's terms (lv: that module)."""
+    """The liveries of the film stocks the Sony art has none for, in liveries.py's terms (lv: that module)."""
     L, t, tt, band, WHITE, INK, K_RED = lv.L, lv.t, lv.tt, lv.band, lv.WHITE, lv.INK, lv.K_RED
 
     def portra_push(push, ei):
@@ -226,6 +249,13 @@ def liveries(lv):
             t("COLOR NEGATIVE FILM   ECN-2", WHITE, 0.84, 0.93, "M"),
         ] + lv.knob_strip(accent, "ECN-2", INK), "e6")
 
+    def edge(words, num, colour, ink):
+        """The strip along the far edge of the fork's own stocks: what it is, and its speed."""
+        return [band(colour, 0.0, 0.17), t(words, ink, 0.035, 0.135, "B", maxa=0.62),
+                t(num, ink, 0.02, 0.15, "B", a=0.95, align="r", fill=0.74)]
+
+    recipe = "X WEEKLY RECIPE"
+    simulation = "FILM SIMULATION"
     return {
         "portra800p1": portra_push(1, 1600),
         "portra800p2": portra_push(2, 3200),
@@ -267,6 +297,76 @@ def liveries(lv):
             t("200D", INK, 0.60, 0.80, "B", fill=0.74),
             t("COLOR NEGATIVE FILM   ECN-2", INK, 0.84, 0.93, "M"),
         ] + lv.knob_strip("#C8202E", "ECN-2", WHITE), "e6"),
+        # ---- Fuji X Weekly recipes
+        "xwkodachrome64": L("#F4B21A", edge(recipe, "64", "#231A14", "#F4B21A") + [
+            ("diag", "#D8281E", 0.17, 0.40, 11),
+            t("CLASSIC CHROME   R+2 B-5   DR200", "#231A14", 0.43, 0.51, "B"),
+            band("#C8201C", 0.55, 0.87),
+            t("Kodachrome", WHITE, 0.58, 0.84, "B", fill=0.70),
+            t("DAYLIGHT", "#231A14", 0.895, 0.975, "B"),
+        ], "e6"),
+        "xwpacificblues": L("#1C66B4", edge(recipe, "200", WHITE, "#123E78") + [
+            ("grad", "#8CC4EE", "#1E77C6", 0.17, 0.52), ("grad", "#1E6AB4", "#0B2A52", 0.52, 1.0),
+            ("disc", "#FFFFFF", 0.80, 0.35, 0.10),
+            t("PACIFIC", WHITE, 0.23, 0.49, "CX", fill=0.76, maxa=0.62),
+            band("#D5EBFF", 0.52, 0.545),
+            t("BLUES", WHITE, 0.58, 0.84, "CX", fill=0.76, maxa=0.62),
+            t("CLASSIC NEG   5800K R+1 B-3   DR400", "#D5EBFF", 0.89, 0.97, "M"),
+        ]),
+        "xwvintagekodak": L("#EDB53A", edge(recipe, "100", "#7E1420", "#F6DFA6") + [
+            t("KODACHROME", "#7E1420", 0.22, 0.50, "SX", fill=0.74),
+            band("#231A14", 0.54, 0.565), band("#7E1420", 0.585, 0.80),
+            t("VINTAGE", "#F6DFA6", 0.61, 0.775, "SR", fill=0.74, track=0.10),
+            band("#231A14", 0.82, 0.845),
+            t("CLASSIC CHROME   R+2 B-4   DR200", "#231A14", 0.885, 0.965, "M"),
+        ], "e6", caps="steel"),
+        "xwreggiesportra": L("#ECE9E2", edge(recipe, "400", "#E1AB1A", "#231F1C") + [
+            t("Reggie's", "#231F1C", 0.20, 0.42, "SI", fill=0.80, maxa=0.60),
+            t("PORTRA", "#C8302A", 0.44, 0.76, "SR", fill=0.76, track=0.05),
+            t("CLASSIC CHROME   R+2 B-4", "#231F1C", 0.80, 0.875, "M"),
+            band("#E1AB1A", 0.91, 1.0),
+        ]),
+        "xwsuperia800": L("#17904A", edge(recipe, "36", WHITE, "#1C2420") + [
+            band(WHITE, 0.17, 0.42), t("800", "#1C2420", 0.17, 0.41, "B", fill=0.80, italic=True),
+            band("#6A3AA0", 0.42, 0.52),
+            t("SUPERIA", WHITE, 0.55, 0.80, "B", fill=0.72),
+            t("CLASSIC NEG   R-1 B-3   DR400", WHITE, 0.85, 0.94, "M"),
+        ]),
+        # ---- Fujifilm's film simulations
+        "classicchrome": L("#2C2D30", edge(simulation, "200", "#17181A", "#E6E8EA") + [
+            t("CLASSIC", WHITE, 0.21, 0.43, "CM", fill=0.76, track=0.08),
+            ("grad", "#F2F4F6", "#8A9198", 0.46, 0.78),
+            t("CHROME", "#17181A", 0.49, 0.75, "CX", fill=0.80, track=0.04),
+            t("FUJIFILM", WHITE, 0.84, 0.95, "B"),
+        ]),
+        "classicneg": L("#13743E", edge(simulation, "400", "#E8E6DC", "#17201A") + [
+            t("CLASSIC", WHITE, 0.21, 0.43, "CM", fill=0.76, track=0.08),
+            band("#17201A", 0.46, 0.76), band("#D8402A", 0.76, 0.79),
+            t("NEGATIVE", "#E8E6DC", 0.49, 0.73, "CX", fill=0.80),
+            t("FUJIFILM", WHITE, 0.84, 0.95, "B"),
+        ]),
+        "eterna": L("#26282C", edge(simulation, "250", "#3C7FC0", WHITE) + [
+            ("squares", "#8F979F", 0.20, 0.26, 13),
+            t("ETERNA", WHITE, 0.33, 0.62, "M", fill=0.74, track=0.14),
+            t("CINEMA", "#7DB6E8", 0.66, 0.78, "B", fill=0.80, track=0.10),
+            ("squares", "#8F979F", 0.92, 0.98, 13),
+        ], "e6"),
+        # ---- the Night Series, M-Film's own
+        "nocturne3200": L("#0C0A12", edge("M-FILM NIGHT SERIES", "36", "#5A2D8A", WHITE) + [
+            ("grad", "#3A1D62", "#0C0A12", 0.17, 0.62),
+            ("disc", "#F4A81C", 0.13, 0.29, 0.06), ("disc", "#FFF2D2", 0.13, 0.29, 0.03),
+            ("disc", "#F4A81C", 0.86, 0.25, 0.04), ("disc", "#FFF2D2", 0.86, 0.25, 0.02),
+            t("NOCTURNE", WHITE, 0.38, 0.62, "CX", fill=0.80),
+            t("3200", "#F4A81C", 0.64, 0.87, "B", fill=0.78),
+            t("TUNGSTEN   COLOR NEGATIVE", "#C8B4E4", 0.90, 0.97, "M"),
+        ]),
+        "nighthawk3200": L("#0B0B0C", edge("M-FILM NIGHT SERIES", "36", "#F4A81C", "#0B0B0C") + [
+            ("poly", "#4A4B4E", [(0.40, 0.17), (0.60, 0.17), (0.96, 0.62), (0.04, 0.62)]),
+            ("poly", "#77787C", [(0.45, 0.17), (0.55, 0.17), (0.74, 0.62), (0.26, 0.62)]),
+            t("NIGHTHAWK", WHITE, 0.36, 0.60, "CX", fill=0.80),
+            t("3200", "#F4A81C", 0.64, 0.87, "B", fill=0.78),
+            t("PANCHROMATIC   BLACK & WHITE", "#C9C9CC", 0.90, 0.97, "M"),
+        ], "bw"),
     }
 
 
@@ -276,7 +376,8 @@ def main():
     ap.add_argument("art", help="art/canisters of mfilm-sony-film-simulation")
     ap.add_argument("out", help="FOSCANS.BIN")
     ap.add_argument("--preview", help="a PNG of every label as it will be on the screen")
-    ap.add_argument("--only", default="")
+    ap.add_argument("--only", default="", help="draw only these films, by key, with commas; with --keep the file's others stay")
+    ap.add_argument("--keep", action="store_true", help="leave the labels the file already has, draw only the others")
     a = ap.parse_args()
 
     sys.path.insert(0, str(Path(a.art).resolve()))
@@ -285,16 +386,29 @@ def main():
     LIVERIES = dict(liveries(lv), **lv.LIVERIES)        # the Sony art's own first
 
     keys = canon_keys()
+    kept = labels_in(a.out) if a.keep else {}
     if a.only:
-        keys = [k for k in keys if k in a.only.split(",")]
-    missing = [k for k in keys if k not in LIVERIES]
+        only = a.only.split(",")
+        unknown = [k for k in only if k not in keys]
+        if unknown:
+            sys.exit("--only: no such film: " + ", ".join(unknown))
+        kept = {k: v for k, v in kept.items() if k not in only}
+        keys = [k for k in keys if k in only or k in kept]
+    missing = [k for k in keys if k not in LIVERIES and k not in kept]
     if missing:
         print("no Sony label for:", ", ".join(missing), "(they keep the painted one)", file=sys.stderr)
-    keys = [k for k in keys if k in LIVERIES]
+    keys = [k for k in keys if k in LIVERIES or k in kept]
 
     inks = Inks()
     entries, blobs, previews = [], [], []
     for key in keys:
+        if key in kept:
+            look, blob = kept[key]
+            entries.append((key, look[0] << 12 | look[1], look[2] << 12 | look[3], (look[4], look[5]), look[6]))
+            blobs.append(blob)
+            if a.preview:
+                previews.append(inks.colour(decode(blob).reshape(NCOL, TH).T))
+            continue
         liv = LIVERIES[key]
         cols = label_columns(render, liv)
         tex = inks.nearest(cols.reshape(-1, 3)).reshape(TH, NCOL)
@@ -307,6 +421,7 @@ def main():
         film = liv.get("film", "c41")
         leader = {"c41": (R_LEADER, 120), "e6": (R_LEADER, 52), "bw": (R_GRAY, 84)}[film]
         caps = 1 if liv.get("caps", "black") == "black" else 0
+        back, text = (v & 0xF000 | to_level8(v) for v in (back, text))
         entries.append((key, back, text, leader, caps))
         blobs.append(blob)
         if a.preview:
@@ -320,14 +435,14 @@ def main():
     for (key, back, text, leader, caps), blob in zip(entries, blobs):
         kb = key.encode("ascii")
         assert len(kb) < 16, key
-        out += ent.pack(kb, off, len(blob), back >> 12, to_level8(back), text >> 12, to_level8(text),
+        out += ent.pack(kb, off, len(blob), back >> 12, back & 0xFF, text >> 12, text & 0xFF,
                         leader[0], leader[1], caps, 0)
         off += len(blob)
     for blob in blobs:
         out += blob
     Path(a.out).parent.mkdir(parents=True, exist_ok=True)
     Path(a.out).write_bytes(bytes(out))
-    print("->", a.out, len(out), "bytes,", len(entries), "labels")
+    print("->", a.out, len(out), "bytes,", len(entries), "labels" + (f", {len(kept)} of them kept" if kept else ""))
 
     if a.preview:
         cols_n = 12

@@ -148,9 +148,12 @@ FILMS.update(RECIPES)
 # What a film stock stands for, where it is not a real camera film that can be measured against a roll of
 # itself (#120). OWN: M-Film's own inventions, which stand for no real film. IMPRESSION: infrared film, which a
 # Canon with its infrared filter in place does not record as the film does, so no look built from its frame can
-# match. Every other film stock is "in the style of" its film until a paired shot measures it (states.py).
+# match. DIGITAL: a Fujifilm camera's film simulation, or a Fuji X Weekly recipe on one: a digital camera's look,
+# so there is no roll to measure it against. Every other film stock is "in the style of" its film until a paired
+# shot measures it (states.py).
 OWN = {"cinestill400t", "nocturne3200", "nighthawk3200"}
 IMPRESSION = {"hie", "ir400"}
+DIGITAL = set(RECIPES)
 
 
 def short_name(key):

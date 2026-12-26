@@ -1163,7 +1163,7 @@ static void draw_canisters(float lift_mid, float spread, float fade_sides, int l
 #define CHIP_H 26
 /* i18n: xs */
 static const char *chip_labels[3] = { "ISO", N_("PROCESS"), N_("EXP") };
-static const char *chip_widest[3] = { "800", "C-41", "36" };
+static const char *chip_widest[3] = { "3200", "DIGITAL", "36" };
 static int chip_x[3], chip_w[3], chip_vx[3];
 
 static void chips_layout()

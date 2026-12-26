@@ -4,7 +4,7 @@
     python3 ml-dev/films/states.py            write the pages
     python3 ml-dev/films/states.py --check    are the pages what this writes? (CI)
 
-A film stock on the shelf is in one of four states (#120):
+A film stock on the shelf is in one of five states (#120):
 
   measured     its record in ml-dev/references says "measured: yes": colour
                and tone within the pass marks of a paired shot of the real
@@ -15,6 +15,9 @@ A film stock on the shelf is in one of four states (#120):
   impression   infrared film: a Canon with its infrared filter in place does
                not record what that film does. Not measured yet, and
                described as an impression (films.py: IMPRESSION)
+  digital      after a Fujifilm camera's film simulation, or a Fuji X Weekly
+               recipe on one: a digital look, with no roll to measure it
+               against (films.py: DIGITAL)
   own          M-Film's own invention, which stands for no real film
                (films.py: OWN)
 
@@ -28,8 +31,8 @@ when this is run again, with no hand edit. It writes
     docs/MANUAL.th.md    the same in Thai
 
 and the website takes each film stock's state from here too
-(filmos/web/sitedata.py). --check also reads those pages and the website's
-texts for words that say a film stock matches its film (CLAIMS): nothing may
+(filmos/web/sitedata.py), in a repository that has the website (site/).
+--check also reads those pages and the website's texts for words that say a film stock matches its film (CLAIMS): nothing may
 say so of a film stock that is not measured.
 
 Needs numpy (through measure.py).
@@ -64,7 +67,7 @@ CLAIMS = [r"\btrue[- ]to[- ](life|film)\b", r"\b(match(es|ing)?|reproduc(es|ing)
 
 
 class State:
-    """A film stock's state: kind (measured, style, impression, own) and, when measured, tone and colour (each a
+    """A film stock's state: kind (measured, style, impression, digital, own) and, when measured, tone and colour (each a
     mean and a worst patch; colour None for black-and-white), shot (the day the roll was), expired (True, False,
     or None when the record's dates cannot be read) and the paired shot's name."""
 
@@ -75,6 +78,12 @@ class State:
 
     def numbers(self):
         return ((f"colour {self.colour[0]:.1f}, " if self.colour else "") + f"tone {self.tone[0]:.1f}")
+
+
+def texts(root=ROOT):
+    """TEXTS that this repository has to have: the website's only where there is a website."""
+    site = (Path(root) / "site").is_dir()
+    return [n for n in TEXTS if site or not n.startswith("site/")]
 
 
 def _measured(record):
@@ -97,7 +106,8 @@ def states(references=REFERENCES):
     import gentables
     out = {}
     for key in gentables.shelf():
-        out[key] = State(key, "own" if key in films.OWN else "impression" if key in films.IMPRESSION else "style")
+        out[key] = State(key, "own" if key in films.OWN else "impression" if key in films.IMPRESSION else
+                         "digital" if key in films.DIGITAL else "style")
     for path in sorted(Path(references).glob("*/record.txt")):
         record = measure.Record(path)
         if record.made_up or not record.claimed:
@@ -108,6 +118,8 @@ def states(references=REFERENCES):
             raise measure.Bad(f"two paired shots claim {key} as measured: {out[key].paired} and {record.name}")
         if out[key].kind == "own":
             raise measure.Bad(f"{path}: {key} is M-Film's own and stands for no real film: it cannot be measured against one")
+        if out[key].kind == "digital":
+            raise measure.Bad(f"{path}: {key} is a digital camera's look and stands for no real film: it cannot be measured against one")
         got = _measured(record)
         shot = re.search(r"\d{4}-\d{2}-\d{2}", record.fields["date"])
         expiry = re.search(r"\d{4}-\d{2}", record.fields["film expiry"])
@@ -128,15 +140,17 @@ def line(s, lang="en"):
         return f"Measured against the film · {s.numbers()} · roll shot {s.shot}" + (f", {roll}" if roll else "")
     return {"en": {"style": "In the style of the film · not measured yet",
                    "impression": "An impression of infrared film · not measured yet",
+                   "digital": "After a digital camera's film simulation · stands for no real film",
                    "own": "M-Film's own · stands for no real film"},
             "th": {"style": "ในสไตล์ของฟิล์มนี้ · ยังไม่ได้วัด",
                    "impression": "ภาพจำลองความรู้สึกของฟิล์มอินฟราเรด · ยังไม่ได้วัด",
+                   "digital": "ตาม film simulation ของกล้องดิจิทัล · ไม่ได้แทนฟิล์มจริงตัวใด",
                    "own": "ลุคของ M-Film เอง · ไม่ได้แทนฟิล์มจริงตัวใด"}}[lang][s.kind]
 
 
 def count(all_states, lang, how, every=None):
     """The count of film stocks in each state, as a paragraph; how and every: the links."""
-    by = {k: [s for s in all_states.values() if s.kind == k] for k in ("measured", "style", "impression", "own")}
+    by = {k: [s for s in all_states.values() if s.kind == k] for k in ("measured", "style", "impression", "digital", "own")}
     n, m = len(all_states), len(by["measured"])
     names = lambda group: ", ".join(s.name for s in group)       # noqa: E731
     if lang == "th":
@@ -146,6 +160,9 @@ def count(all_states, lang, how, every=None):
         if by["impression"]:
             out += (f" {len(by['impression'])} แบบ ({names(by['impression'])}) เป็นภาพจำลองความรู้สึกของฟิล์มอินฟราเรด "
                     "เพราะ Canon ที่ยังมีฟิลเตอร์อินฟราเรดอยู่บันทึกสิ่งที่ฟิล์มแบบนั้นบันทึกไม่ได้")
+        if by["digital"]:
+            out += (f" {len(by['digital'])} แบบ ({names(by['digital'])}) ทำตาม film simulation ของกล้อง Fujifilm หรือสูตรของ Fuji X Weekly "
+                    "ซึ่งเป็นลุคของกล้องดิจิทัล จึงไม่มีม้วนฟิล์มให้วัดเทียบ")
         if by["own"]:
             out += f" และ {len(by['own'])} แบบ ({names(by['own'])}) เป็นลุคของ M-Film เอง ไม่ได้แทนฟิล์มจริงตัวใด"
         out += (f" film stock จะนับว่าวัดแล้วเมื่อสีและโทนอยู่ใน pass mark ของสแกนจากแล็บของฟิล์มจริงม้วนหนึ่ง ที่ถ่ายคู่กับ Canon: "
@@ -157,6 +174,9 @@ def count(all_states, lang, how, every=None):
     if by["impression"]:
         out += (f" {len(by['impression'])} ({names(by['impression'])}) {'is an impression' if len(by['impression']) == 1 else 'are impressions'} "
                 "of infrared film: a Canon with its infrared filter in place does not record what that film does.")
+    if by["digital"]:
+        out += (f" {len(by['digital'])} ({names(by['digital'])}) {'follows' if len(by['digital']) == 1 else 'follow'} Fujifilm's film simulations "
+                "or Fuji X Weekly recipes: a digital camera's look, so there is no roll to measure against.")
     if by["own"]:
         out += f" {len(by['own'])} ({names(by['own'])}) {'is' if len(by['own']) == 1 else 'are'} M-Film's own and {'stands' if len(by['own']) == 1 else 'stand'} for no real film."
     out += (" A film stock counts as measured when its colour and tone come within the pass marks of a lab scan of a roll of the real film, "
@@ -200,7 +220,7 @@ def claims(all_states, root=ROOT):
     if any(s.kind == "measured" for s in all_states.values()):
         return []       # then such a line may be true of a film stock; which one is for a person to read
     found = []
-    for name in [p[0] for p in PAGES] + TEXTS:
+    for name in [p[0] for p in PAGES] + texts(root):
         for i, text in enumerate((Path(root) / name).read_text(encoding="utf-8").splitlines(), 1):
             if any(re.search(c, text, re.I) for c in CLAIMS):
                 found.append((name, i, text.strip()[:120]))
@@ -217,7 +237,7 @@ def main():
     except measure.Bad as e:
         sys.exit(f"states: {e}")
     kinds = [s.kind for s in all_states.values()]
-    said = ", ".join(f"{kinds.count(k)} {k}" for k in ("measured", "style", "impression", "own"))
+    said = ", ".join(f"{kinds.count(k)} {k}" for k in ("measured", "style", "impression", "digital", "own"))
     if a.check:
         stale = [str(p.relative_to(ROOT)) for p, text in pages.items() if p.read_text(encoding="utf-8") != text]
         bad = claims(all_states)

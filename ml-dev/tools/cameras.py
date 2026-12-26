@@ -10,6 +10,7 @@ from pathlib import Path
 import zipname          # the zips' names (ml-dev/tools/zipname.py)
 
 ROOT = Path(__file__).resolve().parents[2]
+UPSTREAM = "https://github.com/HNGSeries/mfilm-canon-film-simulation"     # the issues the notes number are M-Film's own, not this fork's
 STATUS = {
     "working": "✅ **Works**",
     "issues": "⚠️ Tried, known problem",
@@ -62,7 +63,7 @@ def model_order(c):
 
 def issue_links(text):
     """'#31' -> a link to the issue (a README on GitHub doesn't link them by itself)"""
-    return re.sub(r"#(\d+)", r"[#\1](../../issues/\1)", text)
+    return re.sub(r"#(\d+)", rf"[#\1]({UPSTREAM}/issues/\1)", text)
 
 
 def short(name):

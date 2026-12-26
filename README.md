@@ -7,21 +7,21 @@
 **Your Canon, shot like film.**
 
 A film camera's interface for Canon cameras that run Magic Lantern.<br>
-Load a roll from a shelf of 79 film stocks, shoot without looking at the screen, then develop the roll: in the camera, or on your computer with **Darkrooms**.<br>
+Load a roll from a shelf of 89 film stocks, shoot without looking at the screen, then develop the roll: in the camera, or on your computer with **Darkrooms**.<br>
 The camera side is free and open, for everyone.
 
-[![Download](https://img.shields.io/badge/Download-eca834?style=for-the-badge)](../../releases/latest)
+[![Download](https://img.shields.io/badge/Download%20for%206D%20Mark%20II-eca834?style=for-the-badge)](dist/mfilm-6d2-111-0.3.0_BETA.zip)
 [![Buy the developer a coffee](https://img.shields.io/badge/Buy%20the%20developer%20a%20coffee-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://buy.stripe.com/7sY14p8d93QE5Ny5M58so02)
 
 [![License GPL-2.0](https://img.shields.io/badge/license-GPL--2.0-3b352f)](LICENSE)
-[![Cameras](https://img.shields.io/badge/cameras-14%20work%20%C2%B7%201%20with%20a%20problem%20%C2%B7%204%20in%20testing-3b352f)](#cameras)
-[![Films](https://img.shields.io/badge/films-79-3b352f)](FILMS.md)
+[![Cameras](https://img.shields.io/badge/cameras-14%20work%20%C2%B7%202%20with%20a%20problem%20%C2%B7%203%20in%20testing-3b352f)](#cameras)
+[![Films](https://img.shields.io/badge/films-89-3b352f)](FILMS.md)
 
 [![Instagram](https://img.shields.io/badge/Instagram-%40mfilm.official-3b352f?logo=instagram&logoColor=white)](https://www.instagram.com/mfilm.official/)
 [![Threads](https://img.shields.io/badge/Threads-%40mfilm.official-3b352f?logo=threads&logoColor=white)](https://www.threads.com/@mfilm.official)
 [![X](https://img.shields.io/badge/X-%40mfilm__official-3b352f?logo=x&logoColor=white)](https://x.com/mfilm_official)
 
-**English** · [ภาษาไทย](README.th.md) · [Films](#79-films) · [Cameras](#cameras) · [Darkrooms](#develop-on-your-computer-darkrooms) · [FAQ](#faq) · [Take it further](PORTING.md)
+**English** · [ภาษาไทย](README.th.md) · [Films](#89-films) · [Cameras](#cameras) · [Darkrooms](#develop-on-your-computer-darkrooms) · [FAQ](#faq) · [Take it further](PORTING.md)
 
 <br>
 
@@ -47,7 +47,8 @@ The camera side is free and open, for everyone.
 > darkroom's film model. To add more, copy an entry in
 > [`ml-dev/films/fujirecipes.py`](ml-dev/films/fujirecipes.py) — it takes a recipe page's own
 > settings (simulation, white balance shift, highlight/shadow tone, colour, grain, exposure) —
-> give it a description and label in `ml-dev/filmos/tools/catalog.py`, and rebuild.
+> give it a description and label in `ml-dev/filmos/tools/catalog.py`, and rebuild. Each has a
+> canister of its own on the shelf ([how they are drawn](ml-dev/filmos/cans/README.md)).
 >
 > For night street photography the fork ships the **Night Series**, two of M-Film's own
 > stocks at EI 3200 with bold grain: **Nocturne 3200**, a tungsten colour negative that
@@ -57,9 +58,11 @@ The camera side is free and open, for everyone.
 >
 > **Developing on the computer:** the `darkroom/` folder holds the M-Film Darkroom, a small
 > desktop app that develops your rolls from the SD card through the *same* C darkroom the
-> camera runs — identical prints, under a second a frame instead of ~35 s, and no battery
-> spent. It reads the rolls the camera logged (`DCIM/*/ROLL_nnn.TXT`), lets you pick a push
-> per roll (defaulting to the camera's own setting), and writes the JPEGs with each frame's
+> camera runs, under a second a frame instead of ~35 s, and no battery spent. One difference
+> for now: for the 73 films whose colour comes from Pat David's or spektrafilm's tables, the app
+> uses a table mixed from M-Film's own look of the film instead, so their colour is not the
+> camera's (Portra 400 is visibly lighter and warmer). The other 16 films match. It reads the
+> rolls the camera logged (`DCIM/*/ROLL_nnn.TXT`), lets you pick a push per roll (defaulting to the camera's own setting), and writes the JPEGs with each frame's
 > film, time and aperture in the EXIF to `~/Pictures/M-Film/`. The card is never written:
 > the camera still sees the roll as undeveloped, so you can develop in camera too.
 >
@@ -82,11 +85,15 @@ The camera side is free and open, for everyone.
 > # card files in ml-dev/out/fork-6D2.111/ — zip them or copy them to the card
 > ```
 >
-> Everything testable off the camera has been: the module links for the 6D2 with every symbol
-> resolved, a real 6D Mark II CR2 develops on the PC build exactly as LibRaw reads it, and the
-> simulator test suite passes. What only the camera can tell — that it boots, draws and takes
-> keys — is untried: [TESTING.md](TESTING.md#canon-eos-6d-mark-ii) says how to install it and
-> what to report.
+> **How far it has got.** It runs on a real 6D Mark II, far enough to load a roll and develop it in
+> the camera. The known problem: while a roll developed, Canon's own firmware stopped three times
+> (`ASSERT 0` at `TimeCode/TimeCodeMaster.c:467`, December 2026). The darkroom now rests 150 ms of
+> every two seconds and the watch task logs what it was doing; nobody has confirmed yet that this
+> ends the crashes. Which screens and buttons have been gone through isn't written down either:
+> [TESTING.md](TESTING.md#canon-eos-6d-mark-ii) says how to install it and what to report.
+>
+> The [releases of M-Film itself](https://github.com/HNGSeries/mfilm-canon-film-simulation/releases/latest)
+> have the card files for the other cameras, without what this fork adds.
 
 ---
 
@@ -247,7 +254,7 @@ It goes off when you put your eye to the viewfinder, and LiveView brings the vie
 
 ---
 
-## 79 films
+## 89 films
 
 Colour negative, slide, black and white, and cine film, on four shelves. Each film has its own colour,
 grain and halation; rolls come in 36, 24 or 12 frames. Darkrooms also softens each film's prints by its
@@ -272,10 +279,10 @@ own amount; the camera's darkroom has no soften stage ([why](ml-dev/DEVELOPING.m
 </tr>
 </table>
 
-**[All 79 films, on the same photo →](FILMS.md)**
+**[All 89 films, on the same photo →](FILMS.md)**
 
 <!-- film-states:start -->
-**None of the 79 film stocks is measured against the real film yet.** 76 are in the style of their film and not measured yet. 2 (Kodak HIE Infrared, Rollei Infrared 400) are impressions of infrared film: a Canon with its infrared filter in place does not record what that film does. 1 (CineStill 400T) is M-Film's own and stands for no real film. A film stock counts as measured when its colour and tone come within the pass marks of a lab scan of a roll of the real film, shot beside a Canon: [how a film stock becomes measured](docs/paired-shot.md). [Every film stock's state →](FILMS.md)
+**None of the 89 film stocks is measured against the real film yet.** 76 are in the style of their film and not measured yet. 2 (Kodak HIE Infrared, Rollei Infrared 400) are impressions of infrared film: a Canon with its infrared filter in place does not record what that film does. 8 (XWeekly Kodachrome 64, XWeekly Pacific Blues, XWeekly Vintage Kodachrome, XWeekly Reggie's Portra, XWeekly Superia 800, Fujifilm Classic Chrome, Fujifilm Classic Negative, Fujifilm Eterna) follow Fujifilm's film simulations or Fuji X Weekly recipes: a digital camera's look, so there is no roll to measure against. 3 (CineStill 400T, M-Film Nocturne 3200, M-Film Nighthawk 3200) are M-Film's own and stand for no real film. A film stock counts as measured when its colour and tone come within the pass marks of a lab scan of a roll of the real film, shot beside a Canon: [how a film stock becomes measured](docs/paired-shot.md). [Every film stock's state →](FILMS.md)
 <!-- film-states:end -->
 
 Colour for 53 of them comes from film emulation tables by [Pat David](https://patdavid.net),
@@ -297,31 +304,31 @@ still wrong. If you have one marked *needs a tester*, you can help: [TESTING.md]
 <!-- cameras:start -->
 | Camera | Canon firmware | Status | Notes | Card files |
 |---|---|---|---|---|
-| Canon EOS M | 2.0.2 | ✅ **Works** | From 0.2 the film OS loads as a module here too (as on the 550D and 650D), and it starts: tried with 0.2.3, rolls shot and developed in the camera. 0.2 can keep Canon's exposure scale off the viewfinder: *Advanced → Hide Canon's graphics* ([#67](../../issues/67)). | `mfilm-eosm-202-<version>.zip` |
-| Canon EOS 5D Mark II | 2.1.2 | ✅ **Works** | Works since 0.1.3, whose smaller build no longer hangs at power on and fixes the pink prints ([#18](../../issues/18), [#32](../../issues/32)); another owner reports no hang either ([#157](../../issues/157)). From 0.2 the film OS loads as a module here too, and it starts: tried with 0.2.4 on firmware 2.1.2, no hang at power on, the film shelf, a roll loaded, shooting with the frame counter, and the top plate drawn with LiveView off ([#238](../../issues/238)). The in-camera darkroom isn't tried on 0.2 yet: say if it develops a roll. | `mfilm-5d2-212-<version>.zip` |
-| Canon EOS 5D Mark III (firmware 1.1.3) | 1.1.3 | ✅ **Works** | Works since 0.1.3: starts and shoots, and the in-camera darkroom finds the RAWs and develops whole rolls ([#31](../../issues/31)). 0.2 not confirmed here yet: say if it starts. | `mfilm-5d3-113-<version>.zip` |
-| Canon EOS 5D Mark III (firmware 1.2.3) | 1.2.3 | ✅ **Works** | Works since 0.1.3: starts and shoots ([#16](../../issues/16), [#37](../../issues/37)). The darkroom couldn't find the RAWs before 0.1.3; the fix is the same on both firmwares, and a 5D Mark III developed whole rolls with it ([#31](../../issues/31)). 0.2 not confirmed here yet: say if it starts. | `mfilm-5d3-123-<version>.zip` |
-| Canon EOS 6D | 1.1.6 | ✅ **Works** | Works since 0.1.2 ([#17](../../issues/17), [#22](../../issues/22)). From 0.2 the film OS loads as a module here too (as on the 550D and 650D), and it starts: tried with 0.2.1, the film shelf with both dials, and the darkroom's bigger prints ([#17](../../issues/17)). Canon's own screen still shows while a frame is being saved to the card, then M-Film's comes back ([#17](../../issues/17)). 0.2 lights the readout when a dial is turned ([#23](../../issues/23)): say if it still stays dark. | `mfilm-6d-116-<version>.zip` |
-| Canon EOS 6D Mark II | 1.1.1 | 🧪 Builds, needs a tester | New: the first DIGIC 7 camera, on Magic Lantern's own 6D Mark II support (its Midsummer 2025 release), which is itself young. Needs Canon firmware 1.1.1 exactly. The screen draws through this camera's compositor, new ground for M-Film: try it and say what you see. Loading a roll doesn't set ISO, white balance or picture style here (as on the 1300D): Magic Lantern can't change Canon's settings on this body yet, so set white balance to Daylight yourself (Tungsten for a tungsten film) and the film's look comes when the roll is developed. | `mfilm-6d2-111-<version>_BETA.zip` |
-| Canon EOS 50D | 1.0.9 | ✅ **Works** | Works ([#43](../../issues/43)). 0.1.5 repaints the plate when Canon draws over it, but a slight flicker may remain, as on the 500D; 0.1.6 puts the plate together off-screen and puts back only what Canon drew over: reports wanted in [#64](../../issues/64). From 0.2 the film OS loads as a module here too, and it starts: tried with 0.2.4 on firmware 1.0.9, a roll loaded and the top plate drawn with LiveView off ([#211](../../issues/211)). In 0.2.4 the viewfinder HUD doesn't draw in LiveView when *Movie display* is on in Canon's menu: fixed in 0.2.5 ([#221](../../issues/221)), not tried on a camera yet. | `mfilm-50d-109-<version>.zip` |
-| Canon EOS 60D | 1.1.1 | ✅ **Works** | Works since 0.1.3 ([#25](../../issues/25)). 0.1.5: Screen orientation for a broken hinge switch ([#49](../../issues/49)). From 0.2 the film OS loads as a module here too, and it starts: tried with 0.2.4 on firmware 1.1.1, the film shelf with both dials, rolls loaded and counting frames, and the darkroom opens ([#220](../../issues/220)). On a card that already had another device's DCIM folder (`100DMCR6`), Canon shoots into that one, and 0.2.4's darkroom doesn't find those RAWs ("0 prints"). 0.2.5 finds them in the other folder of the same number ([#222](../../issues/222)), not tried on a camera yet. | `mfilm-60d-111-<version>.zip` |
-| Canon EOS 70D | 1.1.2 | ✅ **Works** | Works since 0.1.5, with the film OS as a module ([#40](../../issues/40)). With 0.2.4 on firmware 1.1.2 it loads and develops in the camera, and another owner reports a newer M-Film runs with no issues ([#58](../../issues/58)). On one 70D, 0.1.5 installed Magic Lantern but the camera then started Canon's own firmware ([#58](../../issues/58)). | `mfilm-70d-112-<version>.zip` |
-| Canon EOS 100D / Rebel SL1 / Kiss X7 | 1.0.1 | ✅ **Works** | Works, the film OS as a module since 0.1.5 ([#48](../../issues/48)). 0.1.6 as first released (8 Nov) flickered and took no buttons: fixed in the zips rebuilt on 9 Nov and in 0.2, and its tester says it works again ([#73](../../issues/73)). | `mfilm-100d-101-<version>.zip` |
-| Canon EOS 500D / Rebel T1i / Kiss X3 | 1.1.1 | ✅ **Works** | Works ([#44](../../issues/44)). 0.1.5 repaints the plate when Canon draws over it, but a slight flicker remains; 0.1.6 puts the plate together off-screen and puts back only what Canon drew over: does it still flicker? ([#64](../../issues/64)) From 0.2 the film OS loads as a module here too, and it starts: tried with 0.2.4 on firmware 1.1.1, rolls shot and developed in the camera, Medium (1584 × 1056) at about 30 seconds a frame ([#207](../../issues/207)). Canon's own screen still shows briefly while a frame is saved ([#64](../../issues/64)). | `mfilm-500d-111-<version>.zip` |
-| Canon EOS 550D / Rebel T2i / Kiss X4 | 1.0.9 | ✅ **Works** | Works since 0.1.5, the film OS as a module, darkroom included ([#48](../../issues/48), [#50](../../issues/50)). | `mfilm-550d-109-<version>.zip` |
-| Canon EOS 600D / Rebel T3i / Kiss X5 | 1.0.2 | ✅ **Works** | Starts and shoots since 0.1.5, the film OS as a module ([#46](../../issues/46)). On a tester's 600D the in-camera darkroom develops at all three sizes, Large at about a minute a frame, and every viewfinder HUD draws in LiveView ([#153](../../issues/153)). Shoot with Image quality RAW. | `mfilm-600d-102-<version>.zip` |
-| Canon EOS 650D / Rebel T4i / Kiss X6i | 1.0.4 | ✅ **Works** | Works with the film OS as a module, darkroom included ([#54](../../issues/54)). From 0.1.3 to 0.1.5 the plain zip came without the darkroom (with it built in, the 650D doesn't start: [#34](../../issues/34)): in 0.1.5, take the `-module.zip`. | `mfilm-650d-104-<version>.zip` |
-| Canon EOS 700D / Rebel T5i / Kiss X7i | 1.1.5 | ⚠️ Tried, known problem | 0.1.5's module build works on a tester's 700D, darkroom included ([#19](../../issues/19)), but M-Film's and Canon's menus still glitch over each other; 0.1.6 holds Canon's screen as the film OS opens, and as it closes back to the HUD: reports wanted. From 0.1.3 to 0.1.5 the plain zip came without the darkroom: in 0.1.5, take the `-module.zip`. | `mfilm-700d-115-<version>_BETA.zip` |
-| Canon EOS 1100D / Rebel T3 / Kiss X50 | 1.0.5 | ✅ **Works** | Works on testers' 1100Ds ([#81](../../issues/81), [#109](../../issues/109)): shooting, the frame count in LiveView (the optical viewfinder has nowhere to show one) and the in-camera darkroom at all three sizes, at about 11, 24 and 37 seconds a frame for Small, Medium and Large. Canon's newest firmware for it is 1.0.6, and M-Film needs 1.0.5: on 1.0.6, go back with Canon's 1.0.5 updater first ([#81](../../issues/81)), or *Firmware ver.* → update can stay on *Loading* ([TESTING.md](TESTING.md#if-firmware-ver--update-stays-on-loading)). | `mfilm-1100d-105-<version>.zip` |
-| Canon EOS 1200D / Rebel T5 / Kiss X70 | 1.0.2 | 🧪 Builds, needs a tester | New in 0.2.5, on Magic Lantern's 1200D (1.0.2) port, rebased onto the base (not in Magic Lantern yet). Starts into the film OS on a tester's 1200D ([#187](../../issues/187)); try shooting and developing a roll and say how it goes. | `mfilm-1200d-102-<version>_BETA.zip` |
-| Canon EOS 1300D / Rebel T6 / Kiss X80 | 1.1.0 | 🧪 Builds, needs a tester | New in 0.2.1, on Magic Lantern's own 1300D port, which is new and experimental. Installed with mlinstall over USB, not a firmware update ([TESTING.md](TESTING.md#canon-eos-1300d)). Loading a roll doesn't set ISO, white balance or picture style here: Magic Lantern can't change Canon's settings on the 1300D yet, so the look comes when the roll is developed. Set the camera's white balance to Daylight yourself (Tungsten for a tungsten film): the darkroom develops with the white balance the camera was on. Canon's firmware 1.1.0 comes in two kinds: if the camera hangs at power on, take the battery out and put the old card back. The first tester's 1300D froze at power on with 0.2.1 and 0.2.3: Magic Lantern's 1300D port asked for a lock it hadn't made yet ([#85](../../issues/85)). Their fix is in 0.2.4: with it the film shelf, rolls in the viewfinder and LiveView, and the in-camera darkroom all worked on their camera. Take 0.2.4 or later and say if it works on yours. | `mfilm-1300d-110-<version>_BETA.zip` |
+| Canon EOS M | 2.0.2 | ✅ **Works** | From 0.2 the film OS loads as a module here too (as on the 550D and 650D), and it starts: tried with 0.2.3, rolls shot and developed in the camera. 0.2 can keep Canon's exposure scale off the viewfinder: *Advanced → Hide Canon's graphics* ([#67](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/67)). | `mfilm-eosm-202-<version>.zip` |
+| Canon EOS 5D Mark II | 2.1.2 | ✅ **Works** | Works since 0.1.3, whose smaller build no longer hangs at power on and fixes the pink prints ([#18](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/18), [#32](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/32)); another owner reports no hang either ([#157](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/157)). From 0.2 the film OS loads as a module here too, and it starts: tried with 0.2.4 on firmware 2.1.2, no hang at power on, the film shelf, a roll loaded, shooting with the frame counter, and the top plate drawn with LiveView off ([#238](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/238)). The in-camera darkroom isn't tried on 0.2 yet: say if it develops a roll. | `mfilm-5d2-212-<version>.zip` |
+| Canon EOS 5D Mark III (firmware 1.1.3) | 1.1.3 | ✅ **Works** | Works since 0.1.3: starts and shoots, and the in-camera darkroom finds the RAWs and develops whole rolls ([#31](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/31)). 0.2 not confirmed here yet: say if it starts. | `mfilm-5d3-113-<version>.zip` |
+| Canon EOS 5D Mark III (firmware 1.2.3) | 1.2.3 | ✅ **Works** | Works since 0.1.3: starts and shoots ([#16](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/16), [#37](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/37)). The darkroom couldn't find the RAWs before 0.1.3; the fix is the same on both firmwares, and a 5D Mark III developed whole rolls with it ([#31](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/31)). 0.2 not confirmed here yet: say if it starts. | `mfilm-5d3-123-<version>.zip` |
+| Canon EOS 6D | 1.1.6 | ✅ **Works** | Works since 0.1.2 ([#17](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/17), [#22](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/22)). From 0.2 the film OS loads as a module here too (as on the 550D and 650D), and it starts: tried with 0.2.1, the film shelf with both dials, and the darkroom's bigger prints ([#17](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/17)). Canon's own screen still shows while a frame is being saved to the card, then M-Film's comes back ([#17](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/17)). 0.2 lights the readout when a dial is turned ([#23](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/23)): say if it still stays dark. | `mfilm-6d-116-<version>.zip` |
+| Canon EOS 6D Mark II | 1.1.1 | ⚠️ Tried, known problem | Tried: it runs far enough to develop a roll in the camera, but Canon's own firmware stopped three times while one developed (`ASSERT 0`, TimeCodeMaster.c:467, Dec 2026). The darkroom now rests longer as it works and logs what it was doing: whether that ends the crashes isn't confirmed yet, so develop on a full battery and send `ML/FILMROLL.LOG` if it stops. The first DIGIC 7 camera, on Magic Lantern's own young support for it (its Midsummer 2025 release). Needs Canon firmware 1.1.1 exactly. Loading a roll doesn't set ISO, white balance or picture style here (as on the 1300D): Magic Lantern can't change Canon's settings on this body yet, so set white balance to Daylight yourself (Tungsten for a tungsten film) and the film's look comes when the roll is developed. | `mfilm-6d2-111-<version>_BETA.zip` |
+| Canon EOS 50D | 1.0.9 | ✅ **Works** | Works ([#43](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/43)). 0.1.5 repaints the plate when Canon draws over it, but a slight flicker may remain, as on the 500D; 0.1.6 puts the plate together off-screen and puts back only what Canon drew over: reports wanted in [#64](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/64). From 0.2 the film OS loads as a module here too, and it starts: tried with 0.2.4 on firmware 1.0.9, a roll loaded and the top plate drawn with LiveView off ([#211](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/211)). In 0.2.4 the viewfinder HUD doesn't draw in LiveView when *Movie display* is on in Canon's menu: fixed in 0.2.5 ([#221](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/221)), not tried on a camera yet. | `mfilm-50d-109-<version>.zip` |
+| Canon EOS 60D | 1.1.1 | ✅ **Works** | Works since 0.1.3 ([#25](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/25)). 0.1.5: Screen orientation for a broken hinge switch ([#49](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/49)). From 0.2 the film OS loads as a module here too, and it starts: tried with 0.2.4 on firmware 1.1.1, the film shelf with both dials, rolls loaded and counting frames, and the darkroom opens ([#220](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/220)). On a card that already had another device's DCIM folder (`100DMCR6`), Canon shoots into that one, and 0.2.4's darkroom doesn't find those RAWs ("0 prints"). 0.2.5 finds them in the other folder of the same number ([#222](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/222)), not tried on a camera yet. | `mfilm-60d-111-<version>.zip` |
+| Canon EOS 70D | 1.1.2 | ✅ **Works** | Works since 0.1.5, with the film OS as a module ([#40](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/40)). With 0.2.4 on firmware 1.1.2 it loads and develops in the camera, and another owner reports a newer M-Film runs with no issues ([#58](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/58)). On one 70D, 0.1.5 installed Magic Lantern but the camera then started Canon's own firmware ([#58](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/58)). | `mfilm-70d-112-<version>.zip` |
+| Canon EOS 100D / Rebel SL1 / Kiss X7 | 1.0.1 | ✅ **Works** | Works, the film OS as a module since 0.1.5 ([#48](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/48)). 0.1.6 as first released (8 Nov) flickered and took no buttons: fixed in the zips rebuilt on 9 Nov and in 0.2, and its tester says it works again ([#73](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/73)). | `mfilm-100d-101-<version>.zip` |
+| Canon EOS 500D / Rebel T1i / Kiss X3 | 1.1.1 | ✅ **Works** | Works ([#44](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/44)). 0.1.5 repaints the plate when Canon draws over it, but a slight flicker remains; 0.1.6 puts the plate together off-screen and puts back only what Canon drew over: does it still flicker? ([#64](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/64)) From 0.2 the film OS loads as a module here too, and it starts: tried with 0.2.4 on firmware 1.1.1, rolls shot and developed in the camera, Medium (1584 × 1056) at about 30 seconds a frame ([#207](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/207)). Canon's own screen still shows briefly while a frame is saved ([#64](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/64)). | `mfilm-500d-111-<version>.zip` |
+| Canon EOS 550D / Rebel T2i / Kiss X4 | 1.0.9 | ✅ **Works** | Works since 0.1.5, the film OS as a module, darkroom included ([#48](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/48), [#50](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/50)). | `mfilm-550d-109-<version>.zip` |
+| Canon EOS 600D / Rebel T3i / Kiss X5 | 1.0.2 | ✅ **Works** | Starts and shoots since 0.1.5, the film OS as a module ([#46](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/46)). On a tester's 600D the in-camera darkroom develops at all three sizes, Large at about a minute a frame, and every viewfinder HUD draws in LiveView ([#153](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/153)). Shoot with Image quality RAW. | `mfilm-600d-102-<version>.zip` |
+| Canon EOS 650D / Rebel T4i / Kiss X6i | 1.0.4 | ✅ **Works** | Works with the film OS as a module, darkroom included ([#54](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/54)). From 0.1.3 to 0.1.5 the plain zip came without the darkroom (with it built in, the 650D doesn't start: [#34](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/34)): in 0.1.5, take the `-module.zip`. | `mfilm-650d-104-<version>.zip` |
+| Canon EOS 700D / Rebel T5i / Kiss X7i | 1.1.5 | ⚠️ Tried, known problem | 0.1.5's module build works on a tester's 700D, darkroom included ([#19](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/19)), but M-Film's and Canon's menus still glitch over each other; 0.1.6 holds Canon's screen as the film OS opens, and as it closes back to the HUD: reports wanted. From 0.1.3 to 0.1.5 the plain zip came without the darkroom: in 0.1.5, take the `-module.zip`. | `mfilm-700d-115-<version>_BETA.zip` |
+| Canon EOS 1100D / Rebel T3 / Kiss X50 | 1.0.5 | ✅ **Works** | Works on testers' 1100Ds ([#81](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/81), [#109](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/109)): shooting, the frame count in LiveView (the optical viewfinder has nowhere to show one) and the in-camera darkroom at all three sizes, at about 11, 24 and 37 seconds a frame for Small, Medium and Large. Canon's newest firmware for it is 1.0.6, and M-Film needs 1.0.5: on 1.0.6, go back with Canon's 1.0.5 updater first ([#81](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/81)), or *Firmware ver.* → update can stay on *Loading* ([TESTING.md](TESTING.md#if-firmware-ver--update-stays-on-loading)). | `mfilm-1100d-105-<version>.zip` |
+| Canon EOS 1200D / Rebel T5 / Kiss X70 | 1.0.2 | 🧪 Builds, needs a tester | New in 0.2.5, on Magic Lantern's 1200D (1.0.2) port, rebased onto the base (not in Magic Lantern yet). Starts into the film OS on a tester's 1200D ([#187](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/187)); try shooting and developing a roll and say how it goes. | `mfilm-1200d-102-<version>_BETA.zip` |
+| Canon EOS 1300D / Rebel T6 / Kiss X80 | 1.1.0 | 🧪 Builds, needs a tester | New in 0.2.1, on Magic Lantern's own 1300D port, which is new and experimental. Installed with mlinstall over USB, not a firmware update ([TESTING.md](TESTING.md#canon-eos-1300d)). Loading a roll doesn't set ISO, white balance or picture style here: Magic Lantern can't change Canon's settings on the 1300D yet, so the look comes when the roll is developed. Set the camera's white balance to Daylight yourself (Tungsten for a tungsten film): the darkroom develops with the white balance the camera was on. Canon's firmware 1.1.0 comes in two kinds: if the camera hangs at power on, take the battery out and put the old card back. The first tester's 1300D froze at power on with 0.2.1 and 0.2.3: Magic Lantern's 1300D port asked for a lock it hadn't made yet ([#85](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/85)). Their fix is in 0.2.4: with it the film shelf, rolls in the viewfinder and LiveView, and the in-camera darkroom all worked on their camera. Take 0.2.4 or later and say if it works on yours. | `mfilm-1300d-110-<version>_BETA.zip` |
 | Canon EOS M2 | 1.0.3 | 🧪 Builds, needs a tester | New, on a port of Magic Lantern to the M2 made by its community, which isn't in Magic Lantern's own source and hasn't been tried with M-Film yet. Canon's newest firmware for it is 1.0.4, and M-Film needs 1.0.3: stay on 1.0.3, don't update to 1.0.4. The zip has no `ML-SETUP.FIR`, so *Firmware ver.* → update can't set the camera to start Magic Lantern: for now it's for M2s that already start Magic Lantern from a card ([TESTING.md](TESTING.md#canon-eos-m2)). mlinstall may set this up, as on the 1300D, but no one has tried it on an M2 yet. Try it and say if it starts. | `mfilm-eosm2-103-<version>_BETA.zip` |
 
 **Not yet:** 5D Mark IV, 5DS R, 7D Mark II, 77D, 80D, 200D, 750D, 850D, M50, R, R5, R6, RP, SX70 HS, SX740 HS (Magic Lantern itself is still experimental on these) · 7D (Magic Lantern's current source doesn't build it) · 800D, M6 (Magic Lantern has no port for it yet).
 <!-- cameras:end -->
 
 ✅ tried on the camera and works · ⚠️ tried, with a problem · 🧪 builds; waiting for someone to try it. From 0.2 the film OS is a module on every camera ([why](ml-dev/MEMORY.md)): one zip a camera. *0.2 not confirmed here yet*: the camera worked up to 0.1.6, with the film OS built in, and nobody has said yet whether 0.2's module starts on it. The card files are in each
-[release](../../releases/latest). From 0.2.5 a zip is named for the camera, its firmware and the version, `mfilm-eosm-202-0.2.5.zip`, with `_BETA` on the cameras not yet tried, or with a known problem (`mfilm-eosm2-103-0.2.5_BETA.zip`); 0.2.4's were `M-Film-0.2.4-camera-EOSM.202.zip`, and up to 0.2.3 a zip's name had no version in it: `M-Film-camera-EOSM.202.zip`. The list lives in [`ml-dev/cameras.txt`](ml-dev/cameras.txt); porting
+[release of M-Film](https://github.com/HNGSeries/mfilm-canon-film-simulation/releases/latest); this fork has made none, and keeps the 6D Mark II's in [`dist/`](dist/). From 0.2.5 a zip is named for the camera, its firmware and the version, `mfilm-eosm-202-0.2.5.zip`, with `_BETA` on the cameras not yet tried, or with a known problem (`mfilm-eosm2-103-0.2.5_BETA.zip`); 0.2.4's were `M-Film-0.2.4-camera-EOSM.202.zip`, and up to 0.2.3 a zip's name had no version in it: `M-Film-camera-EOSM.202.zip`. The list lives in [`ml-dev/cameras.txt`](ml-dev/cameras.txt); porting
 notes in [PORTING.md](PORTING.md).
 
 ### Putting it on the camera
@@ -407,7 +414,7 @@ About 45 MB for Windows and 30 MB for a Mac.
 **Windows:** *More info* → *Run anyway*. **Mac:** *System Settings → Privacy & Security*, scroll down, *Open Anyway*
 (macOS 14 and older: right-click the app → *Open*); if it still won't open,
 `xattr -dr com.apple.quarantine "/Applications/Darkrooms.app"`. Windows Security has called Darkrooms 0.1.1 a trojan
-(`Trojan:Win32/Bearfoos.B!ml`), a guess of its machine-learning model that has been reported to Microsoft as wrong ([#152](../../issues/152)).
+(`Trojan:Win32/Bearfoos.B!ml`), a guess of its machine-learning model that has been reported to Microsoft as wrong ([#152](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/152)).
 
 **It updates itself.** When a new version is out it says so at the top, shows what's new, and installs it with one
 click. Keep it somewhere you can write to (on a Mac, in Applications).
@@ -436,13 +443,13 @@ Both use the same developing pipeline and colour tables, so a roll comes out in 
 Download it directly here: **[Darkrooms (with an S) — Latest Release](https://github.com/HNGSeries/Darkrooms-app/releases/latest)**.
 
 **The shutter won't release on my EOS M. What can I do?**
-From 0.2 on, M-Film never holds the shutter back by itself ([#83](../../issues/83)). What to try depends on the lens:
+From 0.2 on, M-Film never holds the shutter back by itself ([#83](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/83)). What to try depends on the lens:
 
 - **Adapted or manual lens:** in Canon's menu, *Custom Functions (C.Fn)* → *Release shutter w/o lens* → *Enable*. Without it the EOS M won't fire with a lens it can't see.
 - **EF-M zoom with IS** (18-55, 11-22, 55-200): Magic Lantern has a long-known shutter bug on the EOS M with these lenses, more often with cards over 32 GB. With the camera on, press the lens release, twist the lens a little off and back on: the shutter then works until the camera is switched off. Or press the shutter button three times right after switching the camera on. A card of 32 GB or less usually avoids it.
 - **Autofocus:** loading a roll sets the camera to the film's ISO. With a slow film in dim light the camera may not find focus, and it won't fire until it does: try once in bright light.
 
-Still stuck? Say in [#83](../../issues/83) which lens and which M-Film version, whether the shutter fires with the card taken out, and attach `ML/FILMROLL.LOG` from the card.
+Still stuck? Say in [#83](https://github.com/HNGSeries/mfilm-canon-film-simulation/issues/83) which lens and which M-Film version, whether the shutter fires with the card taken out, and attach `ML/FILMROLL.LOG` from the card.
 
 ---
 

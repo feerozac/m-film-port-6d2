@@ -32,6 +32,8 @@ jobs:
   # frames that clip below and above the camera's white level (ml-dev/filmos/sim/colourtest.py). And
   # the films' colour tables: every film has one, and a film without one fails and says so (tabletest.sh);
   # and the tone the Film-Luts tables are fed has the contrast of the camera's own JPEG (tonetest.py).
+  # Push processing: a stop and a second one raise the contrast and the grain (pushtest.py). And the desktop
+  # darkroom, which develops with the same code, on a made-up card (darkroom/apptest.py).
   # Last, the measuring command on a paired shot that is drawn because none has been shot: chart
   # patches in two sets of pictures (ml-dev/films/measuretest.py), and the darkroom developing the
   # paired shot's RAW frames with a held scanner exposure (looktest.py), and a look built from the
@@ -59,6 +61,10 @@ jobs:
         run: bash ml-dev/filmos/sim/tabletest.sh
       - name: What the Film-Luts tables are fed
         run: python ml-dev/filmos/sim/tonetest.py
+      - name: Push processing
+        run: python ml-dev/filmos/sim/pushtest.py
+      - name: The desktop darkroom on a made-up card
+        run: python darkroom/apptest.py
       - name: A picture in the docs for every film on the shelf
         run: python ml-dev/films/pictures.py --list
       - name: Every film stock's state on the pages, and no claim of a match
@@ -288,7 +294,9 @@ jobs:
             says which, what was changed and what you may do.
       # mfilm.app's install page serves the newest release's zips from the site itself (pages.yml, dl/).
       # A release made with GITHUB_TOKEN doesn't start other workflows, but a workflow_dispatch does.
+      # Only in M-Film's own repository, which has the website: this fork has no pages.yml.
       - name: Publish the new zips on mfilm.app
+        if: ${{ hashFiles('.github/workflows/pages.yml') != '' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run pages.yml -R "$GITHUB_REPOSITORY" --ref main

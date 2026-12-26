@@ -13,7 +13,8 @@ makes), and writes
     docs/films/<film>.jpg       900 x 600, the pictures of FILMS.md and of the website
     docs/films/grid.jpg         all of them on one sheet, named
     docs/samples/<film>.jpg     1200 x 800, the nine the READMEs show
-    site/assets/img/samples/<film>.jpg  the same, the stills under the website's camera (assets/sim/embed.js)
+    site/assets/img/samples/<film>.jpg  the same, the stills under the website's camera (assets/sim/embed.js),
+                                        in a repository that has the website
 
 Run it again whenever the colour changes. It stops if the Film-Luts LUTs have
 not been fetched, so a picture never shows a plain print in place of a film's
@@ -114,12 +115,14 @@ def grid(keys, prints):
 
 
 def write(dest, keys, prints):
-    """The pictures into dest/docs/films, dest/docs/samples and dest/site/assets/img/samples; the files written."""
+    """The pictures into dest/docs/films, dest/docs/samples and, with a website, dest/site/assets/img/samples; the files written."""
     from PIL import Image
     made = []
     by = dict(zip(keys, prints))
     for sub, names, size, quality in (("docs/films", keys, (900, 600), 86), ("docs/samples", SAMPLES, (1200, 800), 88),
-                                      ("site/assets/img/samples", SITE, (1200, 800), 88)):
+                                      ("site/assets/img/samples", SITE if (ROOT / "site").is_dir() else [], (1200, 800), 88)):
+        if not names:
+            continue
         (dest / sub).mkdir(parents=True, exist_ok=True)
         for key in names:
             p = dest / sub / (key + ".jpg")
