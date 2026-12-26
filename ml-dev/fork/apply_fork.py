@@ -79,6 +79,24 @@ edit("src/zebra.c",
      '#include "zebra.h"\n#include "filmroll.h"\n',
      '#include "filmroll.h"')
 
+# DIGIC 6 and later: Magic Lantern's redraw repaints Canon's LiveView and nothing else ("out of luck"), so on the
+# 6D2 a screen of Canon's opened over the top plate (ISO, Q, the menu) stayed blank. The dialog on top is repainted
+# too, as on DIGIC 4 and 5. Its type must point into ROM before it is read: what is on top in LiveView isn't always
+# a dialog here. Not in playback, where Magic Lantern found a repaint stops the touch screen (its issue 2901).
+edit("src/zebra.c",
+     "    else\n    {\n        clrscr(); // out of luck, fallback\n    }\n#else\n\n    //~ if (disable_redraw) \n",
+     "#ifdef FEATURE_FILMROLL\n"
+     "    struct gui_task * film_top = gui_task_list.current; // film-mode fork: the dialog on top\n"
+     "    struct dialog * film_dialog = film_top ? film_top->priv : 0;\n"
+     "    if (film_dialog && film_dialog != LiveViewApp_dialog && !PLAY_MODE\n"
+     "        && (uintptr_t) film_dialog->type >= 0xE0000000 && streq(film_dialog->type, \"DIALOG\"))\n"
+     "    {\n        dialog_redraw(film_dialog);\n    }\n"
+     "    else if (!LiveViewApp_dialog)\n"
+     "#else\n    else\n#endif\n"
+     "    {\n        clrscr(); // out of luck, fallback\n    }\n#else\n\n    //~ if (disable_redraw) \n",
+     "film-mode fork: the dialog on top")
+
+
 def upgrade(rel, older, new):
     """an earlier form of an edit on a checkout patched before it changed: the new one in its place"""
     p = root / rel

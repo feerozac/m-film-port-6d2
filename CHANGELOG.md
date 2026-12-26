@@ -15,6 +15,8 @@ M-Film 0.3.0 with these on top. The numbers in brackets further down are M-Film'
 - **89 films**: five [Fuji X Weekly](https://fujixweekly.com/) recipes, the three Fujifilm film simulations they start
   from, and the Night Series, Nocturne 3200 and Nighthawk 3200. Each has a canister label of its own. The shelf's
   PROCESS chip is wide enough for *DIGITAL*, which ran into the next one.
+- **6D Mark II: Canon's screens with a roll loaded** (ISO, Q, the menu) came up blank over the top plate: M-Film wiped
+  them along with its own screen. It now takes only its own off, and has Canon repaint. Not tried on a camera yet.
 - **The desktop darkroom** in `darkroom/`: develops the card's rolls on a computer.
 
 ## 0.3.0

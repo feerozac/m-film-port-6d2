@@ -837,6 +837,27 @@ static void fos_rgba_clear()
     memset(rgb_vram_info->bitmap_data, 0, BMP_VRAM_SIZE * 4);
 }
 
+/* The HUD or the plate off the shared layer, and nothing of Canon's with it.
+ * By the time hud_step sees that a screen of Canon's has come up (ISO, Q, the
+ * menu), Canon has drawn it into this same layer, and draws it only once:
+ * wiping all of the layer left it blank. So only the pixels that are still as
+ * bmp.c's conversion put them there from the canvas go. The canvas goes too,
+ * or the next conversion would bring them back. */
+extern uint32_t indexed2rgb(uint8_t color);
+
+static void fos_rgba_take_ours()
+{
+    const uint8_t *canvas = bmp_vram();
+    if (rgb_vram_info && canvas)
+    {
+        canvas -= BMP_HDMI_OFFSET;
+        uint32_t *px = (uint32_t *) rgb_vram_info->bitmap_data;
+        for (int i = 0; i < BMP_VRAM_SIZE; i++)
+            if (canvas[i] && px[i] == indexed2rgb(canvas[i])) px[i] = 0;
+    }
+    clrscr();                           /* and asks for the recompose (bmp_fill) */
+}
+
 static uint32_t fos_rgba_entry(int i)
 {
     uint32_t rgb;
@@ -2589,6 +2610,11 @@ static void hud_step()
          * done (#17). 20 s at most, should the camera never say it has finished. */
         int longest = saving ? 20000 : 4000;
         int unasked = visible && !HUD_HOLDS;        /* the EOS M's setting turned off */
+#ifdef FEATURE_VRAM_RGBA
+        /* nothing holds Canon's screen back here: one that is up while no frame
+         * is being taken is being looked at, so it is repainted at once */
+        if (!visible && !shooting && DISPLAY_IS_ON && !display_idle()) asked = 1;
+#endif
         if (ui_running || asked || unasked || (now - gone_since > 700 && !shooting) || now - gone_since > longest)
         {
             dbg("hud: Canon's screen given back after %d ms%s", now - gone_since,
@@ -2600,8 +2626,11 @@ static void hud_step()
             /* ours out of the shared layer, and Canon's screen back with a
              * redraw of our own (the ML menu's close does the same; the
              * enable below only redraws if its dirty bit held, and the 6D2's
-             * is a stand-in address) */
-            if (!ui_running) { clrscr(); fos_rgba_clear(); redraw(); }
+             * is a stand-in address). Canon has to be asked: ours may have
+             * gone over a part of its screen, or wiped it before. Outside
+             * LiveView Magic Lantern's redraw left Canon out on these
+             * cameras: apply_fork.py has it repaint the dialog on top. */
+            if (!ui_running) { fos_rgba_take_ours(); redraw(); }
 #endif
             if (!ui_running) { vram_shown = 0; canon_gui_enable_front_buffer(1); }
             if (unasked) hud_dirty = 1;
@@ -2611,12 +2640,11 @@ static void hud_step()
     /* the plate off (LiveView on, or a Canon menu over it): hand the screen back */
     if (plate_drawn && !plate)
     {
-#if !FOS_LV_ONLY
+#ifdef FEATURE_VRAM_RGBA
+        if (!ui_running) fos_rgba_take_ours();      /* not all of the layer: Canon's screen is in it by now */
+#elif !FOS_LV_ONLY
         uint8_t *vram = bmp_vram();
         if (vram && display_idle() && !ui_running) fos_hud_plate_clear(vram, BMPPITCH, &hud_pal);
-#endif
-#ifdef FEATURE_VRAM_RGBA
-        if (!ui_running) { fos_rgba_clear(); ml_refresh_display_needed = 1; }
 #endif
         plate_drawn = 0;
 #if !FOS_LV_ONLY
