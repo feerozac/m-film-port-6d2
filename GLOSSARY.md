@@ -13,7 +13,7 @@ The work that brings M-Film to a new camera. It is done when the camera has its 
 _Avoid_: support (for a camera nobody has tried)
 
 **Camera status**:
-How far M-Film has got on a camera. The statuses are **Working** (tried, works), **Issues** (tried, with a known problem), **Testing** (has a download, nobody has tried it), **Planned** and **No** (Magic Lantern can't run there yet).
+How far M-Film has got on a camera. The statuses are **Working** (tried, works), **Issues** (tried, with a known problem), **Testing** (has a download, nobody has shot and developed a roll on it yet), **Planned** and **No** (Magic Lantern can't run there yet).
 _Avoid_: supported, experimental
 
 **Base**:

@@ -376,7 +376,7 @@ def main():
     ap.add_argument("art", help="art/canisters of mfilm-sony-film-simulation")
     ap.add_argument("out", help="FOSCANS.BIN")
     ap.add_argument("--preview", help="a PNG of every label as it will be on the screen")
-    ap.add_argument("--only", default="")
+    ap.add_argument("--only", default="", help="draw only these films, by key, with commas; with --keep the file's others stay")
     ap.add_argument("--keep", action="store_true", help="leave the labels the file already has, draw only the others")
     a = ap.parse_args()
 
@@ -386,14 +386,19 @@ def main():
     LIVERIES = dict(liveries(lv), **lv.LIVERIES)        # the Sony art's own first
 
     keys = canon_keys()
+    kept = labels_in(a.out) if a.keep else {}
     if a.only:
-        keys = [k for k in keys if k in a.only.split(",")]
-    missing = [k for k in keys if k not in LIVERIES]
+        only = a.only.split(",")
+        unknown = [k for k in only if k not in keys]
+        if unknown:
+            sys.exit("--only: no such film: " + ", ".join(unknown))
+        kept = {k: v for k, v in kept.items() if k not in only}
+        keys = [k for k in keys if k in only or k in kept]
+    missing = [k for k in keys if k not in LIVERIES and k not in kept]
     if missing:
         print("no Sony label for:", ", ".join(missing), "(they keep the painted one)", file=sys.stderr)
-    keys = [k for k in keys if k in LIVERIES]
+    keys = [k for k in keys if k in LIVERIES or k in kept]
 
-    kept = labels_in(a.out) if a.keep else {}
     inks = Inks()
     entries, blobs, previews = [], [], []
     for key in keys:
