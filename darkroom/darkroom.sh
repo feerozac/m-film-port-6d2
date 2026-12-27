@@ -4,4 +4,4 @@
 set -e
 cd "$(dirname "$0")"
 make -C ../ml-dev/filmos/sim out/devtest out/FOSFILMS.BIN
-exec python3 app.py
+exec python3 app.py "$@"

@@ -67,6 +67,12 @@ The camera side is free and open, for everyone.
 > C compiler once — on macOS, `xcode-select --install`). It builds the engine and opens the
 > app in your browser at `127.0.0.1:8977`; everything stays on your computer.
 >
+> To use it from a phone: `./darkroom/darkroom.sh --lan` also serves the app on your Wi-Fi
+> and prints the address to open on the phone (the card still goes in the computer). Open it
+> in the phone's browser and use *Add to Home Screen* — it installs as the Darkroom app, with
+> its own icon, and works full screen. Without `--lan` the app is reachable from this
+> computer only.
+>
 > If the camera ever shows **"Crash detected — log file saved"**, the roll and its prints are
 > safe: restart the camera and develop again, and the prints already made are skipped. A watch
 > task writes what the film OS was doing at that moment to `ML/FILMROLL.LOG` (debug log on or

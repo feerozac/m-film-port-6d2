@@ -12,8 +12,14 @@ sees the roll as undeveloped, and you can develop there too.
     python3 app.py           the same, if the engine is already built
 
 Everything stays on this computer: the server listens on 127.0.0.1 only.
+
+With --lan it listens on the local network too, so a phone on the same Wi-Fi
+can open it (the address is printed) and keep it on the home screen as an app
+- the card still goes in this computer. Anyone on the network could then use
+the darkroom while it runs; it only ever reads the card and writes prints.
 """
 
+import base64
 import io
 import json
 import os
@@ -34,6 +40,68 @@ ENGINE = REPO / "ml-dev" / "filmos" / "sim" / "out" / "devtest"
 FILMS_BIN = ENGINE.parent / "FOSFILMS.BIN"     # the films beyond the built-in eight
 TABLES = HERE / ".tables"
 PORT = 8977
+
+# the home-screen icons: a film strip, drawn once and embedded (PNG bytes)
+ICONS = {
+    "icon-192.png":
+        "iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAChElEQVR42u3bvU3DQBiA4cRyHblKzQgZBGUJdmEKWCJiBmgz"
+        "AiVlSkoKmgiRy8nnn/t5nhIiB5tX5/sc2O6H3QbG6lwCBISAEBACAgEhIASEgEBACAgBISAQEAJCQAgIBISAEBACQkAgIASE"
+        "gBAQCAgBISAEBAJCQAgIAYGAEBACQkAICASEgBAQjekjX3c6DC5WU47ny2QrkHoaFPlL79RDyq++Uw8pAXTqIaUhUxjGeARE"
+        "ofr0Q9x6YJCyhWr2mKWc+GQrUOBxU+STKMcs7sTdwrAHQkAICAHBigEFRsHRU2KzxyzlxK9t98Nu1jegAoGB3y0MeyAEhIAQ"
+        "EAgIASEgBAR39cu/5cPrm+s+n8+nx5pXIPVUdoU79WjIHgibaASEKYws5qaCNosCynHk/v16ERm5hWVXT/wLBKSeTekNCSjf"
+        "eopoSEAIqN7lJ/9FSEAICAEhIATE/EY8X875kbSAEFDVi1Dmn4gJKOuG8v88VUD5NlTEp/H+nGP9hvw9EEvPZW5hmMJAQAgI"
+        "ASEg2rToGP/98eyKW4FAQAgIASEgBAQCQkAICAGBgBAQAkJAICAEhIAQEAgIASEgBAQCIs2i/xf29fLuiluBQEAICAEhIAQE"
+        "AkJAFGiCB4nH8+Xfr58Og2PWeuKTrUC3frjwtxyz6BN3C8MeCAEhIAQEKwYUGAVHT4nNHrOUE7+23Q+7Wd+ACgQGfrcw7IEQ"
+        "EAJCQNFbJ+ygo1YgDakn9RamIfWk7oE0pJ5bQg8SwRSGgBAQAgIBISAEhIBAQAgIASEgBAQCQkAICAGBgBAQAkJAICAEhIAQ"
+        "EAgIASEgBISAQEAICAEhIBAQAkJACAgEhIAQEAKCP34ATjTCJc5F+5sAAAAASUVORK5CYII=",
+    "icon-512.png":
+        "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",
+    "icon-180.png":
+        "iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAACZUlEQVR42u3dvU3DQBiA4dhyHblKzQgZBGUJdmEKWCJiBmgz"
+        "AiVlSkoKmkgkh7HN+bvz85QEDmRe3V+QaHb9dgPXtB4B4kAciANxIA7EgTgQB+JAHCAOxIE4EAfiQByIA3EgDsQB4kAciANx"
+        "IA7EgTgQB+JAHCAOxIE4EAfiQByIA3FQi27g5x33vYdVjcPpPNvMoYzKDPyFtsrQx8g4lLHmPlpl6MNpBUdZxEEG3cSvv3Vi"
+        "HrdfMVqE0eaZORJ3KQOvWYwWbTTLCuJAHIgDcVBHHImT0ohDlNEijHapSfxfWe+trEHiuGtZwZ4DcSAOxIE4EAfioBZdtu90"
+        "9/zicc/i/eG+qplDGSU+zFYZ+rDnQByUuCHl50Yy+IJr5ljyiJHt3GHmKPLk+f1qzCnEzIE4Qk4bwdcXcSxfRtg+xIE4EAfi"
+        "QByIo1Z/utoKeA8mjhB9uCGlMN5byTR53LrjivzGrJljyfUl+Fv2Zo6g+1MzB+JAHIgDcSAOj4Alj7Kfb48etJkDcSAOxAHi"
+        "QByIA3EgDsSBOBAH4kAcIA7EgTgQB+JAHIiDouX46/OPp1cP2syBOBAH4gBxIA7EgThYztRLsMPpfPXjx31vtEJHm2fmuPUz"
+        "pV8yWuTRLCuIA3EgDsRBHXEkTkojDlFGizDapWbXb/9paIqQOO5aVrDnQBxkimPi5StFbzh+nzn0sdoyBi0r+lhnGUP3HPpY"
+        "YRmb9D0HNqQgDsSBOBAH4kAciANxIA7EAeJAHIgDcSAOxIE4EAfiQBwgDsSBOBAH4kAciANxIA7EgThAHIgDcSAOxIE4EAd1"
+        "+AKhNrwNrlR6HgAAAABJRU5ErkJggg==",
+}
+
+MANIFEST = dict(
+    name="M-Film Darkroom", short_name="Darkroom", start_url="/", display="standalone",
+    background_color="#16100e", theme_color="#16100e",
+    icons=[dict(src="/icon-192.png", sizes="192x192", type="image/png"),
+           dict(src="/icon-512.png", sizes="512x512", type="image/png")])
 
 
 def engine_env(**extra):
@@ -274,6 +342,14 @@ PAGE = r"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>M-Film Darkroom</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="/icon-192.png">
+<meta name="theme-color" content="#16100e">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Darkroom">
 <style>
 :root { --bg:#16100e; --panel:#221813; --ink:#e8ddd2; --dim:#a08d7c; --red:#c8401e; --amber:#e0a458; }
 * { box-sizing:border-box; margin:0; }
@@ -500,6 +576,22 @@ class Handler(BaseHTTPRequestHandler):
             self.send_header("Content-Length", str(len(body)))
             self.end_headers()
             self.wfile.write(body)
+        elif self.path == "/manifest.webmanifest":
+            body = json.dumps(MANIFEST).encode()
+            self.send_response(200)
+            self.send_header("Content-Type", "application/manifest+json")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+        elif self.path in ("/icon-192.png", "/icon-512.png", "/apple-touch-icon.png"):
+            name = "icon-180.png" if "apple" in self.path else self.path[1:]
+            data = base64.b64decode(ICONS[name])
+            self.send_response(200)
+            self.send_header("Content-Type", "image/png")
+            self.send_header("Content-Length", str(len(data)))
+            self.send_header("Cache-Control", "max-age=86400")
+            self.end_headers()
+            self.wfile.write(data)
         elif self.path == "/api/progress":
             with job_lock:
                 self._json(dict(job))
@@ -592,17 +684,31 @@ class Handler(BaseHTTPRequestHandler):
         pass
 
 
+def lan_ip():
+    """This computer's address on the local network; '' when there is none."""
+    import socket
+    try:
+        s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+        s.connect(("192.0.2.1", 1))         # no packet is sent: it just picks the route
+        ip = s.getsockname()[0]
+        s.close()
+        return ip
+    except OSError:
+        return ""
+
+
 def main():
     if not ENGINE.is_file() or not FILMS_BIN.is_file():
         print(f"the engine is not built yet: run  make -C {ENGINE.parent.parent} out/devtest out/FOSFILMS.BIN",
               file=sys.stderr)
         print("(or start the app with ./darkroom.sh, which builds it)", file=sys.stderr)
         sys.exit(1)
+    lan = "--lan" in sys.argv
     make_tables()
     srv = None
     for port in range(PORT, PORT + 10):
         try:
-            srv = ThreadingHTTPServer(("127.0.0.1", port), Handler)
+            srv = ThreadingHTTPServer(("0.0.0.0" if lan else "127.0.0.1", port), Handler)
             break
         except OSError:
             print(f"port {port} is in use (the darkroom already open in another window?), trying {port + 1}",
@@ -612,6 +718,13 @@ def main():
         sys.exit(1)
     url = f"http://127.0.0.1:{port}"
     print(f"M-Film Darkroom: {url}  (Ctrl-C stops it)")
+    if lan:
+        ip = lan_ip()
+        if ip:
+            print(f"on your phone (same Wi-Fi): http://{ip}:{port}")
+            print("add it to the phone's home screen to keep it as an app")
+        else:
+            print("--lan: this computer doesn't seem to be on a network", file=sys.stderr)
     threading.Timer(0.4, lambda: webbrowser.open(url)).start()
     try:
         srv.serve_forever()
