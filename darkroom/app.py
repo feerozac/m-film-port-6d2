@@ -620,7 +620,8 @@ document.addEventListener('keydown', e => {
   else if (e.key === 'Escape') viewClose();
 });
 
-$('#scan').onclick = scan;
+$('#scan').onclick = () => scan();
+if ($('#card').value.trim()) scan();   // the card it looked at last time, straight away
 api('/api/progress').then(j => { if (j.running || j.prints.length) poll(); });
 </script></body></html>
 """
