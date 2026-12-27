@@ -55,6 +55,14 @@ The camera side is free and open, for everyone.
 > round the lamps, and **Nighthawk 3200**, a red-forward panchromatic B&W that brings
 > lamplit faces up bright against ink-black streets.
 >
+> The **Portrait Series** adds **Dhaka 400**, M-Film's own colour negative made for deep
+> skin (South Asian, African), with OM System's colour science as the compass: the dark
+> orange and red-brown hues that deep skin lives in are held in place and enriched — never
+> pushed toward magenta (ashy) or yellow (sallow) — a third of a stop of extra exposure and
+> a lifted warm toe keep the shadow side of a face open, the red curve is the gentlest of
+> the three so skin grades smoothly, highlights roll off golden so the sheen on skin glows
+> instead of clipping, and the skies go deep OM blue.
+>
 > **Developing on the computer:** the `darkroom/` folder holds the M-Film Darkroom, a small
 > desktop app that develops your rolls from the SD card through the *same* C darkroom the
 > camera runs — identical prints, under a second a frame instead of ~35 s, and no battery

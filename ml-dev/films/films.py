@@ -139,6 +139,26 @@ FILMS["nighthawk3200"] = dict(
     halation=0.01, hal_thr=0.90, grain=0.05, grain_size=1.55, soft=0.7,
 )
 
+# The Portrait Series: M-Film's own stock for deep skin (South Asian, African),
+# with OM System's colour science as the compass. Deep skin lives in the dark
+# orange and red-brown hues: those are held in place and enriched (never pushed
+# toward magenta, which turns deep skin ashy, nor toward yellow, which goes
+# sallow). A third of a stop of extra exposure and a lifted, warm-floored toe
+# keep the shadow side of a face open; the red curve is the gentlest of the
+# three so skin grades smoothly; the shoulder rolls off golden (blue white
+# lowest) so the sheen on skin glows instead of clipping. The OM signature:
+# blues deepened cyan-to-blue and enriched, greens calmed toward yellow so
+# foliage never competes with a face.
+FILMS["dhaka400"] = dict(
+    name="M-Film Dhaka 400", iso=400, kind="neg", short="Dhaka400", balance=5500, ev=0.4, sat=0.98,
+    contrast=(0.152, 0.162, 0.158), pivot=(-0.2, -0.02, 0.06),
+    black=(0.038, 0.03, 0.026), white=(0.952, 0.942, 0.912),
+    hues=[("red", "orange", 0.05, 1.06), ("orange", "orange", 0.0, 1.14),
+          ("yellow", "orange", 0.08, 1.02), ("green", "yellow", 0.12, 0.85),
+          ("cyan", "blue", 0.12, 1.10), ("blue", "blue", 0.0, 1.18)],
+    halation=0.01, hal_thr=0.95, grain=0.013, grain_size=0.9, soft=0.65,
+)
+
 FILMS.update(FILM_LUTS)
 FILMS.update(SPEKTRA)       # the film stocks on the shelf only from spektrafilm (spektra.py)
 
@@ -149,7 +169,7 @@ FILMS.update(RECIPES)
 # itself (#120). OWN: M-Film's own inventions, which stand for no real film. IMPRESSION: infrared film, which a
 # Canon with its infrared filter in place does not record as the film does, so no look built from its frame can
 # match. Every other film stock is "in the style of" its film until a paired shot measures it (states.py).
-OWN = {"cinestill400t", "nocturne3200", "nighthawk3200"}
+OWN = {"cinestill400t", "nocturne3200", "nighthawk3200", "dhaka400"}
 IMPRESSION = {"hie", "ir400"}
 
 
