@@ -63,6 +63,12 @@ The camera side is free and open, for everyone.
 > film, time and aperture in the EXIF to `~/Pictures/M-Film/`. The card is never written:
 > the camera still sees the roll as undeveloped, so you can develop in camera too.
 >
+> The film is yours to choose after the fact: each roll's **Film** picker defaults to the
+> stock it was shot on, but any of the films develops it instead — each choice goes to its
+> own folder, so developing a roll as HP5 and again as Portra keeps both. Raw files shot
+> without a roll loaded appear under **Off the rolls**: pick a film for them and develop;
+> their time and aperture come from the files' own EXIF.
+>
 > To run it: clone this repository, then `./darkroom/darkroom.sh` (it needs Python 3 and a
 > C compiler once — on macOS, `xcode-select --install`). It builds the engine and opens the
 > app in your browser at `127.0.0.1:8977`; everything stays on your computer.

@@ -193,7 +193,8 @@ def locate_raw(raws, name):
 
 
 def scan_card(card):
-    """Every roll on the card, newest first, each frame located on disk."""
+    """Every roll on the card, newest first, each frame located on disk,
+    and the raw files that are on no roll (shot without M-Film loaded)."""
     card = Path(card).expanduser()
     dcim = card / "DCIM"
     if not dcim.is_dir():
@@ -221,7 +222,10 @@ def scan_card(card):
         r["found"] = found
         rolls.append(r)
     rolls.sort(key=lambda r: r["roll"], reverse=True)
-    return rolls
+    used = {fr["path"] for r in rolls for fr in r["frames"] if fr["path"]}
+    loose = [dict(file=f.name, path=str(f))
+             for _, f in sorted(raws.items()) if str(f) not in used]
+    return rolls, loose
 
 
 def card_push(card):
@@ -269,6 +273,16 @@ def read_exif(path):
                 n, d = rational(vo)
                 if d:
                     out["flen"] = f"{round(n / d)}mm"
+            elif tag == 0x829D and typ == 5:         # FNumber
+                n, d = rational(vo)
+                if n and d:
+                    f = n / d
+                    out["fnumber"] = f"{f:.1f}".rstrip("0").rstrip(".")
+            elif tag == 0x9003 and typ == 2:         # DateTimeOriginal "YYYY:MM:DD HH:MM:SS"
+                p = u32(vo)
+                s = data[p:p + 19].decode("ascii", "replace")
+                if len(s) == 19 and s[4] == s[7] == ":":
+                    out["date"] = s[:10].replace(":", "-") + s[10:16]
         return out
     except Exception:
         return {}
@@ -288,14 +302,21 @@ def make_tables():
     subprocess.run([str(ENGINE), "-T", str(TABLES)], check=True, env=engine_env())
 
 
-def develop_roll(roll, push, outdir):
-    short = re.sub(r"[^A-Za-z0-9]+", "", roll["film_name"].split(" ", 1)[-1]) or roll["film"]
-    out = Path(outdir).expanduser() / f"Roll {roll['roll']:03d} {short}"
+def develop_roll(roll, push, outdir, film=""):
+    """Develop a roll's frames; film, when given, develops them on that stock
+    instead of the one the roll was shot on - choosing the look after the fact."""
+    film_key = film or roll["film"]
+    info = FILMS.get(film_key, {})
+    film_name = info.get("name", film_key)
+    short = re.sub(r"[^A-Za-z0-9]+", "", film_name.split(" ", 1)[-1]) or film_key
+    out = Path(outdir).expanduser() / (f"Roll {roll['roll']:03d} {short}" if roll["roll"]
+                                       else f"Frames {short}")
     out.mkdir(parents=True, exist_ok=True)
-    shutil.copy(roll["log"], out / Path(roll["log"]).name)
+    if roll["log"]:
+        shutil.copy(roll["log"], out / Path(roll["log"]).name)
     with job_lock:
-        job.update(running=True, roll=roll["roll"], film=roll["film_name"],
-                   film_iso=roll["iso"], push=push, done=0,
+        job.update(running=True, roll=roll["roll"], film=film_name,
+                   film_iso=info.get("iso", roll["iso"]), push=push, done=0,
                    total=len([f for f in roll["frames"] if f["path"]]),
                    current="", out=str(out), errors=[], prints=[])
     try:
@@ -304,16 +325,21 @@ def develop_roll(roll, push, outdir):
                 with job_lock:
                     job["errors"].append(f"frame {fr['no']}: {fr['file']} is not on the card")
                 continue
-            name = f"{roll['roll']:03d}-{fr['no']:02d}.jpg"
+            name = (f"{roll['roll']:03d}-{fr['no']:02d}.jpg" if roll["roll"]
+                    else f"{Path(fr['path']).stem}.jpg")
             with job_lock:
                 job["current"] = f"frame {fr['no']} · {fr['file']}"
-            env = engine_env(FOS_LUT_DIR=str(TABLES), FOS_SIZE="2", FOS_JPEG=str(out / name),
-                             FOS_PUSH=str(push), FOS_FRAME=str(fr["no"]),
-                             FOS_DATE=fr["time"], FOS_FSTOP=fr["fstop"])
+            extra = dict(FOS_LUT_DIR=str(TABLES), FOS_SIZE="2", FOS_JPEG=str(out / name),
+                         FOS_PUSH=str(push), FOS_FRAME=str(fr["no"]))
+            if fr["time"]:
+                extra["FOS_DATE"] = fr["time"]
+            if fr["fstop"] and fr["fstop"] != "?":
+                extra["FOS_FSTOP"] = fr["fstop"]
+            env = engine_env(**extra)
             with tempfile.NamedTemporaryFile(suffix=".fop", delete=False) as t:
                 fop = t.name
             try:
-                p = subprocess.run([str(ENGINE), "-f", roll["film"], fr["path"], fop],
+                p = subprocess.run([str(ENGINE), "-f", film_key, fr["path"], fop],
                                    env=env, capture_output=True, text=True, timeout=300)
                 if p.returncode != 0:
                     err = (p.stderr or p.stdout).strip().splitlines()
@@ -416,7 +442,8 @@ a { color:var(--amber); }
 </div>
 <script>
 const $ = s => document.querySelector(s);
-let rolls = [], defPush = 0, polling = null, lastPrints = [], vIdx = -1;
+let rolls = [], loose = [], films = [], defPush = 0, polling = null, lastPrints = [], vIdx = -1;
+const KINDS = {neg:'Colour negative', cine:'Cinema film', slide:'Slide', bw:'Black & white', xpro:'Cross-process'};
 
 $('#card').value = localStorage.getItem('card') || '/Volumes/EOS_DIGITAL';
 
@@ -429,8 +456,25 @@ async function api(path, body) {
 
 function esc(s) { return s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 
+function filmOptions() {
+  const groups = {};
+  films.forEach(f => (groups[f.kind] = groups[f.kind] || []).push(f));
+  return Object.keys(groups).map(k => `<optgroup label="${esc(KINDS[k] || k)}">`
+    + groups[k].map(f => `<option value="${esc(f.key)}">${esc(f.name)} · ${f.iso}</option>`).join('')
+    + '</optgroup>').join('');
+}
+
+function pushOptions(id) {
+  return `<label class="meta">Push</label>
+    <select id="${id}">
+      <option value="0" ${defPush==0?'selected':''}>none</option>
+      <option value="1" ${defPush==1?'selected':''}>+1 stop</option>
+      <option value="2" ${defPush==2?'selected':''}>+2 stops</option>
+    </select>`;
+}
+
 function show() {
-  if (!rolls.length) { $('#rolls').innerHTML = '<div class="empty">No rolls on this card yet - shoot one first.</div>'; return; }
+  if (!rolls.length && !loose.length) { $('#rolls').innerHTML = '<div class="empty">No rolls on this card yet - shoot one first.</div>'; return; }
   $('#rolls').innerHTML = rolls.map((r, i) => `
     <div class="roll">
       <div class="head">
@@ -440,15 +484,31 @@ function show() {
       </div>
       ${r.found < r.frames.length ? `<div class="warn">${r.frames.length - r.found} frame(s) listed in the log are not on the card.</div>` : ''}
       <div class="act">
-        <label class="meta">Push</label>
-        <select id="push${i}">
-          <option value="0" ${defPush==0?'selected':''}>none</option>
-          <option value="1" ${defPush==1?'selected':''}>+1 stop</option>
-          <option value="2" ${defPush==2?'selected':''}>+2 stops</option>
+        <label class="meta">Film</label>
+        <select id="film${i}">
+          <option value="">as shot · ${esc(r.film_name)}</option>
+          ${filmOptions()}
         </select>
+        ${pushOptions('push' + i)}
         <button onclick="develop(${i})" ${r.found ? '' : 'disabled'}>Develop ${r.found} frames</button>
       </div>
-    </div>`).join('');
+    </div>`).join('')
+  + (loose.length ? `
+    <div class="roll">
+      <div class="head">
+        <b>Off the rolls</b>
+        <span class="meta">${loose.length} raw frame(s) shot without a roll loaded · ${esc(loose[0].file)}${loose.length > 1 ? ' &ndash; ' + esc(loose[loose.length-1].file) : ''}</span>
+      </div>
+      <div class="act">
+        <label class="meta">Film</label>
+        <select id="filmL">
+          <option value="">choose a film&hellip;</option>
+          ${filmOptions()}
+        </select>
+        ${pushOptions('pushL')}
+        <button onclick="developLoose()">Develop ${loose.length} frames</button>
+      </div>
+    </div>` : '');
 }
 
 async function scan(tried) {
@@ -457,7 +517,7 @@ async function scan(tried) {
   $('#rolls').innerHTML = '<div class="empty">Looking&hellip;</div>';
   try {
     const j = await api('/api/scan', {card});
-    rolls = j.rolls; defPush = j.push;
+    rolls = j.rolls; loose = j.loose; films = j.films; defPush = j.push;
     show();
   } catch (e) {
     if (e.cards && e.cards.length && !tried) {   // a card is mounted elsewhere - use it
@@ -473,7 +533,18 @@ async function scan(tried) {
 async function develop(i) {
   const r = rolls[i];
   try {
-    await api('/api/develop', {card: $('#card').value.trim(), roll: r.roll, push: +$(`#push${i}`).value});
+    await api('/api/develop', {card: $('#card').value.trim(), roll: r.roll,
+                               push: +$(`#push${i}`).value, film: $(`#film${i}`).value});
+    poll();
+  } catch (e) { alert(e.message); }
+}
+
+async function developLoose() {
+  const film = $('#filmL').value;
+  if (!film) { alert('Choose a film for these frames first - they were shot without a roll loaded.'); return; }
+  try {
+    await api('/api/develop', {card: $('#card').value.trim(), roll: 0,
+                               push: +$('#pushL').value, film});
     poll();
   } catch (e) { alert(e.message); }
 }
@@ -488,7 +559,7 @@ async function poll() {
     const pct = j.total ? Math.round(100 * j.done / j.total) : 0;
     const ei = j.film_iso << j.push;
     p.innerHTML = `
-      <b>Roll ${String(j.roll).padStart(3,'0')}</b> <span class="film">${esc(j.film)}</span>
+      <b>${j.roll ? 'Roll ' + String(j.roll).padStart(3,'0') : 'Off the rolls'}</b> <span class="film">${esc(j.film)}</span>
       <span class="meta">${j.film_iso ? `ISO ${j.film_iso}` : ''}${j.push ? ` · pushed +${j.push} (EI ${ei})` : ''}</span>
       <span class="meta">${j.running ? esc(j.current) : (j.done ? 'developed' : '')}</span>
       <div class="track"><div class="fill" style="width:${pct}%"></div></div>
@@ -498,7 +569,7 @@ async function poll() {
       <div class="grid">${j.prints.map((pr, k) => { const u = '/api/print/' + encodeURIComponent(pr.name); return `
         <div class="pr">
           <a href="${u}" onclick="return openView(${k})"><img src="${u}"></a>
-          <div class="row"><span>#${String(pr.no).padStart(2,'0')} · ${esc((pr.time || '').slice(11))}</span><a class="save" href="${u}?dl=1" download>Save</a></div>
+          <div class="row"><span>#${String(pr.no).padStart(2,'0')}${pr.time ? ' · ' + esc(pr.time.slice(11)) : ''}</span><a class="save" href="${u}?dl=1" download>Save</a></div>
           <div class="exp">${esc(expLine(pr))}</div>
         </div>`; }).join('')}</div>
       ${!j.running && j.prints.length ? '<div class="saveall"><button class="quiet" onclick="location.href=\'/api/zip\'">Save all as zip</button></div>' : ''}`;
@@ -647,8 +718,9 @@ class Handler(BaseHTTPRequestHandler):
             return
         if self.path == "/api/scan":
             try:
-                rolls = scan_card(req.get("card", ""))
-                self._json(dict(rolls=rolls, push=card_push(req.get("card", ""))))
+                rolls, loose = scan_card(req.get("card", ""))
+                self._json(dict(rolls=rolls, loose=loose, push=card_push(req.get("card", "")),
+                                films=[dict(key=k, **f) for k, f in FILMS.items()]))
             except FileNotFoundError as e:
                 cards = find_cards()
                 if cards:
@@ -664,9 +736,29 @@ class Handler(BaseHTTPRequestHandler):
                 if job["running"]:
                     self._json(dict(error="a roll is already developing"), 409)
                     return
+            film = req.get("film") or ""
+            if film and FILMS and film not in FILMS:
+                self._json(dict(error=f"no film called {film}"), 400)
+                return
             try:
-                rolls = scan_card(req.get("card", ""))
-                roll = next(r for r in rolls if r["roll"] == int(req.get("roll", -1)))
+                rolls, loose = scan_card(req.get("card", ""))
+                no = int(req.get("roll", -1))
+                if no == 0:
+                    # the frames on no roll: a film must be chosen for them
+                    if not film:
+                        self._json(dict(error="choose a film for these frames"), 400)
+                        return
+                    if not loose:
+                        self._json(dict(error="no frames outside the rolls"), 404)
+                        return
+                    frames = []
+                    for i, fr in enumerate(loose, 1):
+                        x = read_exif(fr["path"])
+                        frames.append(dict(no=i, file=fr["file"], time=x.get("date", ""),
+                                           fstop=x.get("fnumber", "?"), path=fr["path"]))
+                    roll = dict(log="", roll=0, film=film, iso=0, frames=frames)
+                else:
+                    roll = next(r for r in rolls if r["roll"] == no)
             except StopIteration:
                 self._json(dict(error="no such roll"), 404)
                 return
@@ -675,7 +767,8 @@ class Handler(BaseHTTPRequestHandler):
                 return
             push = max(0, min(2, int(req.get("push", 0))))
             outdir = req.get("out") or str(Path.home() / "Pictures" / "M-Film")
-            threading.Thread(target=develop_roll, args=(roll, push, outdir), daemon=True).start()
+            threading.Thread(target=develop_roll, args=(roll, push, outdir, film),
+                             daemon=True).start()
             self._json(dict(ok=True))
         else:
             self._json(dict(error="not found"), 404)
