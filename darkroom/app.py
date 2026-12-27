@@ -442,7 +442,7 @@ a { color:var(--amber); }
 </div>
 <script>
 const $ = s => document.querySelector(s);
-let rolls = [], loose = [], films = [], defPush = 0, polling = null, lastPrints = [], vIdx = -1;
+let rolls = [], loose = [], films = [], defPush = 0, polling = null, lastPrints = [], lastTag = '', vIdx = -1;
 const KINDS = {neg:'Colour negative', cine:'Cinema film', slide:'Slide', bw:'Black & white', xpro:'Cross-process'};
 
 $('#card').value = localStorage.getItem('card') || '/Volumes/EOS_DIGITAL';
@@ -554,6 +554,7 @@ async function poll() {
   polling = setInterval(async () => {
     const j = await api('/api/progress');
     lastPrints = j.prints;
+    lastTag = encodeURIComponent((j.out.split('/').pop() || '') + '|' + j.push);
     const p = $('#prog');
     p.style.display = 'block';
     const pct = j.total ? Math.round(100 * j.done / j.total) : 0;
@@ -566,10 +567,10 @@ async function poll() {
       <div class="meta">${j.done} of ${j.total} prints</div>
       ${j.errors.length ? `<div class="err">${j.errors.map(esc).join('\n')}</div>` : ''}
       <div class="out">saved in ${esc(j.out)}</div>
-      <div class="grid">${j.prints.map((pr, k) => { const u = '/api/print/' + encodeURIComponent(pr.name); return `
+      <div class="grid">${j.prints.map((pr, k) => { const u = '/api/print/' + encodeURIComponent(pr.name) + '?v=' + lastTag; return `
         <div class="pr">
           <a href="${u}" onclick="return openView(${k})"><img src="${u}"></a>
-          <div class="row"><span>#${String(pr.no).padStart(2,'0')}${pr.time ? ' · ' + esc(pr.time.slice(11)) : ''}</span><a class="save" href="${u}?dl=1" download>Save</a></div>
+          <div class="row"><span>#${String(pr.no).padStart(2,'0')}${pr.time ? ' · ' + esc(pr.time.slice(11)) : ''}</span><a class="save" href="${u}&dl=1" download>Save</a></div>
           <div class="exp">${esc(expLine(pr))}</div>
         </div>`; }).join('')}</div>
       ${!j.running && j.prints.length ? '<div class="saveall"><button class="quiet" onclick="location.href=\'/api/zip\'">Save all as zip</button></div>' : ''}`;
@@ -591,12 +592,12 @@ function openView(i) {
 function viewShow() {
   const pr = lastPrints[vIdx];
   if (!pr) return;
-  const u = '/api/print/' + encodeURIComponent(pr.name);
+  const u = '/api/print/' + encodeURIComponent(pr.name) + '?v=' + lastTag;
   $('#vimg').src = u;
   $('#vname').textContent = pr.name;
   const exp = expLine(pr);
   $('#vcount').textContent = `frame ${vIdx + 1} of ${lastPrints.length}` + (exp ? ` · ${exp}` : '');
-  $('#vsave').href = u + '?dl=1';
+  $('#vsave').href = u + '&dl=1';
   $('#vprev').disabled = vIdx <= 0;
   $('#vnext').disabled = vIdx >= lastPrints.length - 1;
   $('#view').classList.add('on');
@@ -680,7 +681,10 @@ class Handler(BaseHTTPRequestHandler):
             self.send_response(200)
             self.send_header("Content-Type", "image/jpeg")
             self.send_header("Content-Length", str(len(data)))
-            if query == "dl=1":
+            # never cached: the same name is another print after a re-develop
+            # (roll 001 on another film is still 001-01.jpg)
+            self.send_header("Cache-Control", "no-store")
+            if "dl=1" in query.split("&"):
                 self.send_header("Content-Disposition", f'attachment; filename="{name}"')
             self.end_headers()
             self.wfile.write(data)
