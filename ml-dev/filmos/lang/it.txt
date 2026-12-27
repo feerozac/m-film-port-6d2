@@ -1404,3 +1404,6 @@ Colore tungsteno per neon e strade illuminate
 
 Night street B&W, inky blacks, lamplight glow
 B/N notturno, neri d'inchiostro, bagliore di lampioni
+
+Deep skin glows warm, skies go OM blue
+La pelle scura risplende calda, cieli in blu OM

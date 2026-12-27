@@ -1404,3 +1404,6 @@ Wolframové barvy pro neony a lampy ulic
 
 Night street B&W, inky blacks, lamplight glow
 Noční ulice v ČB, inkoustová čerň, zář lamp
+
+Deep skin glows warm, skies go OM blue
+Tmavá pleť hřejivě září, obloha v modři OM

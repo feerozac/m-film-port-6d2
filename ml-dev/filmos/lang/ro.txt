@@ -1404,3 +1404,6 @@ Culori tungsten pentru neon și străzi cu felinare
 
 Night street B&W, inky blacks, lamplight glow
 Alb-negru nocturn, negru intens, lumina felinarelor
+
+Deep skin glows warm, skies go OM blue
+Pielea închisă strălucește cald, cerul în albastru OM

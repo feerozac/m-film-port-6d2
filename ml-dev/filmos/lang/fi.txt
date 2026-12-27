@@ -1404,3 +1404,6 @@ Volframivärit neonille ja lyhtykaduille
 
 Night street B&W, inky blacks, lamplight glow
 Yökadun mustavalko, syvät mustat, lyhtyjen hehku
+
+Deep skin glows warm, skies go OM blue
+Tumma iho hehkuu lämpimänä, taivas OM-sininen

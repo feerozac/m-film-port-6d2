@@ -1404,3 +1404,6 @@ Kunstlichtfarben für Neon und Laternenstraßen
 
 Night street B&W, inky blacks, lamplight glow
 Nachtstraßen-S/W, tiefes Schwarz, Laternenglühen
+
+Deep skin glows warm, skies go OM blue
+Dunkle Haut leuchtet warm, der Himmel in OM-Blau

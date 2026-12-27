@@ -1404,3 +1404,6 @@ Kolory wolframowe dla neonów i latarni
 
 Night street B&W, inky blacks, lamplight glow
 Nocna ulica w CzB, atramentowa czerń, blask latarni
+
+Deep skin glows warm, skies go OM blue
+Ciemna skóra lśni ciepło, niebo w błękicie OM

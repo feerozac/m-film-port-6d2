@@ -1404,3 +1404,6 @@ Neon ve sokak lambaları için tungsten renkler
 
 Night street B&W, inky blacks, lamplight glow
 Gece sokağı S/B, mürekkep siyahı, lamba parıltısı
+
+Deep skin glows warm, skies go OM blue
+Koyu ten sıcak parlar, gökyüzü OM mavisi

@@ -1404,3 +1404,6 @@ Tungsten colour for neon and lamplit streets
 
 Night street B&W, inky blacks, lamplight glow
 Нічна вулиця в ч/б: чорнильні тіні, світло ліхтарів
+
+Deep skin glows warm, skies go OM blue
+Темна шкіра сяє теплом, небо — синява OM

@@ -1404,3 +1404,6 @@ Tungsten-farver til neon og gadelamper
 
 Night street B&W, inky blacks, lamplight glow
 Natlig gade-S/H, blæksorte skygger, lampeglød
+
+Deep skin glows warm, skies go OM blue
+Mørk hud gløder varmt, himlen bliver OM-blå

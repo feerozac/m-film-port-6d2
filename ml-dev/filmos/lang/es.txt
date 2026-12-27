@@ -1404,3 +1404,6 @@ Color tungsteno para neones y calles con farolas
 
 Night street B&W, inky blacks, lamplight glow
 B/N nocturno, negros de tinta, brillo de farolas
+
+Deep skin glows warm, skies go OM blue
+La piel oscura brilla cálida, cielos en azul OM

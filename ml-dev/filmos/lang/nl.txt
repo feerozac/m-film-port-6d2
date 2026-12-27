@@ -1404,3 +1404,6 @@ Kunstlichtkleur voor neon en lantaarnstraten
 
 Night street B&W, inky blacks, lamplight glow
 Nachtstraat-Z/W, inktzwart, lantaarngloed
+
+Deep skin glows warm, skies go OM blue
+Donkere huid gloeit warm, luchten in OM-blauw

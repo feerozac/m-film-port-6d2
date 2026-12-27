@@ -1404,3 +1404,6 @@ Tungsten colour for neon and lamplit streets
 
 Night street B&W, inky blacks, lamplight glow
 Νυχτερινό ασπρόμαυρο, βαθιά μαύρα, λάμψη φαναριών
+
+Deep skin glows warm, skies go OM blue
+Το σκούρο δέρμα λάμπει ζεστά, ουρανοί σε μπλε OM

@@ -1404,3 +1404,6 @@ Tungstenfärg för neon och lyktgator
 
 Night street B&W, inky blacks, lamplight glow
 Nattgata i svartvitt, bläcksvart, lyktsken
+
+Deep skin glows warm, skies go OM blue
+Mörk hud glöder varmt, himlen blir OM-blå

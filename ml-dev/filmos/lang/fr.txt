@@ -1404,3 +1404,6 @@ Couleur tungstène pour néons et rues éclairées
 
 Night street B&W, inky blacks, lamplight glow
 N&B de nuit, noirs d'encre, halo des réverbères
+
+Deep skin glows warm, skies go OM blue
+La peau foncée rayonne chaude, ciels en bleu OM

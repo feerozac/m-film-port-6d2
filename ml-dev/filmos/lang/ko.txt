@@ -1404,3 +1404,6 @@ Tungsten colour for neon and lamplit streets
 
 Night street B&W, inky blacks, lamplight glow
 밤거리 흑백, 짙은 검정, 가로등 번짐
+
+Deep skin glows warm, skies go OM blue
+짙은 피부는 따뜻하게 빛나고, 하늘은 OM 블루

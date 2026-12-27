@@ -1404,3 +1404,6 @@ Volfrám színek neonhoz és lámpafényes utcákhoz
 
 Night street B&W, inky blacks, lamplight glow
 Éjszakai utcai FF, tintafekete, lámpafény
+
+Deep skin glows warm, skies go OM blue
+A sötét bőr melegen ragyog, az ég OM-kék
